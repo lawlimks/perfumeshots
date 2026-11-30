@@ -58,7 +58,11 @@ const esc = (value = "") => String(value).replace(/[&<>"']/g, ch => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[ch]));
 const slug = value => String(value || "").toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const href = (type, name) => name ? `/${type}/${encodeURIComponent(slug(name))}/` : `/${type}/`;
+const href = (type, name) => {
+  if (!name) return `/${type}/`;
+  const brand = type === "brands" ? data.brands.find(item => item.name === name) : null;
+  return `/${type}/${encodeURIComponent(brand?.urlSlug || slug(name))}/`;
+};
 const parseLocation = (location, storeName = "") => {
   const raw = String(location).trim();
   const normalizeAddress = address => address.replace(/([^,])\s+(#[^,\s]+)(?=,|$)/, "$1, $2").replace(/,\s*,/g, ",");
@@ -109,7 +113,7 @@ const locationMapLink = (location, store) => {
   const query = [store.name, building, address].filter(Boolean).join(" ");
   return `${building ? `<strong>${esc(building)}</strong>` : ""}<a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">${esc(address)}</a>`;
 };
-const findBySlug = (items, key, value) => items.find(item => slug(item[key]) === value);
+const findBySlug = (items, key, value) => items.find(item => slug(item[key]) === value || (key === "name" && item.urlSlug === value));
 const stockistNames = launch => [...new Set((launch.stockists || []).map(id => data.stores.find(store => store.id === id)).filter(Boolean).map(store => store.id.startsWith("amaris-") ? "Amaris" : store.name))];
 function safeExternalUrl(value) {
   try {

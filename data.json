@@ -598,7 +598,7 @@
     },
     {
       "id": "anti-parfum",
-      "name": "ānti Parfum",
+      "name": "Ānti Parfum",
       "url": "https://amarisbeauty.com/collections/anti-parfum",
       "website": "https://anti-parfum.com",
       "description": "",
@@ -1060,7 +1060,7 @@
     },
     {
       "id": "atelier-des-ors",
-      "name": "Atelier Des Ors",
+      "name": "Atelier des Ors",
       "url": "https://amarisbeauty.com/collections/atelier-des-ors",
       "website": "https://www.atelierdesors.com",
       "description": "",
@@ -4166,7 +4166,7 @@
     },
     {
       "id": "ex-nihilo",
-      "name": "EX NIHILO",
+      "name": "Ex Nihilo",
       "url": "https://amarisbeauty.com/collections/ex-nihilo",
       "website": "https://www.ex-nihilo-paris.com",
       "description": "",
@@ -4697,7 +4697,7 @@
     },
     {
       "id": "fabbrica-della-musa",
-      "name": "Fabbrica Della Musa",
+      "name": "Fabbrica della Musa",
       "url": "https://amarisbeauty.com/collections/fabbrica-della-musa",
       "website": "https://fabbricadellamusa.com",
       "description": "",
@@ -4808,7 +4808,7 @@
     },
     {
       "id": "fragrance-du-bois",
-      "name": "Fragrance Du Bois",
+      "name": "Fragrance du Bois",
       "url": "https://amarisbeauty.com/collections/fragrance-du-bois",
       "website": "https://fragrancedubois.com",
       "description": "",
@@ -6069,7 +6069,7 @@
     },
     {
       "id": "initio",
-      "name": "INITIO Parfums Privés",
+      "name": "Initio Parfums Privés",
       "url": "https://amarisbeauty.com/collections/initio",
       "website": "https://initioparfums.com",
       "description": "INITIO presents perfume as a powerful sensory experience. Its collection spans woody oud fragrances, ambery blends and floral compositions.",
@@ -6417,7 +6417,7 @@
     },
     {
       "id": "jovoy",
-      "name": "JOVOY Paris",
+      "name": "Jovoy Paris",
       "url": "https://amarisbeauty.com/collections/jovoy",
       "website": "https://www.jovoyparis.com",
       "description": "",
@@ -6663,7 +6663,7 @@
     },
     {
       "id": "juliette-has-a-gun",
-      "name": "Juliette Has A Gun",
+      "name": "Juliette Has a Gun",
       "url": "https://amarisbeauty.com/collections/juliette-has-a-gun",
       "website": "https://www.juliettehasagun.com",
       "description": "",
@@ -10256,7 +10256,7 @@
     },
     {
       "id": "nicolai",
-      "name": "Nicolai Parfumeur Createur",
+      "name": "Nicolaï Parfumeur Créateur",
       "url": "https://amarisbeauty.com/collections/nicolai",
       "website": "https://pnicolai.com",
       "description": "",
@@ -10840,7 +10840,8 @@
           "genre": "Floral Green",
           "notes": "Bergamot · Lily of the Valley · Jasmine · Oakmoss"
         }
-      ]
+      ],
+      "urlSlug": "nicolai-parfumeur-createur"
     },
     {
       "id": "nishane",
@@ -11263,7 +11264,7 @@
     },
     {
       "id": "ojar",
-      "name": "OJAR",
+      "name": "Ojar",
       "url": "https://amarisbeauty.com/collections/ojar",
       "website": "https://ojarofficial.com",
       "description": "",
@@ -13610,7 +13611,7 @@
     },
     {
       "id": "roja",
-      "name": "ROJA London",
+      "name": "Roja London",
       "url": "https://amarisbeauty.com/collections/roja",
       "website": "https://www.rojaparfums.com",
       "description": "",
@@ -20824,7 +20825,7 @@
     },
     {
       "id": "byredo",
-      "name": "BYREDO",
+      "name": "Byredo",
       "url": "",
       "website": "https://www.byredo.com",
       "description": "",
@@ -21453,7 +21454,7 @@
     },
     {
       "id": "creed",
-      "name": "CREED",
+      "name": "Creed",
       "url": "",
       "website": "https://www.creedfragrance.com",
       "description": "",
@@ -22231,7 +22232,7 @@
     },
     {
       "id": "ds-durga",
-      "name": "D.S. & DURGA",
+      "name": "D.S. & Durga",
       "url": "",
       "website": "https://www.dsanddurga.com",
       "description": "",
@@ -23608,7 +23609,7 @@
     },
     {
       "id": "frederic-malle",
-      "name": "Editions De Parfums Frédéric Malle",
+      "name": "Éditions de Parfums Frédéric Malle",
       "url": "",
       "website": "https://www.fredericmalle.com",
       "description": "",
@@ -23901,7 +23902,8 @@
           "notes": "Mimosa · Cassie · Jasmine · Sandalwood"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "editions-de-parfums-fr-d-ric-malle"
     },
     {
       "id": "essential-parfums",
@@ -26147,7 +26149,7 @@
     },
     {
       "id": "maison-de-lasie",
-      "name": "Maison de L'Asie",
+      "name": "Maison de l'Asie",
       "url": "",
       "website": "https://maisondelasie.sg",
       "description": "",
@@ -26699,7 +26701,7 @@
     },
     {
       "id": "matiere-premiere",
-      "name": "Matiere Premiere",
+      "name": "Matière Première",
       "url": "",
       "website": "https://matiere-premiere.com",
       "description": "",
@@ -26848,7 +26850,8 @@
           "genre": "Woody Musk",
           "notes": "Ambrette · Cedarwood · Ambroxan · Musk"
         }
-      ]
+      ],
+      "urlSlug": "matiere-premiere"
     },
     {
       "id": "memo-paris",
@@ -27510,7 +27513,7 @@
     },
     {
       "id": "ormaie",
-      "name": "ORMAIE",
+      "name": "Ormaie",
       "url": "",
       "website": "https://www.ormaie.paris",
       "description": "",
@@ -27643,7 +27646,7 @@
     },
     {
       "id": "penhaligons",
-      "name": "Penhaligons",
+      "name": "Penhaligon's",
       "url": "",
       "website": "https://www.penhaligons.com",
       "description": "",
@@ -28573,11 +28576,12 @@
           "status": ""
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "penhaligons"
     },
     {
       "id": "serge-lutens",
-      "name": "SERGE LUTENS",
+      "name": "Serge Lutens",
       "url": "",
       "website": "https://www.sergelutens.com",
       "description": "",
@@ -29610,7 +29614,7 @@
     },
     {
       "id": "oddity",
-      "name": "ODDITY",
+      "name": "Oddity",
       "url": "",
       "website": "https://www.odditystudio.com",
       "description": "",
@@ -29909,7 +29913,7 @@
     },
     {
       "id": "mad-et-len",
-      "name": "MAD et LEN",
+      "name": "Mad et Len",
       "url": "",
       "website": "https://www.madetlen.com",
       "description": "",
@@ -30335,7 +30339,7 @@
     },
     {
       "id": "nasomatto",
-      "name": "NASOMATTO",
+      "name": "Nasomatto",
       "url": "",
       "website": "https://www.nasomatto.com",
       "description": "",
@@ -30552,7 +30556,7 @@
     },
     {
       "id": "scent-chant",
-      "name": "SCENT CHANT",
+      "name": "Scent Chant",
       "url": "",
       "website": "",
       "description": "",
@@ -30563,7 +30567,7 @@
     },
     {
       "id": "borntostandout",
-      "name": "BORNTOSTANDOUT",
+      "name": "Borntostandout",
       "url": "",
       "website": "https://borntostandout.com",
       "description": "",
@@ -30962,7 +30966,7 @@
     },
     {
       "id": "maison-matine",
-      "name": "MAISON MATINE",
+      "name": "Maison Matine",
       "url": "",
       "website": "https://maisonmatine.com",
       "description": "",
@@ -32579,7 +32583,7 @@
     },
     {
       "id": "panpuri",
-      "name": "PAÑPURI",
+      "name": "Pañpuri",
       "url": "",
       "website": "https://www.panpuri.com",
       "description": "",
@@ -33459,7 +33463,7 @@
     },
     {
       "id": "etat-libre-d-orange",
-      "name": "ETAT LIBRE D'ORANGE",
+      "name": "Etat Libre d'Orange",
       "url": "",
       "website": "https://www.etatlibredorange.com/",
       "description": "",
@@ -33881,7 +33885,7 @@
     },
     {
       "id": "the-different-company",
-      "name": "THE DIFFERENT COMPANY",
+      "name": "The Different Company",
       "url": "",
       "website": "https://www.thedifferentcompany.com/",
       "description": "",
@@ -34553,7 +34557,7 @@
     },
     {
       "id": "tom-ford",
-      "name": "TOM FORD",
+      "name": "Tom Ford",
       "url": "",
       "website": "https://www.tomford.com/",
       "description": "",
@@ -35583,7 +35587,7 @@
     },
     {
       "id": "louis-vuitton",
-      "name": "LOUIS VUITTON",
+      "name": "Louis Vuitton",
       "url": "",
       "website": "https://www.louisvuitton.com/",
       "description": "",
@@ -35975,7 +35979,7 @@
     },
     {
       "id": "comme-des-garcons",
-      "name": "COMME DES GARÇONS",
+      "name": "Comme des Garçons",
       "url": "",
       "website": "https://www.comme-des-garcons.com/",
       "description": "",
@@ -36998,7 +37002,7 @@
     },
     {
       "id": "chanel",
-      "name": "CHANEL",
+      "name": "Les Exclusifs de Chanel",
       "url": "",
       "website": "https://www.chanel.com/",
       "description": "",
@@ -37253,7 +37257,8 @@
           "notes": "Aldehydes · Tuberose · Ylang-Ylang · Incense"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "chanel"
     },
     {
       "id": "l-erbolario",
@@ -38099,7 +38104,7 @@
     },
     {
       "id": "celine",
-      "name": "CELINE",
+      "name": "Celine Haute Parfumerie",
       "url": "",
       "website": "https://www.celine.com/",
       "description": "",
@@ -38207,7 +38212,8 @@
           "notes": "Neroli · Heliotrope · Vanilla · Oakmoss"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "celine"
     },
     {
       "id": "chloe",
@@ -38927,7 +38933,7 @@
     },
     {
       "id": "rance-1795",
-      "name": "Rance 1795",
+      "name": "Rancé 1795",
       "url": "",
       "website": "https://rance1795.com/",
       "description": "",
@@ -39248,7 +39254,8 @@
           "notes": "Violet · Iris · Rose · Musk"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "rance-1795"
     },
     {
       "id": "naomi-goodsir",
@@ -39764,7 +39771,7 @@
     },
     {
       "id": "floraiku",
-      "name": "FLORAIKU",
+      "name": "Floraïku",
       "url": "",
       "website": "https://www.floraiku.com/",
       "description": "",
@@ -40082,11 +40089,12 @@
           "notes": "Mate · Matcha Tea · Cedarwood · Musk"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "floraiku"
     },
     {
       "id": "dior",
-      "name": "DIOR",
+      "name": "La Collection Privée Christian Dior",
       "url": "",
       "website": "https://www.dior.com/",
       "description": "",
@@ -40565,7 +40573,8 @@
           "notes": "Lavender · Licorice · Immortelle · Coffee"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "dior"
     },
     {
       "id": "profumum-roma",

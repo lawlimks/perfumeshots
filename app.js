@@ -445,10 +445,16 @@ function renderStore(id) {
   const brands = (store.brands || []).map(id => data.brands.find(brand => brand.id === id)).filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
   const launches = data.launches.filter(item => (item.stockists || []).includes(store.id));
   const storeUrl = safeExternalUrl(store.url);
+  const storeWebsiteLabel = storeUrl ? new URL(store.url).hostname.replace(/^www\\./, "") : "";
   const locations = store.locations || [];
-  app.innerHTML = `<p><a href="/stockists/">All stockists</a></p><h1>${esc(store.name)}</h1>
-    ${storeUrl ? `<p><a href="${storeUrl}" target="_blank" rel="noopener noreferrer">Visit stockist website</a></p>` : ""}
-    ${locations.length ? `<h2>${locations.length === 1 ? "Address" : "Locations"}</h2><ul class="stockist-addresses">${locations.map(location => `<li>${locationMapLink(location, store)}</li>`).join("")}</ul>` : ""}
+  app.innerHTML = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/stockists/">Stockists</a></li><li aria-current="page">${esc(store.name)}</li></ol></nav>
+    <section class="stockist-identity-banner">
+      <div class="stockist-identity-inner">
+        <h1>${esc(store.name)}</h1>
+        ${storeUrl ? `<a class="stockist-official-link" href="${storeUrl}" target="_blank" rel="noopener noreferrer">${esc(storeWebsiteLabel)}</a>` : ""}
+      </div>
+    </section>
+    ${locations.length ? `<section class="stockist-detail-locations"><h2>${locations.length === 1 ? "Address" : "Locations"}</h2><ul class="stockist-detail-addresses">${locations.map(location => `<li>${locationMapLink(location, store)}</li>`).join("")}</ul></section>` : ""}
     ${store.availabilityNote ? `<p class="notice">${esc(store.availabilityNote)}</p>` : ""}
     ${store.type === "brand-boutique" ? "" : `<h2>Brands carried</h2>${brands.length ? `<ul class="brand-list stockist-brand-list">${brands.map(brand => `<li><a href="${href("brands", brand.name)}">${esc(brand.name)}</a></li>`).join("")}</ul>` : empty("No brands are listed for this store yet.")}`}
     <h2>Recent discoveries</h2>${launches.length ? `<div class="launch-list-scroll"><ul class="launch-list">${launchHeading()}${launches.map(launchRow).join("")}</ul></div>` : empty("No recent discoveries are listed for this store yet.")}`;

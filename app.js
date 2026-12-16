@@ -326,7 +326,7 @@ function renderBrand(id) {
     const query = [store.name, parsed.building, parsed.address].filter(Boolean).join(" ");
     return `<li class="brand-location-address">${parsed.building ? `<strong>${esc(parsed.building)}</strong>` : ""}<a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">${esc(parsed.address)}</a></li>`;
   };
-  const renderStoreGroup = (label, entries) => entries.length ? `<details class="brand-location-group"><summary><span>${esc(label)}</span> <span class="brand-location-count">(${locationCount(entries)})</span></summary><div class="brand-location-stores">${entries.map(store => `<section>${store.type === "brand-boutique" && slug(store.name) === slug(brand.name) ? "" : `<h3 class="brand-location-store-name"><a href="${href("stockists", store.name)}">${esc(store.name)}</a></h3>`}${store.locations?.length ? `<ul class="brand-location-addresses">${store.locations.map(location => renderLocation(store, location)).join("")}</ul>` : ""}${store.availabilityNote ? `<p class="brand-location-note">${esc(store.availabilityNote)}</p>` : ""}</section>`).join("")}</div></details>` : "";
+  const renderStoreGroup = (label, entries) => entries.length ? `<details class="brand-location-group"><summary><span>${esc(label)}</span> <span class="brand-location-count">(${locationCount(entries)})</span></summary><div class="brand-location-stores">${entries.map(store => `<section>${store.type === "brand-boutique" && (store.brands || []).includes(brand.id) ? "" : `<h3 class="brand-location-store-name"><a href="${href("stockists", store.name)}">${esc(store.name)}</a></h3>`}${store.locations?.length ? `<ul class="brand-location-addresses">${store.locations.map(location => renderLocation(store, location)).join("")}</ul>` : ""}${store.availabilityNote ? `<p class="brand-location-note">${esc(store.availabilityNote)}</p>` : ""}</section>`).join("")}</div></details>` : "";
   const officialWebsite = safeExternalUrl(brand.website);
   const officialWebsiteLabel = officialWebsite ? new URL(officialWebsite).hostname.replace(/^www\\./, "") : "";
   const logo = safeExternalUrl(brand.logoImage);
@@ -428,7 +428,8 @@ function renderStores() {
     const destination = store.type === "brand-boutique"
       ? brands.map(brand => `<a href="${href("brands", brand.name)}">View ${esc(brand.name)} fragrance collection</a>`).join("")
       : `<a href="${href("stockists", store.name)}">View ${esc(store.name)} stockist details and brands</a>`;
-    return `<details class="stockist-accordion"><summary>${esc(store.name)}${locations.length > 1 ? ` <span class="stockist-accordion-count">(${locations.length})</span>` : ""}</summary><div class="stockist-accordion-content">${locations.length ? `<ul class="stockist-accordion-addresses">${locations.map(location => `<li>${locationMapLink(location, store)}</li>`).join("")}</ul>` : ""}<div class="stockist-accordion-links">${destination}</div></div></details>`;
+    const displayName = store.type === "brand-boutique" && brands.length === 1 ? brands[0].name : store.name;
+    return `<details class="stockist-accordion"><summary>${esc(displayName)}${locations.length > 1 ? ` <span class="stockist-accordion-count">(${locations.length})</span>` : ""}</summary><div class="stockist-accordion-content">${locations.length ? `<ul class="stockist-accordion-addresses">${locations.map(location => `<li>${locationMapLink(location, store)}</li>`).join("")}</ul>` : ""}<div class="stockist-accordion-links">${destination}</div></div></details>`;
   };
   const group = (items, title) => items.length ? `<section class="stockist-group"><h2>${title}</h2><div class="stockist-accordion-list">${items.map(renderEntry).join("")}</div></section>` : "";
   const boutiques = stores.filter(store => store.type === "brand-boutique");
@@ -444,13 +445,14 @@ function renderStore(id) {
   if (!store) { app.innerHTML = `<h1>Stockist not found</h1><p><a href="/stockists/">Browse all stockists</a></p>`; return; }
   const brands = (store.brands || []).map(id => data.brands.find(brand => brand.id === id)).filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
   const launches = data.launches.filter(item => (item.stockists || []).includes(store.id));
+  const stockistName = store.type === "brand-boutique" && brands.length === 1 ? brands[0].name : store.name;
   const storeUrl = safeExternalUrl(store.url);
   const storeWebsiteLabel = storeUrl ? new URL(store.url).hostname.replace("www.", "") : "";
   const locations = store.locations || [];
-  app.innerHTML = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/stockists/">Stockists</a></li><li aria-current="page">${esc(store.name)}</li></ol></nav>
+  app.innerHTML = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/stockists/">Stockists</a></li><li aria-current="page">${esc(stockistName)}</li></ol></nav>
     <section class="stockist-identity-banner">
       <div class="stockist-identity-inner">
-        <h1>${esc(store.name)}</h1>
+        <h1>${esc(stockistName)}</h1>
         ${storeUrl ? `<a class="stockist-official-link" href="${storeUrl}" target="_blank" rel="noopener noreferrer">${esc(storeWebsiteLabel)}</a>` : ""}
       </div>
     </section>

@@ -201,9 +201,9 @@ footer { padding-block: 5.5rem; border-top: 1px solid #ddd; color: #555; font-si
 .brand-search input:focus { outline: 2px solid #777; outline-offset: 2px; }
 .brand-search-icon { position: absolute; top: 50%; left: 1rem; width: 1rem; height: 1rem; transform: translateY(-50%); fill: none; stroke: #555; stroke-width: 2; stroke-linecap: round; pointer-events: none; }
 .brand-list { display: grid; grid-template-columns: 1fr; gap: .25rem; margin: 1.25rem 0; padding: 0; list-style: none; }
-.brand-list li { display: flex; min-height: 4.5rem; align-items: center; justify-content: center; border: 1px solid #aaa; background: #f7f7f7; text-align: center; }
+.brand-list li { display: flex; min-height: 3.2rem; align-items: center; justify-content: center; border: 1px solid #aaa; background: #f7f7f7; text-align: center; }
 .brand-list li[hidden] { display: none; }
-.brand-list a { display: flex; width: 100%; min-height: 4.5rem; align-items: center; justify-content: center; padding: .75rem 1rem; color: inherit; font-weight: 600; text-decoration: none; }
+.brand-list a { display: flex; width: 100%; min-height: 3.2rem; align-items: center; justify-content: center; padding: .4rem 1rem; color: inherit; font-weight: 600; text-decoration: none; }
 .brand-list a:hover { text-decoration: underline; }
 .brand-list a:focus-visible { outline: 2px solid #444; outline-offset: -4px; }
 
@@ -420,6 +420,19 @@ footer { padding-block: 5.5rem; border-top: 1px solid #ddd; color: #555; font-si
 
 .brand-location-group[open] .brand-location-count { display: none; }
 
+.stockist-identity-banner { width: 100vw; margin: 0 0 2rem calc(50% - 50vw); background: #000; color: #fff; }
+.stockist-identity-inner { width: min(100% - 2rem, 64rem); margin-inline: auto; padding: 2rem 0; }
+.stockist-identity-inner h1 { margin: 0; color: #fff; }
+.stockist-official-link { display: inline-block; margin-top: .25rem; color: #ddd; font-size: 1.1rem; }
+.stockist-detail-locations { margin: 0 0 2rem; }
+.stockist-detail-addresses { margin: 0; padding: 0; list-style: none; }
+.stockist-detail-addresses li { margin: 0 0 1rem; }
+.stockist-detail-addresses li:last-child { margin-bottom: 0; }
+.stockist-detail-addresses strong, .stockist-detail-addresses a { display: block; }
+.stockist-detail-addresses strong { margin-bottom: .1rem; color: #222; }
+.stockist-detail-addresses a { color: #666; text-decoration: none; }
+.stockist-detail-addresses a:hover { color: #111; }
+
 .stockists-page-banner { width: 100vw; margin: 0 0 2rem calc(50% - 50vw); background: #000; color: #fff; }
 .stockists-page-banner-inner { width: min(100% - 2rem, 64rem); margin-inline: auto; padding: 2rem 0 2.4rem; }
 .stockists-page-banner h1 { margin: 0; color: #fff; }
@@ -443,6 +456,6 @@ footer { padding-block: 5.5rem; border-top: 1px solid #ddd; color: #555; font-si
 .stockist-accordion-addresses a:hover { color: #111; }
 .stockist-accordion-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.25rem; }
 @media (max-width: 48rem) {
-  .stockists-page-banner-inner { padding: 1.5rem 0 1.8rem; }
+  .stockists-page-banner-inner, .stockist-identity-inner { padding: 1.5rem 0 1.8rem; }
   .stockist-accordion-content { padding: 1rem; }
 }

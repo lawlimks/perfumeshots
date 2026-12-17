@@ -1,7 +1,7 @@
 const app = document.querySelector("#app");
 let data = { launches: [], brands: [], stores: [], articles: [] };
-const homeHeroImage = "https://pub-437a56093e434d13b968029d18f3bbf8.r2.dev/assets/mindgames.webp";
-const homeHeroLink = "/brands/mind-games/";
+const homeHeroImage = "https://pub-437a56093e434d13b968029d18f3bbf8.r2.dev/assets/vyrao_banner.webp";
+const homeHeroLink = "/brands/vyrao/";
 const siteHeader = document.querySelector(".site-header");
 function updateHeaderOnScroll() {
   siteHeader.classList.toggle("is-scrolled", window.scrollY > 60);
@@ -233,8 +233,8 @@ function renderLaunches() {
     if (dateOrder) return dateOrder;
   });
   const rows = launches.map(launchRow);
-  app.innerHTML = `<a class="home-hero" href="${homeHeroLink}" target="_blank" rel="noopener noreferrer" aria-label="Explore Mind Games fragrances">
-      <img src="${homeHeroImage}" alt="Mind Games fragrance campaign image">
+  app.innerHTML = `<a class="home-hero" href="${homeHeroLink}" target="_blank" rel="noopener noreferrer" aria-label="Explore Vyrao fragrances">
+      <img src="${homeHeroImage}" alt="Vyrao fragrance campaign image">
     </a>
     <h1>New discoveries in Singapore</h1>
     <p>Perfumes recently spotted, shared or confirmed in Singapore.</p>

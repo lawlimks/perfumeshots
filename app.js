@@ -467,7 +467,16 @@ fetch("/data.json", { cache: "no-cache" }).then(response => {
   if (!response.ok) throw new Error("Unable to load site data");
   return response.json();
 }).then(async siteData => {
+  // Keep hidden records in data.json while excluding them from public site views.
+  const hiddenBrandIds = new Set((siteData.brands || []).filter(brand => brand.hidden).map(brand => brand.id));
+  siteData.brands = (siteData.brands || []).filter(brand => !brand.hidden);
+  siteData.stores = (siteData.stores || [])
+    .filter(store => !store.hidden)
+    .map(store => ({ ...store, brands: (store.brands || []).filter(brandId => !hiddenBrandIds.has(brandId)) }));
+  siteData.brandGroups = (siteData.brandGroups || [])
+    .map(group => ({ ...group, brandIds: (group.brandIds || []).filter(brandId => !hiddenBrandIds.has(brandId)) }));
   siteData.launches = (siteData.launches || []).filter(item =>
+    !hiddenBrandIds.has(item.brandId) &&
     !(item.brandId === "pana-dora" && String(item.perfume || "").trim().toLowerCase() === "aswan")
   );
   try {

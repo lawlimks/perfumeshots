@@ -41604,6 +41604,38 @@
   ],
   "launches": [
     {
+      "date": "2026-12-08",
+      "brandId": "escentric-molecules",
+      "perfume": "Escentric 02 - Extrait",
+      "scentNotes": "Woody: Ambroxan, Juniper Berry & Green Jasmine Bud",
+      "stockists": [
+        "amaris"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "brandId": "bon-parfumeur",
+      "perfume": "",
+      "discoveryType": "collection",
+      "perfumes": [
+        {
+          "name": "604 Noir Atlas",
+          "description": "Woody: Pink Pepper, Black Cherry & Atlas Cedar"
+        },
+        {
+          "name": "503 Sultan Fire",
+          "description": "Gourmand: Saffron, Green Hazelnut & Olibanum"
+        },
+        {
+          "name": "305 Bois Darshan",
+          "description": "Oud: Guava, Cardamom & Oud"
+        }
+      ],
+      "stockists": [
+        "amaris"
+      ]
+    },
+    {
       "date": "2026-11-15",
       "brandId": "atelier-des-ors",
       "perfume": "Novae Vanilla",

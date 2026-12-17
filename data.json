@@ -32704,7 +32704,8 @@
           "genre": "Floral Aquatic",
           "notes": "Jasmine · Mint · Citrus · Aquatic Notes"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "scent-journer",
@@ -41410,7 +41411,7 @@
     },
     {
       "id": "yves-saint-laurent",
-      "name": "Yves Saint Laurent",
+      "name": "Le Vestiaire des Parfums by YSL",
       "url": "",
       "website": "https://www.yslbeauty.com/",
       "description": "",
@@ -41678,11 +41679,12 @@
           "genre": "Chypre Spicy",
           "notes": "Patchouli · Ambergris · Coriander · Black Pepper"
         }
-      ]
+      ],
+      "urlSlug": "yves-saint-laurent"
     },
     {
       "id": "givenchy",
-      "name": "Givenchy",
+      "name": "La Collection Particulière by Givenchy",
       "url": "",
       "website": "https://www.givenchybeauty.com/",
       "description": "",
@@ -41866,7 +41868,8 @@
           "genre": "Floral Fruity",
           "notes": "Fig Leaf · Sesame · Frankincense · Tonka Bean"
         }
-      ]
+      ],
+      "urlSlug": "givenchy"
     },
     {
       "id": "toskovat",
@@ -42273,7 +42276,8 @@
         "penhaligons",
         "serge-lutens",
         "solferino-paris",
-        "trudon"
+        "trudon",
+        "vyrao"
       ],
       "directoryGroup": "Escentials",
       "directoryGroups": [
@@ -42486,7 +42490,8 @@
       ],
       "assortmentSource": "",
       "availabilityCheckedAt": "",
-      "availabilityNote": ""
+      "availabilityNote": "",
+      "hidden": true
     },
     {
       "id": "diptyque-boutiques",
@@ -42659,6 +42664,19 @@
       ],
       "assortmentSource": "",
       "availabilityCheckedAt": "",
+      "availabilityNote": ""
+    },
+    {
+      "id": "amouage-boutique",
+      "name": "Amouage",
+      "type": "brand-boutique",
+      "brands": [
+        "amouage"
+      ],
+      "locations": [
+        "The Shoppes at Marina Bay Sands|2 Bayfront Avenue, Bay Level, #L1-31, Singapore 018956"
+      ],
+      "url": "https://www.amouage.com",
       "availabilityNote": ""
     }
   ],

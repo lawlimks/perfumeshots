@@ -41107,6 +41107,1066 @@
         }
       ],
       "perfumeCollectionNote": ""
+    },
+    {
+      "id": "laboratorio-olfattivo",
+      "name": "Laboratorio Olfattivo",
+      "url": "",
+      "website": "https://www.laboratorioolfattivo.com/",
+      "description": "",
+      "directoryCheckedAt": "",
+      "availabilityCheckedAt": "",
+      "assortmentOnly": false,
+      "featuredPerfumes": [],
+      "perfumeCollection": [
+        {
+          "year": 2026,
+          "name": "Bagage à main",
+          "collectionName": "EXTREME COLLECTION",
+          "genre": "Woody Leather",
+          "notes": "Italian Leather · Vetiver · Patchouli · Tonka Bean"
+        },
+        {
+          "year": 2026,
+          "name": "In-Carnation",
+          "collectionName": "FIORITURE",
+          "genre": "Floral Spicy",
+          "notes": "Carnation · Clove · Vanilla · White Musk"
+        },
+        {
+          "year": 2026,
+          "name": "Jasminade",
+          "collectionName": "FIORITURE",
+          "genre": "White Floral",
+          "notes": "Jasmine Grandiflorum · Orange Blossom · White Musk"
+        },
+        {
+          "year": 2026,
+          "name": "Rose me Twice",
+          "collectionName": "FIORITURE",
+          "genre": "Floral Green",
+          "notes": "Rose · Blackcurrant · Green Leaves · White Musk"
+        },
+        {
+          "year": 2025,
+          "name": "Underground Vibes",
+          "collectionName": "EXTREME COLLECTION",
+          "genre": "Woody Industrial",
+          "notes": "Concrete · Petrol · Whisky · Oud"
+        },
+        {
+          "year": 2024,
+          "name": "Amberbomb",
+          "collectionName": "EXTREME COLLECTION",
+          "genre": "Amber Fruity",
+          "notes": "Coconut · Plum · Amber · Leather"
+        },
+        {
+          "year": 2024,
+          "name": "Oud in White",
+          "collectionName": "EXTREME COLLECTION",
+          "genre": "Woody Oud",
+          "notes": "Oud · Pear · Raspberry · Sandalwood"
+        },
+        {
+          "year": 2023,
+          "name": "Miss-U",
+          "collectionName": "",
+          "genre": "Amber Woody",
+          "notes": "Agarwood · Cinnamon · Patchouli · Vanilla"
+        },
+        {
+          "year": 2023,
+          "name": "Pompelmo",
+          "collectionName": "VIAGGIO IN ITALIA BY JEAN-CLAUDE ELLENA",
+          "genre": "Citrus Aromatic",
+          "notes": "Grapefruit · Pink Pepper · Lentisque · Patchouli"
+        },
+        {
+          "year": 2023,
+          "name": "Tiglio Mirabilis",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Linden Blossom · Ginger · Neroli · Cashmere Wood"
+        },
+        {
+          "year": 2022,
+          "name": "Arancia Rossa",
+          "collectionName": "VIAGGIO IN ITALIA BY JEAN-CLAUDE ELLENA",
+          "genre": "Citrus Floral",
+          "notes": "Blood Orange · Orange Blossom · Passionfruit · White Musk"
+        },
+        {
+          "year": 2022,
+          "name": "Nektar",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Amber Spicy",
+          "notes": "Honey · Cinnamon · Frankincense · Leather"
+        },
+        {
+          "year": 2021,
+          "name": "Bergamotto",
+          "collectionName": "VIAGGIO IN ITALIA BY JEAN-CLAUDE ELLENA",
+          "genre": "Citrus Aromatic",
+          "notes": "Bergamot · Bitter Orange · Cardamom · White Musk"
+        },
+        {
+          "year": 2021,
+          "name": "ExpLOud",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Woody Oud",
+          "notes": "Oud · Frankincense · Black Pepper · Sandalwood"
+        },
+        {
+          "year": 2021,
+          "name": "Limone",
+          "collectionName": "VIAGGIO IN ITALIA BY JEAN-CLAUDE ELLENA",
+          "genre": "Citrus Aromatic",
+          "notes": "Amalfi Lemon · Ginger · Orange Blossom · White Musk"
+        },
+        {
+          "year": 2021,
+          "name": "Vanagloria",
+          "collectionName": "MASTERS' COLLECTION",
+          "genre": "Amber Vanilla",
+          "notes": "Bourbon Vanilla · Saffron · Incense · Tonka Bean"
+        },
+        {
+          "year": 2020,
+          "name": "Mandarino",
+          "collectionName": "VIAGGIO IN ITALIA BY JEAN-CLAUDE ELLENA",
+          "genre": "Citrus Fruity",
+          "notes": "Mandarin · Blackcurrant · White Musk"
+        },
+        {
+          "year": 2020,
+          "name": "Tonkade",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Amber Gourmand",
+          "notes": "Tonka Bean · Dried Fruits · Cardamom · Vanilla"
+        },
+        {
+          "year": 2019,
+          "name": "Baliflora",
+          "collectionName": "MASTERS' COLLECTION",
+          "genre": "White Floral",
+          "notes": "Frangipani · Tiare Flower · Lily · Musk"
+        },
+        {
+          "year": 2019,
+          "name": "Nerosa",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Floral Spicy",
+          "notes": "Rose · Saffron · Clove · Oud"
+        },
+        {
+          "year": 2019,
+          "name": "Tantrico",
+          "collectionName": "MASTERS' COLLECTION",
+          "genre": "Woody Aromatic",
+          "notes": "Juniper Berries · Cypress · Clary Sage · Sandalwood"
+        },
+        {
+          "year": 2019,
+          "name": "Tuberosis",
+          "collectionName": "MASTERS' COLLECTION",
+          "genre": "White Floral",
+          "notes": "Tuberose · Spices · Coriander · Musk"
+        },
+        {
+          "year": 2019,
+          "name": "Vetyverso",
+          "collectionName": "MASTERS' COLLECTION",
+          "genre": "Woody Spicy",
+          "notes": "Vetiver · Nutmeg · Clove · Grapefruit"
+        },
+        {
+          "year": 2018,
+          "name": "Need-U",
+          "collectionName": "",
+          "genre": "Floral Musk",
+          "notes": "White Musk · Ambroxan · Jasmine · Lemon"
+        },
+        {
+          "year": 2018,
+          "name": "Sacreste",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Woody Incense",
+          "notes": "Frankincense · Elemi · Labdanum · Cedarwood"
+        },
+        {
+          "year": 2017,
+          "name": "Vanhera",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Amber Vanilla",
+          "notes": "Madagascar Vanilla · Sichuan Pepper · Cardamom · Sandalwood"
+        },
+        {
+          "year": 2016,
+          "name": "MyLO",
+          "collectionName": "LABORATORIO IN FIORE",
+          "genre": "Floral Fruity",
+          "notes": "White Lily · Bergamot · Peach · White Musk"
+        },
+        {
+          "year": 2016,
+          "name": "Nerotic",
+          "collectionName": "LABORATORIO IN NERO COLLECTION",
+          "genre": "Woody Leather",
+          "notes": "Leather · Smoke · Saffron · Sandalwood"
+        },
+        {
+          "year": 2016,
+          "name": "Nun",
+          "collectionName": "LABORATORIO IN FIORE",
+          "genre": "Floral Aquatic",
+          "notes": "White Lotus · Pear · Neroli · White Musk"
+        },
+        {
+          "year": 2014,
+          "name": "Patchouliful",
+          "collectionName": "",
+          "genre": "Woody Earthy",
+          "notes": "Patchouli · Cinnamon · Iris · Labdanum"
+        },
+        {
+          "year": 2013,
+          "name": "Kashnoir",
+          "collectionName": "",
+          "genre": "Amber Spicy",
+          "notes": "Benzoin · Vanilla · Lavender · Rose"
+        },
+        {
+          "year": 2013,
+          "name": "Salina",
+          "collectionName": "",
+          "genre": "Woody Aquatic",
+          "notes": "Sea Salt · Pine · Myrtle · Vanilla"
+        },
+        {
+          "year": 2012,
+          "name": "Décou-Vert",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Lily-of-the-Valley · Green Leaves · Lilac · Magnolia"
+        },
+        {
+          "year": 2012,
+          "name": "Noblige",
+          "collectionName": "",
+          "genre": "Floral Powdery",
+          "notes": "Iris · Lavender · Neroli · Tonka Bean"
+        },
+        {
+          "year": 2012,
+          "name": "Rosamunda",
+          "collectionName": "",
+          "genre": "Floral Woody",
+          "notes": "Turkish Rose · Saffron · Patchouli · Oud"
+        },
+        {
+          "year": 2011,
+          "name": "Esvedra",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Vetiver · Petitgrain · Rosemary · Myrrh"
+        },
+        {
+          "year": 2010,
+          "name": "Alambar",
+          "collectionName": "",
+          "genre": "Amber",
+          "notes": "Amber · Cinnamon · Cacao · Vanilla"
+        },
+        {
+          "year": 2010,
+          "name": "Alkemi",
+          "collectionName": "",
+          "genre": "Amber Spicy",
+          "notes": "Myrrh · Incense · Cinnamon · Vanilla"
+        },
+        {
+          "year": 2010,
+          "name": "Cozumel",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Cannabis · Tobacco · Basil · Sandalwood"
+        },
+        {
+          "year": 2010,
+          "name": "Daimiris",
+          "collectionName": "",
+          "genre": "Leather Powdery",
+          "notes": "Iris · Suede · Cardamom · Amber"
+        },
+        {
+          "year": 2010,
+          "name": "Nirmal",
+          "collectionName": "",
+          "genre": "Floral Powdery",
+          "notes": "Iris · Violet · Carrot Seed · Cedarwood"
+        }
+      ]
+    },
+    {
+      "id": "yves-saint-laurent",
+      "name": "Yves Saint Laurent",
+      "url": "",
+      "website": "https://www.yslbeauty.com/",
+      "description": "",
+      "directoryCheckedAt": "",
+      "availabilityCheckedAt": "",
+      "assortmentOnly": false,
+      "featuredPerfumes": [],
+      "perfumeCollection": [
+        {
+          "year": 2026,
+          "name": "Blouse Extrait de Parfum",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Floral Green",
+          "notes": "Damask Rose · Bergamot · Galbanum · Angelica"
+        },
+        {
+          "year": 2026,
+          "name": "Coeur Fetish Amber",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Spicy",
+          "notes": "Amber · Aldehydes · Cardamom · Orris Butter"
+        },
+        {
+          "year": 2026,
+          "name": "Muse Extrait de Parfum",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Powdery",
+          "notes": "Ink Accord · Iris Pallida · Oakwood · Bourbon Vanilla"
+        },
+        {
+          "year": 2026,
+          "name": "Tuxedo Extrait de Parfum",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Leather",
+          "notes": "Patchouli · Oakwood · Saffron · Leather"
+        },
+        {
+          "year": 2026,
+          "name": "Velours Flamboyant Rose",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Floral",
+          "notes": "Damask Rose · Black Tea · Frankincense · Amberwood"
+        },
+        {
+          "year": 2025,
+          "name": "Babycat Raw Bourbon",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Leather",
+          "notes": "Bourbon Vanilla · Suede · Black Pepper · Olibanum"
+        },
+        {
+          "year": 2025,
+          "name": "Blouse Impertinent Rose",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Floral Fruity",
+          "notes": "Damask Rose · Pink Pepper · Blackcurrant · White Musk"
+        },
+        {
+          "year": 2025,
+          "name": "Cuir Sublime Oud",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Oud",
+          "notes": "Oud · Suede · Violet Leaf · Bourbon Vanilla"
+        },
+        {
+          "year": 2025,
+          "name": "Gold Supreme Bouquet",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Floral",
+          "notes": "Tuberose · Ylang-Ylang · Amberwood · Patchouli"
+        },
+        {
+          "year": 2025,
+          "name": "Muse",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Musk",
+          "notes": "Ink Accord · Iris · Bourbon Vanilla · Ambrette"
+        },
+        {
+          "year": 2025,
+          "name": "Tuxedo Sharp Patchouli",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Spicy",
+          "notes": "Patchouli · Coriander · Black Pepper · Ambergris"
+        },
+        {
+          "year": 2023,
+          "name": "Cuir (2023)",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Leather",
+          "notes": "Suede · Violet Leaf · Cardamom · Oud"
+        },
+        {
+          "year": 2022,
+          "name": "Babycat",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Leather",
+          "notes": "Suede · Bourbon Vanilla · Black Pepper · Olibanum"
+        },
+        {
+          "year": 2022,
+          "name": "Lavalliere",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Floral Fruity",
+          "notes": "Fig · Blackcurrant · Rose · Cashmeran"
+        },
+        {
+          "year": 2021,
+          "name": "Rouge Velours",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Chypre Floral",
+          "notes": "Turkish Rose · Red Tea · Patchouli · Vetiver"
+        },
+        {
+          "year": 2021,
+          "name": "Wild Leather",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Woody Leather",
+          "notes": "Leather · Saffron · Guaiac Wood · Oud"
+        },
+        {
+          "year": 2020,
+          "name": "Capeline",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "White Floral",
+          "notes": "Lily · Ylang-Ylang · Neroli · Bourbon Vanilla"
+        },
+        {
+          "year": 2020,
+          "name": "Jumpsuit",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Floral Fruity",
+          "notes": "Magnolia · Peony · Peach · Bergamot"
+        },
+        {
+          "year": 2019,
+          "name": "Atlas Garden",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Amber Gourmand",
+          "notes": "Dates · Orange Blossom · Almond · Tonka Bean"
+        },
+        {
+          "year": 2019,
+          "name": "Grain de Poudre",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Woody Leather",
+          "notes": "Suede · Violet Leaf · Coriander · Black Pepper"
+        },
+        {
+          "year": 2018,
+          "name": "Blouse",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Floral Green",
+          "notes": "Damask Rose · Angelica · Pink Pepper · White Musk"
+        },
+        {
+          "year": 2017,
+          "name": "24 rue de l'Université",
+          "collectionName": "LE VESTIAIRE DES PARFUMS - EDITION COUTURE",
+          "genre": "Woody Suede",
+          "notes": "Sandalwood · Suede · Incense · Cedarwood"
+        },
+        {
+          "year": 2017,
+          "name": "37 rue de Bellechasse",
+          "collectionName": "LE VESTIAIRE DES PARFUMS - EDITION COUTURE",
+          "genre": "Amber Woody",
+          "notes": "Oud · Benzoin · Iris · Incense"
+        },
+        {
+          "year": 2017,
+          "name": "6 place Saint Sulpice",
+          "collectionName": "LE VESTIAIRE DES PARFUMS - EDITION COUTURE",
+          "genre": "Amber Leather",
+          "notes": "Leather · Labdanum · Lavender · Tonka Bean"
+        },
+        {
+          "year": 2017,
+          "name": "Exquisite Embroidery",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Amber Floral",
+          "notes": "Rose · Ginger · Oud · Ambergris"
+        },
+        {
+          "year": 2017,
+          "name": "Magnificent Gold",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Amber Vanilla",
+          "notes": "Bourbon Vanilla · Saffron · Sandalwood · Oud"
+        },
+        {
+          "year": 2017,
+          "name": "Sleek Suede",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Amber Leather",
+          "notes": "Suede · Cacao · Incense · Cedarwood"
+        },
+        {
+          "year": 2017,
+          "name": "Splendid Wood",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Woody Spicy",
+          "notes": "Cardamom · Cedarwood · Oud · Cypriol"
+        },
+        {
+          "year": 2017,
+          "name": "Supreme Bouquet",
+          "collectionName": "LE VESTIAIRE DES PARFUMS ORIENTAL COLLECTION",
+          "genre": "Amber Floral",
+          "notes": "Tuberose · Ylang-Ylang · Amber · Patchouli"
+        },
+        {
+          "year": 2016,
+          "name": "Cuir",
+          "collectionName": "LE VESTIAIRE DES PARFUMS COLLECTION DE NUIT",
+          "genre": "Woody Leather",
+          "notes": "Leather · Guaiac Wood · Cardamom · Saffron"
+        },
+        {
+          "year": 2016,
+          "name": "Velours Vanille - Bois Ambres",
+          "collectionName": "LE VESTIAIRE DES PARFUMS COLLECTION DE NUIT",
+          "genre": "Amber Woody",
+          "notes": "Bourbon Vanilla · Amberwood · Frankincense · Black Tea"
+        },
+        {
+          "year": 2016,
+          "name": "Vinyle",
+          "collectionName": "LE VESTIAIRE DES PARFUMS COLLECTION DE NUIT",
+          "genre": "Amber Spicy",
+          "notes": "Myrrh · Pink Pepper · Immortelle · Vanilla"
+        },
+        {
+          "year": 2015,
+          "name": "Caban",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Spicy",
+          "notes": "Tonka Bean · Pink Pepper · Elemi · Sandalwood"
+        },
+        {
+          "year": 2015,
+          "name": "Caftan",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Amber Spicy",
+          "notes": "Benzoin · Incense · Styrax · Pink Pepper"
+        },
+        {
+          "year": 2015,
+          "name": "Saharienne",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Citrus Floral",
+          "notes": "Neroli · Bergamot · Petitgrain · White Musk"
+        },
+        {
+          "year": 2015,
+          "name": "Trench",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Citrus Powdery",
+          "notes": "Iris · Bergamot · Fig · Cedarwood"
+        },
+        {
+          "year": 2015,
+          "name": "Tuxedo",
+          "collectionName": "LE VESTIAIRE DES PARFUMS",
+          "genre": "Chypre Spicy",
+          "notes": "Patchouli · Ambergris · Coriander · Black Pepper"
+        }
+      ]
+    },
+    {
+      "id": "givenchy",
+      "name": "Givenchy",
+      "url": "",
+      "website": "https://www.givenchybeauty.com/",
+      "description": "",
+      "directoryCheckedAt": "",
+      "availabilityCheckedAt": "",
+      "assortmentOnly": false,
+      "featuredPerfumes": [],
+      "perfumeCollection": [
+        {
+          "year": 2026,
+          "name": "Inséparables",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Powdery",
+          "notes": "Iris · Damask Rose · Sandalwood · White Musk"
+        },
+        {
+          "year": 2026,
+          "name": "London Confidential",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Aromatic",
+          "notes": "Black Tea · Juniper Berries · Leather · Cedarwood"
+        },
+        {
+          "year": 2026,
+          "name": "Tokyo Mystery",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Incense",
+          "notes": "Hinoki Wood · Incense · Yuzu · Vetiver"
+        },
+        {
+          "year": 2025,
+          "name": "Désobéissant",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Spicy",
+          "notes": "Cardamom · Cedarwood · Saffron · Leather"
+        },
+        {
+          "year": 2025,
+          "name": "L'Enfant Terrible",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Spicy",
+          "notes": "Ginger · Labdanum · Cedarwood · Amber"
+        },
+        {
+          "year": 2025,
+          "name": "Tapageur",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Floral",
+          "notes": "Orange Blossom · Sandalwood · Myrrh · Vanilla"
+        },
+        {
+          "year": 2024,
+          "name": "Cœur Fou",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Aromatic",
+          "notes": "Damask Rose · Blackcurrant · Basil · Patchouli"
+        },
+        {
+          "year": 2024,
+          "name": "Fantasque",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Oud",
+          "notes": "Myrrh · Oud · Cardamom · Peru Balsam"
+        },
+        {
+          "year": 2023,
+          "name": "Faux Semblant",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Woody",
+          "notes": "Frankincense · Oud · Patchouli · Honey"
+        },
+        {
+          "year": 2023,
+          "name": "Téméraire",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Floral",
+          "notes": "Tuberose · Jasmine · Cardamom · Benzoin"
+        },
+        {
+          "year": 2022,
+          "name": "3 Avenue George V",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Woody",
+          "notes": "Rose · Jasmine · Patchouli · Sandalwood"
+        },
+        {
+          "year": 2022,
+          "name": "Équivoque",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Spicy",
+          "notes": "Guaiac Wood · Cardamom · Oud · Cedarwood"
+        },
+        {
+          "year": 2022,
+          "name": "Foudroyant",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Woody",
+          "notes": "Cedarwood · Labdanum · Tolu Balsam · Amber"
+        },
+        {
+          "year": 2022,
+          "name": "MMW",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody",
+          "notes": "Palo Santo · Cedarwood · Vetiver · Ambroxan"
+        },
+        {
+          "year": 2022,
+          "name": "Noctambule",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Woody",
+          "notes": "Centifolia Rose · Papyrus · Cumin · Oud"
+        },
+        {
+          "year": 2021,
+          "name": "Dèsinvolte",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "White Floral",
+          "notes": "Tuberose · Jasmine · Orange Blossom · Vetiver"
+        },
+        {
+          "year": 2020,
+          "name": "Accord Particulier",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Chypre",
+          "notes": "Damask Rose · Patchouli · Haitian Vetiver · Ambroxan"
+        },
+        {
+          "year": 2020,
+          "name": "Enflammé",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Amber Vanilla",
+          "notes": "Bourbon Vanilla · Tobacco · Coffee · Labdanum"
+        },
+        {
+          "year": 2020,
+          "name": "Garçon Manqué",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Leather",
+          "notes": "Osmanthus · Leather · Birch Tar · Styrax"
+        },
+        {
+          "year": 2020,
+          "name": "Indompté",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Oud",
+          "notes": "Oud · Saffron · Leather · Mandarin"
+        },
+        {
+          "year": 2020,
+          "name": "Oiseau Rare",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Spicy",
+          "notes": "Pittosporum · Sichuan Pepper · Guaiac Wood · Vanilla"
+        },
+        {
+          "year": 2020,
+          "name": "Peur de Rien",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Citrus Floral",
+          "notes": "Ylang-Ylang · Narcissus · Orange · Tar"
+        },
+        {
+          "year": 2020,
+          "name": "Sans Artifice",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Green",
+          "notes": "White Tea · Ginger · Bergamot · Cedarwood"
+        },
+        {
+          "year": 2020,
+          "name": "Sans Merci",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Woody Chypre",
+          "notes": "Davana · Haitian Vetiver · Whisky · Patchouli"
+        },
+        {
+          "year": 2020,
+          "name": "Trouble-Fête",
+          "collectionName": "LA COLLECTION PARTICULIÈRE",
+          "genre": "Floral Fruity",
+          "notes": "Fig Leaf · Sesame · Frankincense · Tonka Bean"
+        }
+      ]
+    },
+    {
+      "id": "toskovat",
+      "name": "Toskovat",
+      "url": "",
+      "website": "https://toskovat.com/",
+      "description": "",
+      "directoryCheckedAt": "",
+      "availabilityCheckedAt": "",
+      "assortmentOnly": false,
+      "featuredPerfumes": [],
+      "perfumeCollection": [
+        {
+          "year": 2026,
+          "name": "The Great Beauty",
+          "collectionName": "",
+          "genre": "Amber Gourmand",
+          "notes": "Benzoin · Honey · Caramel · Tobacco"
+        },
+        {
+          "year": 2026,
+          "name": "Watercolor",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Hay · Daisy · Oleander · Honey"
+        },
+        {
+          "year": 2025,
+          "name": "Amaretto In The Melting Room",
+          "collectionName": "",
+          "genre": "Amber Gourmand",
+          "notes": "Amaretto · Bread · Candle Wax · Tobacco"
+        },
+        {
+          "year": 2025,
+          "name": "Domus Numeni",
+          "collectionName": "",
+          "genre": "Woody Incense",
+          "notes": "Frankincense · Candle Wax · Palinka · Clove"
+        },
+        {
+          "year": 2025,
+          "name": "P*rnstar (Noyau Doux)",
+          "collectionName": "",
+          "genre": "Floral Fruity",
+          "notes": "Dragon Fruit · Finger Lime · Meringue · Vanilla"
+        },
+        {
+          "year": 2025,
+          "name": "Spinal Fluid On The Walls",
+          "collectionName": "",
+          "genre": "Aldehydic Fruity",
+          "notes": "Aldehydes · Pineapple · Guaiac Wood · Myrrh"
+        },
+        {
+          "year": 2025,
+          "name": "Vestibule Terror",
+          "collectionName": "",
+          "genre": "Woody Spicy",
+          "notes": "Cacao · Chili Pepper · Wasabi · Cannabis"
+        },
+        {
+          "year": 2024,
+          "name": "Desert Sermons",
+          "collectionName": "",
+          "genre": "Woody Incense",
+          "notes": "Frankincense · Myrrh · Sand · Cedarwood"
+        },
+        {
+          "year": 2024,
+          "name": "In The Belly of The Beast",
+          "collectionName": "",
+          "genre": "Woody Leather",
+          "notes": "Leather · Sea Salt · Driftwood · Smoke"
+        },
+        {
+          "year": 2024,
+          "name": "Take me to Church",
+          "collectionName": "",
+          "genre": "Woody Incense",
+          "notes": "Frankincense · Candle Wax · Myrrh · Cypriol",
+          "status": "Discontinued"
+        },
+        {
+          "year": 2023,
+          "name": "Annacamento",
+          "collectionName": "",
+          "genre": "Citrus Gourmand",
+          "notes": "Blood Orange · Frangipani · Rum · Vanilla"
+        },
+        {
+          "year": 2023,
+          "name": "Born Screaming",
+          "collectionName": "",
+          "genre": "Floral Fruity",
+          "notes": "Cherry · Latex · Damask Rose · Myrrh"
+        },
+        {
+          "year": 2023,
+          "name": "F2",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Cypress · Vetiver · Incense · Musk"
+        },
+        {
+          "year": 2023,
+          "name": "F7",
+          "collectionName": "",
+          "genre": "Amber Spicy",
+          "notes": "Saffron · Cardamom · Leather · Amber"
+        },
+        {
+          "year": 2023,
+          "name": "Forlorn Embers & Black Reigns",
+          "collectionName": "",
+          "genre": "Woody Smoky",
+          "notes": "Ash · Tobacco · Leather · Pine"
+        },
+        {
+          "year": 2023,
+          "name": "Ichigo Ichie",
+          "collectionName": "",
+          "genre": "Floral Aquatic",
+          "notes": "Hydrangea · Rain Notes · Silk · Hinoki Wood"
+        },
+        {
+          "year": 2023,
+          "name": "Last Birthday Cake",
+          "collectionName": "",
+          "genre": "Amber Gourmand",
+          "notes": "Cake · Milk · Gunpowder · Incense"
+        },
+        {
+          "year": 2023,
+          "name": "My Past Selves' Flowers",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Hyacinth · Narcissus · Wet Earth · Moss"
+        },
+        {
+          "year": 2022,
+          "name": "Age of Innocence",
+          "collectionName": "",
+          "genre": "Amber Gourmand",
+          "notes": "Strawberry · Cotton Candy · Gasoline · Oud"
+        },
+        {
+          "year": 2022,
+          "name": "Anarchist A-",
+          "collectionName": "",
+          "genre": "Woody Smoky",
+          "notes": "Ink · Whisky · Leather · Frankincense"
+        },
+        {
+          "year": 2022,
+          "name": "Curtain Call",
+          "collectionName": "",
+          "genre": "Floral Woody",
+          "notes": "Velvet · Violet · Lipstick · Cedarwood"
+        },
+        {
+          "year": 2022,
+          "name": "Empty Wishes Well",
+          "collectionName": "",
+          "genre": "Woody Earthy",
+          "notes": "Wet Stone · Rust · Galbanum · Myrrh"
+        },
+        {
+          "year": 2022,
+          "name": "Génération Godard",
+          "collectionName": "",
+          "genre": "Citrus Aromatic",
+          "notes": "Popcorn · Cola · Tobacco · White Musk"
+        },
+        {
+          "year": 2022,
+          "name": "Inexcusable Evil",
+          "collectionName": "",
+          "genre": "Woody Metallic",
+          "notes": "Gunpowder · Blood · Iodine · Guaiac Wood"
+        },
+        {
+          "year": 2022,
+          "name": "Pining Dew 2",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Pine · Gin · Lavender · Tonka Bean"
+        },
+        {
+          "year": 2022,
+          "name": "Silent at The Theme Park",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Linden Blossom · Cotton Candy · Grass · Cedarwood"
+        },
+        {
+          "year": 2022,
+          "name": "Things We Never Shared",
+          "collectionName": "",
+          "genre": "Amber Gourmand",
+          "notes": "Panettone · Wine · Honey · Myrrh"
+        },
+        {
+          "year": 2022,
+          "name": "Я",
+          "collectionName": "",
+          "genre": "Floral Fruity",
+          "notes": "Fig · Cherry Blossom · Milk · White Musk"
+        }
+      ]
+    },
+    {
+      "id": "vyrao",
+      "name": "Vyrao",
+      "url": "",
+      "website": "https://vyrao.com/",
+      "description": "",
+      "directoryCheckedAt": "",
+      "availabilityCheckedAt": "",
+      "assortmentOnly": false,
+      "featuredPerfumes": [],
+      "perfumeCollection": [
+        {
+          "year": 2026,
+          "name": "Ever 11",
+          "collectionName": "",
+          "genre": "Fruity Leather",
+          "notes": "Black Cherry · Leather · Rose · Vanilla"
+        },
+        {
+          "year": 2025,
+          "name": "Ludatrix",
+          "collectionName": "",
+          "genre": "Floral Powdery",
+          "notes": "Lipstick · Latex · Rose · Orris"
+        },
+        {
+          "year": 2025,
+          "name": "Ludeaux",
+          "collectionName": "",
+          "genre": "Fruity Floral",
+          "notes": "Peach Skin · Osmanthus · Latex · Sandalwood"
+        },
+        {
+          "year": 2024,
+          "name": "Mamajuju",
+          "collectionName": "",
+          "genre": "Amber Spicy",
+          "notes": "Saffron · Red Clay · Rum · Sandalwood"
+        },
+        {
+          "year": 2023,
+          "name": "Sun Ræ",
+          "collectionName": "",
+          "genre": "Citrus Spicy",
+          "notes": "Turmeric · Lemon · Ginger · Cardamom"
+        },
+        {
+          "year": 2022,
+          "name": "The Sixth",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Apple · Basil · Cypress · Patchouli"
+        },
+        {
+          "year": 2021,
+          "name": "Free 00",
+          "collectionName": "",
+          "genre": "Citrus Floral",
+          "notes": "Lemon · Orange Blossom · Jasmine · Vanilla"
+        },
+        {
+          "year": 2021,
+          "name": "Georgette",
+          "collectionName": "",
+          "genre": "Floral Spicy",
+          "notes": "Turkish Rose · Pink Pepper · Patchouli · Black Tobacco"
+        },
+        {
+          "year": 2021,
+          "name": "I Am Verdant",
+          "collectionName": "",
+          "genre": "Floral Green",
+          "notes": "Bergamot · Cyclamen · Iris · Frankincense"
+        },
+        {
+          "year": 2021,
+          "name": "Magnetic 70",
+          "collectionName": "",
+          "genre": "Woody Aromatic",
+          "notes": "Vetiver · Cedarwood · Frankincense · Angelica Seed"
+        },
+        {
+          "year": 2021,
+          "name": "Witchy Woo",
+          "collectionName": "",
+          "genre": "Amber Spicy",
+          "notes": "Orris · Rose · Patchouli · Black Pepper"
+        }
+      ]
     }
   ],
   "stores": [

@@ -1,5 +1,6 @@
 const STORAGE_KEY = "perfumeshots.my-notes.v1";
 const PILOT_BRAND = "diptyque";
+const RATINGS = ["Love", "Maybe", "Pass"];
 let entries = new Map();
 let storageReadable = true;
 let storageAvailable = true;
@@ -11,6 +12,7 @@ const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, character =>
 
 export const isNotesPilot = brandId => brandId === PILOT_BRAND;
 export const noteKey = (brandId, item) => JSON.stringify([brandId, item.name, item.concentration || ""]);
+const onNotesPage = () => /^\/my-notes(?:\/|$)/.test(location.pathname);
 
 function loadNotes() {
   try {
@@ -24,7 +26,6 @@ function loadNotes() {
     storageReadable = true;
     storageAvailable = true;
   } catch {
-    // Preserve any unreadable saved data and allow an export of the current session.
     storageReadable = false;
     storageAvailable = false;
   }
@@ -47,10 +48,49 @@ function saveNotes() {
 function removeEntry(key) {
   const entry = entries.get(key);
   if (!entry) return false;
-  if (entry.note.trim() && !window.confirm("Remove this fragrance and its notes?")) return false;
+  if ((entry.note.trim() || entry.rating) && !window.confirm("Remove this fragrance, its comment and rating?")) return false;
   entries.delete(key);
   saveNotes();
   return true;
+}
+
+function commentMarkup(note, className) {
+  return '<label class="notes-comment"><span class="notes-sr-only">Comment</span><textarea class="' + className +
+    '" rows="1" maxlength="5000" placeholder="What did you think of this fragrance?">' +
+    escapeHtml(note || "") + '</textarea></label>';
+}
+
+function ratingMarkup(key, rating, name) {
+  const group = "rating-" + encodeURIComponent(key);
+  return '<fieldset class="notes-ratings"><legend class="notes-sr-only">' + escapeHtml("Quick rating for " + name) + '</legend>' +
+    RATINGS.map(value => '<label><input type="radio" name="' + escapeHtml(group) + '" value="' + value + '"' +
+      (rating === value ? " checked" : "") + '> ' + value + '</label>').join("") + '</fieldset>';
+}
+
+function fitComment(input) {
+  if (!input || !input.getClientRects().length) return;
+  input.style.height = "auto";
+  input.style.height = (input.scrollHeight + input.offsetHeight - input.clientHeight) + "px";
+}
+
+function fitVisibleComments() {
+  document.querySelectorAll(".collection-note-input, .my-notes-input").forEach(fitComment);
+}
+
+function bindRating(row, key) {
+  row.querySelectorAll(".notes-ratings input").forEach(input => {
+    input.addEventListener("click", () => {
+      const entry = entries.get(key);
+      if (!entry) return;
+      if (entry.rating === input.value) {
+        entry.rating = "";
+        input.checked = false;
+      } else {
+        entry.rating = input.value;
+      }
+      saveNotes();
+    });
+  });
 }
 
 export function noteCheckboxMarkup(item, brand) {
@@ -58,15 +98,16 @@ export function noteCheckboxMarkup(item, brand) {
   const checked = entries.has(noteKey(brand.id, item)) ? " checked" : "";
   const name = item.name + (item.concentration ? " (" + item.concentration + ")" : "");
   return '<label class="tested-control"><input type="checkbox" class="tested-checkbox"' + checked +
-    '><span class="notes-sr-only">' + escapeHtml("Mark " + name + " as tested") + '</span></label>';
+    '><span class="notes-sr-only">' + escapeHtml("Mark " + name + " as checked") + '</span></label>';
 }
 
 export function noteFieldMarkup(item, brand) {
   if (!isNotesPilot(brand.id)) return "";
-  const entry = entries.get(noteKey(brand.id, item));
-  return '<div class="collection-note-field"' + (entry ? "" : " hidden") +
-    '><label>My notes<textarea class="collection-note-input" rows="3" maxlength="5000" placeholder="What did you think of this fragrance?">' +
-    escapeHtml(entry?.note || "") + '</textarea></label></div>';
+  const key = noteKey(brand.id, item);
+  const entry = entries.get(key);
+  return '<div class="collection-note-field"' + (entry ? "" : " hidden") + '>' +
+    commentMarkup(entry?.note, "collection-note-input") +
+    ratingMarkup(key, entry?.rating, item.name) + '</div>';
 }
 
 export function bindCollectionNotes(brand, collection) {
@@ -87,23 +128,38 @@ export function bindCollectionNotes(brand, collection) {
             brandUrl: "/brands/" + encodeURIComponent(brand.urlSlug || brand.id) + "/",
             name: item.name, concentration: item.concentration || "",
             year: item.year || "", genre: item.genre || "", scentNotes: item.notes || "",
-            collectionName: item.collectionName || "", note: ""
+            collectionName: item.collectionName || "", note: "", rating: ""
           });
           saveNotes();
         }
         field.hidden = false;
-        input.value = entries.get(key)?.note || "";
+        syncRow(row);
       } else {
         if (!removeEntry(key)) { checkbox.checked = true; return; }
-        field.hidden = true;
-        input.value = "";
+        syncRow(row);
       }
     });
     input.addEventListener("input", () => {
+      fitComment(input);
       const entry = entries.get(key);
       if (entry) { entry.note = input.value; saveNotes(); }
     });
+    bindRating(row, key);
   });
+  requestAnimationFrame(fitVisibleComments);
+}
+
+function syncRow(row) {
+  const entry = entries.get(row.dataset.noteKey);
+  const checkbox = row.querySelector(".tested-checkbox");
+  const field = row.querySelector(".collection-note-field");
+  const input = row.querySelector(".collection-note-input");
+  if (!checkbox || !field || !input) return;
+  checkbox.checked = Boolean(entry);
+  field.hidden = !entry;
+  input.value = entry?.note || "";
+  row.querySelectorAll(".notes-ratings input").forEach(radio => { radio.checked = radio.value === entry?.rating; });
+  fitComment(input);
 }
 
 function exportNotes() {
@@ -121,7 +177,8 @@ function exportNotes() {
       lines.push(entry.name + (entry.concentration ? " (" + entry.concentration + ")" : ""));
       if (entry.genre) lines.push(entry.genre);
       if (entry.scentNotes) lines.push(entry.scentNotes);
-      lines.push("My notes: " + (entry.note || "No notes added"), "");
+      if (RATINGS.includes(entry.rating)) lines.push("Rating: " + entry.rating);
+      lines.push("Comment: " + (entry.note || "No comment added"), "");
     });
   });
   const url = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" }));
@@ -137,9 +194,10 @@ function exportNotes() {
 function updateNotesBar() {
   if (!bar) return;
   const count = entries.size;
-  bar.hidden = count === 0;
-  document.body.classList.toggle("has-saved-notes", count > 0);
-  bar.querySelector(".notes-bar-count").textContent = count + (count === 1 ? " tested" : " tested");
+  const visible = count > 0 && !onNotesPage();
+  bar.hidden = !visible;
+  document.body.classList.toggle("has-saved-notes", visible);
+  bar.querySelector(".notes-bar-count").textContent = count + " checked";
   bar.querySelector(".notes-bar-warning").hidden = storageAvailable;
 }
 
@@ -149,25 +207,22 @@ export function initMyNotes() {
   bar.className = "notes-bar";
   bar.setAttribute("aria-label", "My Notes shortcuts");
   bar.innerHTML = '<div class="notes-bar-inner"><span class="notes-bar-count" aria-live="polite"></span>' +
-    '<a href="/my-notes/">View list</a><button type="button" class="notes-export">Export</button>' +
-    '<span class="notes-bar-warning" hidden>Storage unavailable. Export to keep your notes.</span></div>';
+    '<a href="/my-notes/">View list</a><button type="button" class="notes-clear">Clear list</button>' +
+    '<span class="notes-bar-warning" hidden>Storage unavailable. Open My Notes to export.</span></div>';
   document.body.append(bar);
-  bar.querySelector(".notes-export").addEventListener("click", exportNotes);
+  bar.querySelector(".notes-clear").addEventListener("click", () => {
+    if (!entries.size || !window.confirm("Clear the entire list? All checked fragrances, comments and ratings will be removed from this browser.")) return;
+    entries.clear();
+    saveNotes();
+    document.querySelectorAll(".perfume-collection-item[data-note-key]").forEach(syncRow);
+  });
   updateNotesBar();
+  window.addEventListener("resize", fitVisibleComments);
   window.addEventListener("storage", event => {
     if (event.key !== STORAGE_KEY && event.key !== null) return;
     loadNotes();
     updateNotesBar();
-    document.querySelectorAll(".perfume-collection-item[data-note-key]").forEach(row => {
-      const entry = entries.get(row.dataset.noteKey);
-      const checkbox = row.querySelector(".tested-checkbox");
-      const field = row.querySelector(".collection-note-field");
-      const input = row.querySelector(".collection-note-input");
-      if (!checkbox || !field || !input) return;
-      checkbox.checked = Boolean(entry);
-      field.hidden = !entry;
-      input.value = entry?.note || "";
-    });
+    document.querySelectorAll(".perfume-collection-item[data-note-key]").forEach(syncRow);
     const page = document.querySelector(".my-notes-page");
     if (page) renderMyNotes(page.parentElement);
   });
@@ -175,6 +230,7 @@ export function initMyNotes() {
 
 export function renderMyNotes(container) {
   document.title = "My Notes — PerfumeShots";
+  updateNotesBar();
   const groups = new Map();
   [...entries.values()].sort((a, b) => a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name))
     .forEach(entry => {
@@ -191,29 +247,27 @@ export function renderMyNotes(container) {
       const url = typeof brand.brandUrl === "string" && /^\/brands\/[a-z0-9-]+\/$/.test(brand.brandUrl) ? brand.brandUrl : "/brands/";
       return '<section class="my-notes-brand"><h2><a href="' + escapeHtml(url) + '">' + escapeHtml(brand.brandName) + '</a></h2>' +
         items.map(entry => '<article class="my-notes-entry" data-note-key="' + escapeHtml(entry.key) + '">' +
-          '<h3>' + escapeHtml(entry.name) + (entry.concentration ? " (" + escapeHtml(entry.concentration) + ")" : "") + '</h3>' +
+          '<div class="my-notes-entry-heading"><h3>' + escapeHtml(entry.name) + (entry.concentration ? " (" + escapeHtml(entry.concentration) + ")" : "") + '</h3>' +
+          '<label class="tested-control"><input type="checkbox" class="tested-checkbox" checked><span class="notes-sr-only">' +
+          escapeHtml("Keep " + entry.name + " in the list") + '</span></label></div>' +
           '<p class="my-notes-reference">' + escapeHtml([entry.genre, entry.scentNotes].filter(Boolean).join(" · ")) + '</p>' +
-          '<label>My notes<textarea class="my-notes-input" rows="3" maxlength="5000" placeholder="What did you think of this fragrance?">' +
-          escapeHtml(entry.note) + '</textarea></label><button type="button" class="notes-remove">Remove</button></article>').join("") + '</section>';
-    }).join("") : '<p class="my-notes-empty">No fragrances tested yet. Visit <a href="/brands/diptyque/">Diptyque</a> and tick a fragrance to start your notes.</p>') +
+          commentMarkup(entry.note, "my-notes-input") + ratingMarkup(entry.key, entry.rating, entry.name) + '</article>').join("") + '</section>';
+    }).join("") : '<p class="my-notes-empty">No fragrances checked yet. Visit <a href="/brands/diptyque/">Diptyque</a> to start your notes.</p>') +
     '</section>';
   container.querySelector(".my-notes-page .notes-export").addEventListener("click", exportNotes);
   container.querySelectorAll(".my-notes-entry").forEach(row => {
     const key = row.dataset.noteKey;
-    row.querySelector(".my-notes-input").addEventListener("input", event => {
+    const input = row.querySelector(".my-notes-input");
+    input.addEventListener("input", () => {
+      fitComment(input);
       const entry = entries.get(key);
-      if (entry) { entry.note = event.target.value; saveNotes(); }
+      if (entry) { entry.note = input.value; saveNotes(); }
     });
-    row.querySelector(".notes-remove").addEventListener("click", () => {
+    row.querySelector(".tested-checkbox").addEventListener("change", event => {
       if (removeEntry(key)) renderMyNotes(container);
+      else event.target.checked = true;
     });
+    bindRating(row, key);
   });
+  requestAnimationFrame(fitVisibleComments);
 }
-
-export function noteTitleMarkup(item, brand, titleMarkup) {
-  if (!isNotesPilot(brand.id)) return titleMarkup;
-  const checked = entries.has(noteKey(brand.id, item)) ? " checked" : "";
-  return '<label class="tested-label"><input type="checkbox" class="tested-checkbox"' + checked +
-    '><span class="tested-label-title">' + titleMarkup + '</span><span class="notes-sr-only"> tested</span></label>';
-}
-

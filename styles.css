@@ -610,7 +610,24 @@ body.menu-is-open .notes-bar { display: none; }
   font-weight: 400;
   cursor: pointer;
 }
-.notes-ratings input { margin: 0; accent-color: #333; }
+.notes-ratings input[type="radio"], .tested-checkbox {
+  min-width: 0;
+  padding: 0;
+  border: revert;
+  border-radius: revert;
+  margin: 0;
+  accent-color: #333;
+}
+.notes-ratings input[type="radio"] {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 auto;
+}
+.collection-note-field .notes-ratings label, .my-notes-entry .notes-ratings label {
+  gap: .4rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
 .my-notes-entry-heading {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 2.75rem;

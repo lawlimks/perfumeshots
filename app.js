@@ -1,3 +1,4 @@
+import { isNotesPilot, noteKey, noteTitleMarkup, noteFieldMarkup, bindCollectionNotes, initMyNotes, renderMyNotes } from "./my-notes.js?v=20261219";
 const app = document.querySelector("#app");
 let data = { launches: [], brands: [], stores: [], articles: [] };
 const homeHeroImage = "https://pub-437a56093e434d13b968029d18f3bbf8.r2.dev/assets/vyrao_banner.webp";
@@ -180,6 +181,7 @@ function render() {
   if (section === "stores" || section === "stockists") return id ? renderStore(id) : renderStores();
   if (section === "articles") return id ? renderArticle(id) : renderArticles();
   if (section === "contact") return renderContact();
+  if (section === "my-notes") return renderMyNotes(app);
   app.innerHTML = `<h1>Page not found</h1><p><a href="/">Back to new launches</a></p>`;
 }
 function renderContact() {
@@ -345,8 +347,9 @@ function renderBrand(id) {
     ${hero ? `<img class="brand-hero" src="${hero}" alt="${esc(brand.name)} campaign image" loading="lazy">` : ""}
     ${stores.length ? `<section class="brand-location-groups" aria-label="Where to find ${esc(brand.name)}">${renderStoreGroup("Multi-brand retailer", retailers)}${renderStoreGroup("Brand Boutiques", boutiques)}</section>` : `<h2>Find this brand</h2>${empty("No stores are listed for this brand yet.")}`}
     ${featured.length ? `<h2>Featured fragrances</h2><ul class="featured-fragrance-list">${featured.map(item => featuredCard(item, brand)).join("")}</ul>` : ""}
-    ${perfumeCollection.length ? `<section class="perfume-collection"><h2>PERFUME COLLECTION</h2>${brand.perfumeCollectionNote ? `<p class="perfume-collection-note">${esc(brand.perfumeCollectionNote)}</p>` : ""}<input class="collection-search" id="collection-search" type="search" autocomplete="off" aria-label="Search perfume, collection, genre or notes" placeholder="Search perfume, collection, genre or notes"><p class="collection-search-count" aria-live="polite">${perfumeCollection.length} perfumes</p><ol class="perfume-collection-list">${perfumeCollection.map(item => `<li class="perfume-collection-item" data-search="${esc([item.name,item.year,item.collectionName,item.concentration,item.genre,item.notes,item.status].filter(Boolean).join(" "))}"><time>${esc(item.year)}</time><div><strong>${esc(item.name)}${item.concentration ? ` (${esc(item.concentration)})` : ""}</strong>${item.collectionName ? `<span class="perfume-collection-collection${item.collectionName === "Les Essences de Diptyque" ? " perfume-collection-essences" : ""}">${esc(item.collectionName)}</span>` : ""}<span>${esc(item.genre)}</span><span class="perfume-collection-notes">${esc(item.notes)}</span>${item.status ? `<span class="perfume-collection-status">${esc(item.status)}</span>` : ""}</div></li>`).join("")}</ol></section>` : ""}
+    ${perfumeCollection.length ? `<section class="perfume-collection"><h2>PERFUME COLLECTION</h2>${brand.perfumeCollectionNote ? `<p class="perfume-collection-note">${esc(brand.perfumeCollectionNote)}</p>` : ""}<input class="collection-search" id="collection-search" type="search" autocomplete="off" aria-label="Search perfume, collection, genre or notes" placeholder="Search perfume, collection, genre or notes"><p class="collection-search-count" aria-live="polite">${perfumeCollection.length} perfumes</p><ol class="perfume-collection-list">${perfumeCollection.map(item => `<li class="perfume-collection-item"${isNotesPilot(brand.id) ? ` data-note-key="${esc(noteKey(brand.id, item))}"` : ""} data-search="${esc([item.name,item.year,item.collectionName,item.concentration,item.genre,item.notes,item.status].filter(Boolean).join(" "))}"><time>${esc(item.year)}</time><div>${noteTitleMarkup(item, brand, `<strong>${esc(item.name)}${item.concentration ? ` (${esc(item.concentration)})` : ""}</strong>`)}${item.collectionName ? `<span class="perfume-collection-collection${item.collectionName === "Les Essences de Diptyque" ? " perfume-collection-essences" : ""}">${esc(item.collectionName)}</span>` : ""}<span>${esc(item.genre)}</span><span class="perfume-collection-notes">${esc(item.notes)}</span>${item.status ? `<span class="perfume-collection-status">${esc(item.status)}</span>` : ""}${noteFieldMarkup(item, brand)}</div></li>`).join("")}</ol></section>` : ""}
 `;
+  bindCollectionNotes(brand, perfumeCollection);
   const locationAccordions = [...document.querySelectorAll(".brand-location-group")];
   locationAccordions.forEach(accordion => accordion.addEventListener("toggle", () => {
     if (accordion.open) locationAccordions.forEach(other => { if (other !== accordion) other.open = false; });
@@ -462,6 +465,7 @@ function renderStore(id) {
     <h2>Recent discoveries</h2>${launches.length ? `<div class="launch-list-scroll"><ul class="launch-list">${launchHeading()}${launches.map(launchRow).join("")}</ul></div>` : empty("No recent discoveries are listed for this store yet.")}`;
 }
 
+initMyNotes();
 window.addEventListener("popstate", render);
 fetch("/data.json", { cache: "no-cache" }).then(response => {
   if (!response.ok) throw new Error("Unable to load site data");

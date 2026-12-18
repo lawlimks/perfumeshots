@@ -461,3 +461,112 @@ footer { padding-block: 5.5rem; border-top: 1px solid #ddd; color: #555; font-si
   .stockists-page-banner-inner, .stockist-identity-inner { padding: 1.5rem 0 1.8rem; }
   .stockist-accordion-content { padding: 1rem; }
 }
+
+
+/* My Notes */
+.notes-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.tested-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  cursor: pointer;
+}
+.tested-checkbox {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  accent-color: #333;
+  flex: 0 0 auto;
+}
+.collection-note-field {
+  margin-top: .8rem;
+  max-width: 38rem;
+}
+.collection-note-field label, .my-notes-entry label {
+  display: block;
+  color: #555;
+  font-size: .92rem;
+  font-weight: 600;
+}
+.collection-note-input, .my-notes-input {
+  display: block;
+  width: 100%;
+  margin-top: .35rem;
+  padding: .7rem .8rem;
+  border: 1px solid #bbb;
+  border-radius: 0;
+  background: #fff;
+  color: #333;
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.5;
+  resize: vertical;
+}
+.collection-note-input:focus, .my-notes-input:focus {
+  outline: 2px solid #555;
+  outline-offset: 2px;
+}
+.collection-note-field[hidden], .notes-bar[hidden], .notes-bar-warning[hidden] { display: none; }
+.my-notes-page { max-width: 48rem; }
+.my-notes-disclaimer { color: #666; font-style: italic; }
+.my-notes-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .8rem;
+  margin: 1.2rem 0;
+}
+.my-notes-actions button, .notes-bar button, .notes-remove {
+  border: 1px solid #555;
+  background: #fff;
+  color: #333;
+  padding: .5rem .9rem;
+  font: inherit;
+  cursor: pointer;
+}
+.my-notes-actions button:disabled { opacity: .5; cursor: default; }
+.my-notes-brand { margin-top: 2rem; }
+.my-notes-entry { padding: 1rem 0; border-top: 1px solid #ddd; }
+.my-notes-entry h3 { margin: 0; }
+.my-notes-reference { margin: .25rem 0 .75rem; color: #666; }
+.notes-remove { margin-top: .6rem; font-size: .85rem; }
+.notes-save-state, .notes-bar-warning { color: #75501e; font-size: .85rem; }
+.notes-bar {
+  position: fixed;
+  z-index: 20;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: .65rem 1rem calc(.65rem + env(safe-area-inset-bottom, 0px));
+  background: #fff;
+  border-top: 1px solid #ccc;
+  box-shadow: 0 -2px 12px #0000000d;
+}
+.notes-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  width: min(100%, 64rem);
+  margin-inline: auto;
+}
+.notes-bar-count { font-weight: 700; }
+.notes-bar a { color: #333; }
+body.has-saved-notes { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); }
+body.menu-is-open .notes-bar { display: none; }
+@media (max-width: 48rem) {
+  .perfume-collection-item[data-note-key] { grid-template-columns: 3rem minmax(0, 1fr); gap: .5rem; }
+  body.has-saved-notes { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+  .notes-bar-inner { gap: .5rem .9rem; }
+}

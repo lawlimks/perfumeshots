@@ -177,7 +177,7 @@ function exportNotes() {
       lines.push(entry.name + (entry.concentration ? " (" + entry.concentration + ")" : ""));
       if (entry.genre) lines.push(entry.genre);
       if (entry.scentNotes) lines.push(entry.scentNotes);
-      if (RATINGS.includes(entry.rating)) lines.push("Rating: " + entry.rating);
+      lines.push("Rating: " + (RATINGS.includes(entry.rating) ? entry.rating : "Not Rated"));
       lines.push("Comment: " + (entry.note || "No comment added"), "");
     });
   });

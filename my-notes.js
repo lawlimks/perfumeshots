@@ -53,11 +53,12 @@ function removeEntry(key) {
   return true;
 }
 
-export function noteTitleMarkup(item, brand, titleMarkup) {
-  if (!isNotesPilot(brand.id)) return titleMarkup;
+export function noteCheckboxMarkup(item, brand) {
+  if (!isNotesPilot(brand.id)) return "";
   const checked = entries.has(noteKey(brand.id, item)) ? " checked" : "";
-  return '<label class="tested-label"><input type="checkbox" class="tested-checkbox"' + checked +
-    '><span class="tested-label-title">' + titleMarkup + '</span><span class="notes-sr-only"> tested</span></label>';
+  const name = item.name + (item.concentration ? " (" + item.concentration + ")" : "");
+  return '<label class="tested-control"><input type="checkbox" class="tested-checkbox"' + checked +
+    '><span class="notes-sr-only">' + escapeHtml("Mark " + name + " as tested") + '</span></label>';
 }
 
 export function noteFieldMarkup(item, brand) {
@@ -208,3 +209,11 @@ export function renderMyNotes(container) {
     });
   });
 }
+
+export function noteTitleMarkup(item, brand, titleMarkup) {
+  if (!isNotesPilot(brand.id)) return titleMarkup;
+  const checked = entries.has(noteKey(brand.id, item)) ? " checked" : "";
+  return '<label class="tested-label"><input type="checkbox" class="tested-checkbox"' + checked +
+    '><span class="tested-label-title">' + titleMarkup + '</span><span class="notes-sr-only"> tested</span></label>';
+}
+

@@ -579,3 +579,52 @@ body.menu-is-open .notes-bar { display: none; }
   body.has-saved-notes { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
   .notes-bar-inner { gap: .5rem .9rem; }
 }
+
+
+/* Compact comments and quick ratings */
+.collection-note-field { margin-top: .55rem; }
+.notes-comment { display: block; }
+.collection-note-input, .my-notes-input {
+  min-height: 2.5rem;
+  margin-top: 0;
+  padding: .55rem .7rem;
+  overflow: hidden;
+  resize: none;
+}
+.notes-ratings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem 1rem;
+  min-width: 0;
+  margin: .45rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.collection-note-field .notes-ratings label, .my-notes-entry .notes-ratings label {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  color: #444;
+  font-size: .92rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+.notes-ratings input { margin: 0; accent-color: #333; }
+.my-notes-entry-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.75rem;
+  align-items: start;
+  gap: .5rem;
+}
+.my-notes-entry .tested-control { display: flex; }
+.notes-bar { background: #e5e5e5; }
+.notes-bar button.notes-clear {
+  padding: .4rem 0;
+  border: 0;
+  background: transparent;
+  color: #333;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.notes-bar button.notes-clear:hover, .notes-bar button.notes-clear:focus-visible { color: #000; }

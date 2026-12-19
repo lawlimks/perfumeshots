@@ -728,3 +728,23 @@ body.menu-is-open .notes-bar { display: none; }
 @media (max-width: 36rem) {
   .notes-entry-form { padding: 1rem; gap: .8rem; }
 }
+
+
+.notes-new-entry-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #ccc;
+}
+.notes-new-entry {
+  padding: .55rem .9rem;
+  border: 1px solid #555;
+  background: #fff;
+  color: #333;
+  font: inherit;
+  cursor: pointer;
+}
+.notes-entry-form input[type="text"], .notes-entry-form textarea { margin-top: 0; }

@@ -1,4 +1,4 @@
-import { isNotesPilot, noteKey, noteCheckboxMarkup, noteFieldMarkup, bindCollectionNotes, initMyNotes, renderMyNotes } from "./my-notes.js?v=20261219-export";
+import { isNotesPilot, noteKey, noteCheckboxMarkup, noteFieldMarkup, bindCollectionNotes, initMyNotes, renderMyNotes } from "./my-notes.js?v=20261219-entry";
 const app = document.querySelector("#app");
 let data = { launches: [], brands: [], stores: [], articles: [] };
 const homeHeroImage = "https://pub-437a56093e434d13b968029d18f3bbf8.r2.dev/assets/vyrao_banner.webp";
@@ -181,7 +181,7 @@ function render() {
   if (section === "stores" || section === "stockists") return id ? renderStore(id) : renderStores();
   if (section === "articles") return id ? renderArticle(id) : renderArticles();
   if (section === "contact") return renderContact();
-  if (section === "my-notes") return renderMyNotes(app);
+  if (section === "my-notes") return renderMyNotes(app, data.brands);
   app.innerHTML = `<h1>Page not found</h1><p><a href="/">Back to new launches</a></p>`;
 }
 function renderContact() {

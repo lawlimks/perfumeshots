@@ -1,3 +1,4 @@
+import yealnBrand from "./yealn-zhang.json";
 const COLLECTION_COOKIE = "perfumeshots_collection";
 const SESSION_SECONDS = 60 * 60 * 24 * 7;
 const PAGE_PATHS = new Set([
@@ -142,6 +143,23 @@ async function handleContact(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/yealn-zhang.json") return new Response("Not found", { status: 404, headers: headers() });
+    if (url.pathname === "/api/unlisted-brand") {
+      if (request.method !== "GET" || url.searchParams.get("slug") !== yealnBrand.urlSlug) return new Response("Not found", { status: 404, headers: headers() });
+      return new Response(JSON.stringify(yealnBrand), { headers: headers({ "Content-Type": "application/json; charset=utf-8" }) });
+    }
+    if (url.pathname === "/brands/yealn.zhang" || url.pathname === "/brands/yealn.zhang/") {
+      if (!["GET", "HEAD"].includes(request.method)) return new Response("Method not allowed", { status: 405, headers: headers({ Allow: "GET, HEAD" }) });
+      const asset = await env.ASSETS.fetch(new Request(new URL("/", url), request));
+      const response = withNoIndex(asset);
+      if (request.method === "HEAD") return response;
+      return new HTMLRewriter()
+        .on("html", { element(element) { element.setAttribute("data-unlisted-brand", yealnBrand.urlSlug); } })
+        .on("title", { element(element) { element.setInnerContent("yealn.zhang — PerfumeShots"); } })
+        .on('meta[name="description"]', { element(element) { element.setAttribute("content", "The yealn.zhang fragrance collection, with English scent notes."); } })
+        .on("head", { element(element) { element.append('<meta name="robots" content="noindex,nofollow">', { html: true }); } })
+        .transform(response);
+    }
     if (url.pathname === "/stockists/diptyque" || url.pathname === "/stockists/diptyque/" || url.pathname === "/stockists/diptyque/index.html") {
       return new Response(null, { status: 301, headers: { Location: "/brands/diptyque/", "Cache-Control": "public, max-age=3600" } });
     }

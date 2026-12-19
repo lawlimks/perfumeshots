@@ -30555,17 +30555,6 @@
       "perfumeCollectionNote": ""
     },
     {
-      "id": "scent-chant",
-      "name": "Scent Chant",
-      "url": "",
-      "website": "",
-      "description": "",
-      "directoryCheckedAt": "",
-      "availabilityCheckedAt": "",
-      "assortmentOnly": false,
-      "featuredPerfumes": []
-    },
-    {
       "id": "borntostandout",
       "name": "Borntostandout",
       "url": "",
@@ -38218,7 +38207,7 @@
     },
     {
       "id": "chloe",
-      "name": "Chloé",
+      "name": "Chloé Atelier des Fleurs",
       "url": "",
       "website": "https://www.chloe.com/",
       "description": "",
@@ -38431,7 +38420,11 @@
           "notes": "Lemon Verbena · Bergamot · Lemon · Musk"
         }
       ],
-      "perfumeCollectionNote": ""
+      "perfumeCollectionNote": "",
+      "urlSlug": "chloe",
+      "urlAliases": [
+        "chlo"
+      ]
     },
     {
       "id": "james-heeley",
@@ -40095,7 +40088,7 @@
     },
     {
       "id": "dior",
-      "name": "La Collection Privée Christian Dior",
+      "name": "Christian Dior La Collection Privée",
       "url": "",
       "website": "https://www.dior.com/",
       "description": "",
@@ -41411,7 +41404,7 @@
     },
     {
       "id": "yves-saint-laurent",
-      "name": "Le Vestiaire des Parfums by YSL",
+      "name": "YSL Le Vestiaire des Parfums",
       "url": "",
       "website": "https://www.yslbeauty.com/",
       "description": "",
@@ -41684,7 +41677,7 @@
     },
     {
       "id": "givenchy",
-      "name": "La Collection Particulière by Givenchy",
+      "name": "Givenchy La Collection Particulière",
       "url": "",
       "website": "https://www.givenchybeauty.com/",
       "description": "",
@@ -42942,7 +42935,6 @@
         "rahasya",
         "nasomatto",
         "ordiolab",
-        "scent-chant",
         "kismet-olfactive",
         "gabar",
         "parfums-quartana",

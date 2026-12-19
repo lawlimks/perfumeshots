@@ -1,4 +1,4 @@
-import { isNotesPilot, noteKey, noteCheckboxMarkup, noteFieldMarkup, bindCollectionNotes, initMyNotes, renderMyNotes } from "./my-notes.js?v=20261219-entry";
+import { isNotesPilot, noteKey, noteCheckboxMarkup, noteFieldMarkup, bindCollectionNotes, initMyNotes, renderMyNotes } from "./my-notes.js?v=20261219-stream";
 const app = document.querySelector("#app");
 let data = { launches: [], brands: [], stores: [], articles: [] };
 const homeHeroImage = "https://pub-437a56093e434d13b968029d18f3bbf8.r2.dev/assets/vyrao_banner.webp";

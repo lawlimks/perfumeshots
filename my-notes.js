@@ -1,5 +1,5 @@
 const STORAGE_KEY = "perfumeshots.my-notes.v1";
-const PILOT_BRAND = "diptyque";
+const NOTES_BRANDS = new Set(["diptyque", "yealn-zhang"]);
 const RATINGS = ["Love", "Maybe", "Pass"];
 let entries = new Map();
 let storageReadable = true;
@@ -11,7 +11,7 @@ const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, character =>
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[character]));
 
-export const isNotesPilot = brandId => brandId === PILOT_BRAND;
+export const supportsCollectionNotes = brandId => NOTES_BRANDS.has(brandId);
 export const noteKey = (brandId, item) => JSON.stringify([brandId, item.name, item.concentration || ""]);
 const onNotesPage = () => /^\/my-notes(?:\/|$)/.test(location.pathname);
 
@@ -95,7 +95,7 @@ function bindRating(row, key) {
 }
 
 export function noteCheckboxMarkup(item, brand) {
-  if (!isNotesPilot(brand.id)) return "";
+  if (!supportsCollectionNotes(brand.id)) return "";
   const checked = entries.has(noteKey(brand.id, item)) ? " checked" : "";
   const name = item.name + (item.concentration ? " (" + item.concentration + ")" : "");
   return '<label class="tested-control"><input type="checkbox" class="tested-checkbox"' + checked +
@@ -103,7 +103,7 @@ export function noteCheckboxMarkup(item, brand) {
 }
 
 export function noteFieldMarkup(item, brand) {
-  if (!isNotesPilot(brand.id)) return "";
+  if (!supportsCollectionNotes(brand.id)) return "";
   const key = noteKey(brand.id, item);
   const entry = entries.get(key);
   return '<div class="collection-note-field"' + (entry ? "" : " hidden") + '>' +
@@ -112,7 +112,7 @@ export function noteFieldMarkup(item, brand) {
 }
 
 export function bindCollectionNotes(brand, collection) {
-  if (!isNotesPilot(brand.id)) return;
+  if (!supportsCollectionNotes(brand.id)) return;
   const items = new Map(collection.map(item => [noteKey(brand.id, item), item]));
   document.querySelectorAll(".perfume-collection-item[data-note-key]").forEach(row => {
     const key = row.dataset.noteKey;
@@ -127,7 +127,7 @@ export function bindCollectionNotes(brand, collection) {
           entries.set(key, {
             key, brandId: brand.id, brandName: brand.name,
             brandUrl: "/brands/" + encodeURIComponent(brand.urlSlug || brand.id) + "/",
-            name: item.name, concentration: item.concentration || "",
+            name: item.name, originalName: item.originalName || "", concentration: item.concentration || "",
             year: item.year || "", genre: item.genre || "", scentNotes: item.notes || "",
             collectionName: item.collectionName || "", note: "", rating: ""
           });
@@ -175,7 +175,7 @@ function exportNotes() {
   groups.forEach((items, brandName) => {
     lines.push(brandName, "");
     items.forEach(entry => {
-      lines.push(entry.name + (entry.concentration ? " (" + entry.concentration + ")" : ""));
+      lines.push((entry.originalName ? entry.originalName + " | " : "") + entry.name + (entry.concentration ? " (" + entry.concentration + ")" : ""));
       if (entry.genre) lines.push(entry.genre);
       if (entry.scentNotes) lines.push(entry.scentNotes);
       lines.push("Rating: " + (RATINGS.includes(entry.rating) ? entry.rating : "Not Rated"));
@@ -336,11 +336,11 @@ export function renderMyNotes(container, brands) {
       (storageAvailable ? "" : "Browser storage is unavailable. Export your notes before leaving.") + '</span></div>' : "") +
     (entries.size ? [...groups.values()].map(items => {
       const brand = items[0];
-      const url = typeof brand.brandUrl === "string" && /^\/brands\/[a-z0-9-]+\/$/.test(brand.brandUrl) ? brand.brandUrl : "";
+      const url = typeof brand.brandUrl === "string" && /^\/brands\/[a-z0-9-]+(?:\.[a-z0-9-]+)*\/$/.test(brand.brandUrl) ? brand.brandUrl : "";
       return '<section class="my-notes-brand"><h2>' +
         (url ? '<a href="' + escapeHtml(url) + '">' + escapeHtml(brand.brandName) + '</a>' : escapeHtml(brand.brandName)) + '</h2>' +
         items.map(entry => '<article class="my-notes-entry" data-note-key="' + escapeHtml(entry.key) + '">' +
-          '<div class="my-notes-entry-heading"><h3>' + escapeHtml(entry.name) + (entry.concentration ? " (" + escapeHtml(entry.concentration) + ")" : "") + '</h3>' +
+          '<div class="my-notes-entry-heading"><h3>' + (entry.originalName ? '<span lang="zh">' + escapeHtml(entry.originalName) + '</span> · ' : "") + escapeHtml(entry.name) + (entry.concentration ? " (" + escapeHtml(entry.concentration) + ")" : "") + '</h3>' +
           '<label class="tested-control"><input type="checkbox" class="tested-checkbox" checked><span class="notes-sr-only">' +
           escapeHtml("Keep " + entry.name + " in the list") + '</span></label></div>' +
           (entry.genre || entry.scentNotes ? '<p class="my-notes-reference">' + escapeHtml([entry.genre, entry.scentNotes].filter(Boolean).join(" · ")) + '</p>' : "") +

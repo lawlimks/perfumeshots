@@ -5,6 +5,7 @@ let entries = new Map();
 let storageReadable = true;
 let storageAvailable = true;
 let bar;
+let availableBrands = [];
 
 const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, character => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -48,7 +49,7 @@ function saveNotes() {
 function removeEntry(key) {
   const entry = entries.get(key);
   if (!entry) return false;
-  if ((entry.note.trim() || entry.rating) && !window.confirm("Remove this fragrance, its comment and rating?")) return false;
+  if ((entry.manual || entry.note.trim() || entry.rating) && !window.confirm("Remove this fragrance, its comment and rating?")) return false;
   entries.delete(key);
   saveNotes();
   return true;
@@ -228,7 +229,97 @@ export function initMyNotes() {
   });
 }
 
-export function renderMyNotes(container) {
+const normalizeBrand = value => String(value || "").normalize("NFKC").trim().replace(/\s+/g, " ").toLocaleLowerCase();
+const brandPath = brand => "/brands/" + encodeURIComponent(brand.urlSlug || brand.id) + "/";
+
+function manualBrandDetails(name) {
+  const normalized = normalizeBrand(name);
+  const directoryBrand = availableBrands.find(brand => normalizeBrand(brand.name) === normalized);
+  if (directoryBrand) return { brandId: directoryBrand.id, brandName: directoryBrand.name, brandUrl: brandPath(directoryBrand) };
+  const existing = [...entries.values()].find(entry => normalizeBrand(entry.brandName) === normalized);
+  if (existing) return { brandId: existing.brandId, brandName: existing.brandName, brandUrl: existing.brandUrl || "" };
+  return { brandId: "manual:" + normalized, brandName: name, brandUrl: "" };
+}
+
+function newManualKey() {
+  let key;
+  do {
+    key = "manual:" + (globalThis.crypto?.randomUUID?.() || Date.now() + "-" + Math.random().toString(36).slice(2));
+  } while (entries.has(key));
+  return key;
+}
+
+function openEntryDialog(container, key, opener) {
+  const existing = key ? entries.get(key) : null;
+  if (key && (!existing || !existing.manual)) return;
+  const dialog = document.createElement("dialog");
+  dialog.className = "notes-entry-dialog";
+  dialog.setAttribute("aria-labelledby", "notes-entry-title");
+  dialog.innerHTML = '<form class="notes-entry-form">' +
+    '<div class="notes-dialog-heading"><h2 id="notes-entry-title">' + (existing ? "Edit entry" : "New entry") +
+    '</h2><button type="button" class="notes-dialog-close" aria-label="Close">×</button></div>' +
+    '<label>Brand <span aria-hidden="true">*</span><input name="brand" type="text" maxlength="120" required autocomplete="off" placeholder="Brand"></label>' +
+    '<label>Fragrance <span aria-hidden="true">*</span><input name="fragrance" type="text" maxlength="160" required autocomplete="off" placeholder="Fragrance"></label>' +
+    '<label>Prominent notes<input name="prominent" type="text" maxlength="250" placeholder="e.g. Rose, Iris, Sandalwood"></label>' +
+    '<label class="notes-dialog-comment">Comment<textarea name="comment" class="my-notes-input" rows="1" maxlength="5000" placeholder="What did you think of this fragrance?"></textarea></label>' +
+    ratingMarkup(key || "new-entry-dialog", existing?.rating, "this fragrance") +
+    '<div class="notes-dialog-actions"><button type="submit" class="notes-dialog-save">Save</button>' +
+    '<button type="button" class="notes-dialog-cancel">Cancel</button></div></form>';
+  document.body.append(dialog);
+  const form = dialog.querySelector("form");
+  const brandInput = form.elements.namedItem("brand");
+  const fragranceInput = form.elements.namedItem("fragrance");
+  const comment = form.elements.namedItem("comment");
+  brandInput.value = existing?.brandName || "";
+  fragranceInput.value = existing?.name || "";
+  form.elements.namedItem("prominent").value = existing?.scentNotes || "";
+  comment.value = existing?.note || "";
+  let rating = RATINGS.includes(existing?.rating) ? existing.rating : "";
+  form.querySelectorAll(".notes-ratings input").forEach(input => {
+    input.addEventListener("click", () => {
+      if (rating === input.value) { rating = ""; input.checked = false; }
+      else rating = input.value;
+    });
+  });
+  [brandInput, fragranceInput].forEach(input => input.addEventListener("input", () => input.setCustomValidity("")));
+  comment.addEventListener("input", () => fitComment(comment));
+  dialog.querySelector(".notes-dialog-close").addEventListener("click", () => dialog.close());
+  dialog.querySelector(".notes-dialog-cancel").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("close", () => {
+    dialog.remove();
+    if (opener?.isConnected) opener.focus();
+  }, { once: true });
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const brandName = brandInput.value.trim();
+    const name = fragranceInput.value.trim();
+    if (!brandName || !name) {
+      const input = !brandName ? brandInput : fragranceInput;
+      input.setCustomValidity("Please enter a value.");
+      input.reportValidity();
+      return;
+    }
+    const entryKey = key || newManualKey();
+    const details = manualBrandDetails(brandName);
+    entries.set(entryKey, {
+      ...(existing || {}), key: entryKey, manual: true, ...details, name,
+      concentration: existing?.concentration || "", year: existing?.year || "",
+      genre: existing?.genre || "", collectionName: existing?.collectionName || "",
+      scentNotes: form.elements.namedItem("prominent").value.trim(),
+      note: comment.value.trim(), rating
+    });
+    saveNotes();
+    dialog.close();
+    renderMyNotes(container);
+    container.querySelector(".notes-new-entry")?.focus();
+  });
+  dialog.showModal();
+  fitComment(comment);
+  brandInput.focus();
+}
+
+export function renderMyNotes(container, brands) {
+  if (Array.isArray(brands)) availableBrands = brands;
   document.title = "My Notes — PerfumeShots";
   updateNotesBar();
   const groups = new Map();
@@ -239,22 +330,28 @@ export function renderMyNotes(container) {
     });
   container.innerHTML = '<section class="my-notes-page"><h1>My Notes</h1>' +
     '<p class="my-notes-disclaimer">Saved locally in this browser. Clearing your browser data may remove these notes. Export a copy to keep them.</p>' +
-    '<div class="my-notes-actions"><button type="button" class="notes-export"' + (entries.size ? "" : " disabled") +
-    '>Export notes</button><span class="notes-save-state" role="status">' +
+    '<div class="my-notes-actions"><button type="button" class="notes-new-entry">+ New Entry</button>' +
+    '<span class="notes-new-hint">Log a scent not in the directory</span>' +
+    (entries.size ? '<button type="button" class="notes-export">Export notes</button>' : "") +
+    '<span class="notes-save-state" role="status">' +
     (storageAvailable ? "" : "Browser storage is unavailable. Export your notes before leaving.") + '</span></div>' +
     (entries.size ? [...groups.values()].map(items => {
       const brand = items[0];
-      const url = typeof brand.brandUrl === "string" && /^\/brands\/[a-z0-9-]+\/$/.test(brand.brandUrl) ? brand.brandUrl : "/brands/";
-      return '<section class="my-notes-brand"><h2><a href="' + escapeHtml(url) + '">' + escapeHtml(brand.brandName) + '</a></h2>' +
+      const url = typeof brand.brandUrl === "string" && /^\/brands\/[a-z0-9-]+\/$/.test(brand.brandUrl) ? brand.brandUrl : "";
+      return '<section class="my-notes-brand"><h2>' +
+        (url ? '<a href="' + escapeHtml(url) + '">' + escapeHtml(brand.brandName) + '</a>' : escapeHtml(brand.brandName)) + '</h2>' +
         items.map(entry => '<article class="my-notes-entry" data-note-key="' + escapeHtml(entry.key) + '">' +
           '<div class="my-notes-entry-heading"><h3>' + escapeHtml(entry.name) + (entry.concentration ? " (" + escapeHtml(entry.concentration) + ")" : "") + '</h3>' +
           '<label class="tested-control"><input type="checkbox" class="tested-checkbox" checked><span class="notes-sr-only">' +
           escapeHtml("Keep " + entry.name + " in the list") + '</span></label></div>' +
-          '<p class="my-notes-reference">' + escapeHtml([entry.genre, entry.scentNotes].filter(Boolean).join(" · ")) + '</p>' +
-          commentMarkup(entry.note, "my-notes-input") + ratingMarkup(entry.key, entry.rating, entry.name) + '</article>').join("") + '</section>';
-    }).join("") : '<p class="my-notes-empty">No fragrances checked yet. Visit <a href="/brands/diptyque/">Diptyque</a> to start your notes.</p>') +
+          (entry.genre || entry.scentNotes ? '<p class="my-notes-reference">' + escapeHtml([entry.genre, entry.scentNotes].filter(Boolean).join(" · ")) + '</p>' : "") +
+          commentMarkup(entry.note, "my-notes-input") + ratingMarkup(entry.key, entry.rating, entry.name) +
+          (entry.manual ? '<button type="button" class="notes-edit-entry">Edit entry</button>' : "") + '</article>').join("") + '</section>';
+    }).join("") : '<p class="my-notes-empty">You can also select fragrances from the <a href="/brands/diptyque/">Diptyque collection</a>.</p>') +
     '</section>';
-  container.querySelector(".my-notes-page .notes-export").addEventListener("click", exportNotes);
+  const newButton = container.querySelector(".notes-new-entry");
+  newButton.addEventListener("click", () => openEntryDialog(container, null, newButton));
+  container.querySelector(".my-notes-page .notes-export")?.addEventListener("click", exportNotes);
   container.querySelectorAll(".my-notes-entry").forEach(row => {
     const key = row.dataset.noteKey;
     const input = row.querySelector(".my-notes-input");
@@ -267,6 +364,8 @@ export function renderMyNotes(container) {
       if (removeEntry(key)) renderMyNotes(container);
       else event.target.checked = true;
     });
+    const editButton = row.querySelector(".notes-edit-entry");
+    editButton?.addEventListener("click", () => openEntryDialog(container, key, editButton));
     bindRating(row, key);
   });
   requestAnimationFrame(fitVisibleComments);

@@ -335,7 +335,7 @@ function renderBrand(id) {
   const logo = safeExternalUrl(brand.logoImage);
   const hero = safeExternalUrl(brand.heroImage);
   const featured = brand.featuredPerfumes || [];
-  const perfumeCollection = [...(brand.perfumeCollection || [])].sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0) || a.name.localeCompare(b.name));
+  const perfumeCollection = [...(brand.perfumeCollection || [])].sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0) || (a.sequence && b.sequence ? a.sequence - b.sequence : a.name.localeCompare(b.name)));
   app.innerHTML = `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/brands/">Fragrance Directory</a></li><li aria-current="page">${esc(brand.name)}</li></ol></nav>
     <section class="brand-identity-banner">
       <div class="brand-identity-inner">
@@ -348,7 +348,7 @@ function renderBrand(id) {
     ${hero ? `<img class="brand-hero" src="${hero}" alt="${esc(brand.name)} campaign image" loading="lazy">` : ""}
     ${stores.length ? `<section class="brand-location-groups" aria-label="Where to find ${esc(brand.name)}">${renderStoreGroup("Multi-brand retailer", retailers)}${renderStoreGroup("Brand Boutiques", boutiques)}</section>` : ""}
     ${featured.length ? `<h2>Featured fragrances</h2><ul class="featured-fragrance-list">${featured.map(item => featuredCard(item, brand)).join("")}</ul>` : ""}
-    ${perfumeCollection.length ? `<section class="perfume-collection"><h2>PERFUME COLLECTION</h2>${brand.perfumeCollectionNote ? `<p class="perfume-collection-note">${esc(brand.perfumeCollectionNote)}</p>` : ""}<input class="collection-search" id="collection-search" type="search" autocomplete="off" aria-label="Search perfume, collection, genre or notes" placeholder="Search perfume, collection, genre or notes"><p class="collection-search-count" aria-live="polite">${perfumeCollection.length} perfumes</p><ol class="perfume-collection-list">${perfumeCollection.map(item => `<li class="perfume-collection-item"${isNotesPilot(brand.id) ? ` data-note-key="${esc(noteKey(brand.id, item))}"` : ""} data-search="${esc([item.name,item.year,item.collectionName,item.concentration,item.genre,item.notes,item.status].filter(Boolean).join(" "))}"><time>${esc(item.year)}</time>${noteCheckboxMarkup(item, brand)}<div><strong>${esc(item.name)}${item.concentration ? ` (${esc(item.concentration)})` : ""}</strong>${item.collectionName ? `<span class="perfume-collection-collection${item.collectionName === "Les Essences de Diptyque" ? " perfume-collection-essences" : ""}">${esc(item.collectionName)}</span>` : ""}<span>${esc(item.genre)}</span><span class="perfume-collection-notes">${esc(item.notes)}</span>${item.status ? `<span class="perfume-collection-status">${esc(item.status)}</span>` : ""}${noteFieldMarkup(item, brand)}</div></li>`).join("")}</ol></section>` : ""}
+    ${perfumeCollection.length ? `<section class="perfume-collection"><h2>PERFUME COLLECTION</h2>${brand.perfumeCollectionNote ? `<p class="perfume-collection-note">${esc(brand.perfumeCollectionNote)}</p>` : ""}<input class="collection-search" id="collection-search" type="search" autocomplete="off" aria-label="Search perfume, collection, genre or notes" placeholder="Search perfume, collection, genre or notes"><p class="collection-search-count" aria-live="polite">${perfumeCollection.length} perfumes</p><ol class="perfume-collection-list">${perfumeCollection.map(item => `<li class="perfume-collection-item"${isNotesPilot(brand.id) ? ` data-note-key="${esc(noteKey(brand.id, item))}"` : ""} data-search="${esc([item.name,item.year,item.collectionName,item.concentration,item.genre,item.notes,item.status,item.originalName,...Object.values(item.pyramid || {})].filter(Boolean).join(" "))}"><time>${esc(item.year)}</time>${noteCheckboxMarkup(item, brand)}<div><strong>${esc(item.name)}${item.concentration ? ` (${esc(item.concentration)})` : ""}</strong>${item.collectionName ? `<span class="perfume-collection-collection${item.collectionName === "Les Essences de Diptyque" ? " perfume-collection-essences" : ""}">${esc(item.collectionName)}</span>` : ""}<span>${esc(item.genre)}</span><span class="perfume-collection-notes">${esc(item.notes)}</span>${item.status ? `<span class="perfume-collection-status">${esc(item.status)}</span>` : ""}${item.pyramid ? `<details class="scent-pyramid"><summary>Scent notes</summary>${[["Top",item.pyramid.top],["Heart",item.pyramid.mid],["Base",item.pyramid.base]].map(([label,value]) => `<p><strong>${label}</strong> ${esc(value)}</p>`).join("")}</details>` : ""}${noteFieldMarkup(item, brand)}</div></li>`).join("")}</ol></section>` : ""}
 `;
   bindCollectionNotes(brand, perfumeCollection);
   const locationAccordions = [...document.querySelectorAll(".brand-location-group")];
@@ -497,6 +497,17 @@ fetch("/data.json", { cache: "no-cache" }).then(response => {
     }
   } catch (error) {
     console.error("Unable to load Aswan directory data", error);
+  }
+  const unlistedSlug = document.documentElement.dataset.unlistedBrand;
+  if (unlistedSlug && location.pathname.replace(/\/$/, "") === "/brands/" + unlistedSlug) {
+    try {
+      const response = await fetch("/api/unlisted-brand?slug=" + encodeURIComponent(unlistedSlug), { cache: "no-store" });
+      if (!response.ok) throw new Error("Unable to load unlisted brand");
+      const brand = await response.json();
+      if (!siteData.brands.some(item => item.id === brand.id)) siteData.brands.push(brand);
+    } catch (error) {
+      console.error("Unable to load unlisted brand", error);
+    }
   }
   data = siteData;
   render();

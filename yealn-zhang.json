@@ -17,7 +17,12 @@
         "mid": "Oud, Sea Salt, Cedarwood, Sage",
         "base": "Amber, Sandalwood, Oud, Patchouli, Cedarwood"
       },
-      "sequence": 1
+      "sequence": 1,
+      "vibes": "Opens with bright citrus (citron/bergamot) paired with Damask red rose for tension, then shifts into a salty, herbal-aromatic heart of sea salt and sage layered over oud and cedarwood to keep the woods from feeling heavy. The drydown settles into amber, sandalwood, oud, patchouli, and cedarwood—projecting quiet authority with a cleaner, more composed edge than a dense, syrupy oud.",
+      "purchase": {
+        "type": "bottle",
+        "ml": 50
+      }
     },
     {
       "name": "Famous Fragrance",
@@ -31,7 +36,12 @@
         "mid": "Tonka Bean, Cedarwood, Lavender Oil, Orange Blossom",
         "base": "Rose, Sandalwood, Vanilla, Musk, Lavender"
       },
-      "sequence": 2
+      "sequence": 2,
+      "vibes": "Built around a lavender-and-orange-blossom spine running from top to base (clearly echoing the crisp, gender-fluid floral-fougère DNA of YSL Libre). It opens bright and aromatic with neroli-like orange blossom, jasmine, and lavender, warms into a structured heart of tonka bean and dry cedarwood, and finishes on creamy sandalwood, vanilla, and musk threaded with rose and lingering lavender—sleek, assertive, and sharp-suited rather than soft or powdery.",
+      "purchase": {
+        "type": "bottle",
+        "ml": 50
+      }
     },
     {
       "name": "Lingering Scent",
@@ -45,7 +55,8 @@
         "mid": "Cranberry, Red Wine, Iris, Green Apple",
         "base": "Feizixiao Lychee, Grapefruit, Cream, Amber, Jasmine"
       },
-      "sequence": 3
+      "sequence": 3,
+      "vibes": "An unconventional berries-and-red-wine blend softening into a creamy lychee-amber drydown. It opens with a tart-sweet burst of bergamot, blackcurrant, blueberry, and grape lifted by a touch of jasmine sambac, moves into a tipsy, slightly powdery heart of cranberry, green apple, red wine, and iris, and finishes on sweet Feizixiao lychee and grapefruit folded into cream, amber, and jasmine."
     },
     {
       "name": "Taiji",
@@ -59,7 +70,8 @@
         "mid": "Damask Rose, Vetiver, Rose, Raspberry",
         "base": "Patchouli, Rose, Oakmoss"
       },
-      "sequence": 4
+      "sequence": 4,
+      "vibes": "A triple-rose structure (May rose, Damask rose, and core rose) woven from top to bottom—opening with green-rosy geranium and powdery violet, brightening into juicy raspberry and earthy vetiver in the heart, and settling onto a classic, dark patchouli-and-oakmoss chypre drydown. Rich, sensual, and structurally old-school rather than a light modern rose."
     },
     {
       "name": "Wuji",
@@ -73,7 +85,8 @@
         "mid": "Guaiac Wood, Juniper, Sandalwood",
         "base": "Vanilla, Cashmeran, Musk, Red Sandalwood / Rosewood"
       },
-      "sequence": 5
+      "sequence": 5,
+      "vibes": "Opens with a bold, spicy jolt of pink pepper and clove against crisp cypress, melting into a warm, slightly smoky woody heart of guaiac wood, juniper, and sandalwood. The drydown softens into red sandalwood, cashmeran, musk, and a touch of vanilla—balancing sharp, tailored character with grounded warmth."
     },
     {
       "name": "Scent of Zhang Yanlin",
@@ -87,7 +100,8 @@
         "mid": "Blood Orange, Cassis / Blackcurrant Leaf, Moss",
         "base": "Iso E Super / Ambroxan (Ambergris Ketone), Ambergris, Cedarwood, Sweet Wine / Liqueur, Vanilla, Moss"
       },
-      "sequence": 6
+      "sequence": 6,
+      "vibes": "Opens with a crisp, slightly bitter burst of crushed green leaves, yuzu peel, and bitter orange, deepening into juicy blood orange, green cassis leaf, and damp moss in the heart. The drydown anchors that tart citrus-green core in Iso E Super, ambergris, and cedarwood, softened by a subtle boozy sweet-wine and vanilla warmth."
     },
     {
       "name": "Swan Song of the Base Notes",
@@ -101,7 +115,8 @@
         "mid": "Myrrh, Tea Leaf, Orange Blossom",
         "base": "Almond, Peru Balsam, Leather"
       },
-      "sequence": 7
+      "sequence": 7,
+      "vibes": "True to its name, this is built for the drydown. It starts with luminous orange blossom and rich Arabian jasmine, transitions through bitter-sweet myrrh and dry tea leaf in the heart, and settles into a deep, enveloping base of nutty almond, warm Peru balsam, and supple leather."
     },
     {
       "name": "Tianjiao Zhang Yanlin",
@@ -115,7 +130,8 @@
         "mid": "Orchid, Fruity Notes",
         "base": "Oakmoss, Cedarwood, Tonka Bean"
       },
-      "sequence": 8
+      "sequence": 8,
+      "vibes": "Pairs crisp, high-altitude Yunnan-Tibet magnolia with warming spices up top, blooming into a lush heart of orchid and rounded fruity notes. The drydown grounds the florals in earthy oakmoss, cedarwood, and sweet tonka bean for a classic chypre-leaning woody finish."
     },
     {
       "name": "Legendary Water of Zhang Yanlin",
@@ -129,7 +145,8 @@
         "mid": "Honeysuckle, Sage, Lily of the Valley",
         "base": "Galaxolide (White Musk), Orris Root, Floral Notes, Spruce"
       },
-      "sequence": 9
+      "sequence": 9,
+      "vibes": "An airy, contemplative clean-incense composition. Warm, musky ambrette meets cool incense up top, drifting into a dewy herbal-floral heart of honeysuckle, sage, and lily of the valley, before settling onto a crisp, powdery base of white musk, orris root, and evergreen spruce."
     },
     {
       "name": "Talent at the Tip of the Nose",
@@ -143,7 +160,8 @@
         "mid": "Incense, Milky / Lactonic Notes, Leather",
         "base": "Leather, Vanilla"
       },
-      "sequence": 10
+      "sequence": 10,
+      "vibes": "An audacious Chinese-bakery gourmand-meets-leather concept. It opens with the comforting, starchy warmth of sweet red bean paste and freshly baked bread, twists into an unexpected heart of creamy milk notes laced with incense and leather, and finishes on smooth vanilla-kissed leather."
     },
     {
       "name": "Zhang Yanlin’s Melody",
@@ -157,7 +175,8 @@
         "mid": "Green Grape, Milky / Lactonic Notes, Cashmeran / Cashmere, Gardenia",
         "base": "Musk, Frankincense / Olibanum, Ambergris"
       },
-      "sequence": 11
+      "sequence": 11,
+      "vibes": "A bright, playful yet quietly resinous composition. Crisp petitgrain, bergamot, and sparkling fruit open into a plush heart of juicy green grape, creamy milk notes, gardenia, and soft cashmeran, before settling onto a luminous, ethereal base of musk, frankincense, and ambergris."
     },
     {
       "name": "Zhang Yanlin Femme",
@@ -171,7 +190,8 @@
         "mid": "Hyacinth, Melon, Musk",
         "base": "Powdery Notes, White Floral Notes, Plush / Fuzzy Notes, Musk"
       },
-      "sequence": 12
+      "sequence": 12,
+      "vibes": "A light, dewy, and softly powdery floral-musk profile. White florals and iris open into a fresh, watery heart of green hyacinth and sweet melon over musk, settling onto a soft, fuzzy, powdery white-floral and musky drydown that feels clean and easy to wear."
     },
     {
       "name": "Glimpse of the Top Notes",
@@ -185,7 +205,8 @@
         "mid": "Bergamot, Mango, Grape",
         "base": "Iso E Super / Ambroxan (Ambergris Ketone), Ambergris, Cedarwood"
       },
-      "sequence": 13
+      "sequence": 13,
+      "vibes": "Built around a bright, zesty opening that bridges into lush fruit over a clean woody-amber base. Tart-green petitgrain, pomelo/yuzu, and lime give way to bergamot, juicy mango, and grape in the heart, before drying down into crisp cedarwood, ambergris, and Iso E Super."
     },
     {
       "name": "Zhang Yanlin Special Blend",
@@ -199,7 +220,8 @@
         "mid": "Myrrh, Snow Water / Snowmelt, Carrot, Yuzu Peel",
         "base": "Patchouli, Scorched / Charred Wood"
       },
-      "sequence": 14
+      "sequence": 14,
+      "vibes": "A sharp cold-to-charred contrast. An icy, minty, lemon burst up top shifts into a quirky middle of bitter-sweet myrrh, snowmelt, carrot, and yuzu peel, before sinking into an earthy patchouli and scorched-wood base."
     },
     {
       "name": "Talismanic Conquest",
@@ -213,7 +235,8 @@
         "mid": "Citron, Lily",
         "base": "Tonka Bean, Guaiac Wood, Sandalwood"
       },
-      "sequence": 15
+      "sequence": 15,
+      "vibes": "A composed, warm-woody citrus floral. Bright citrus and florals open into citron and lily at the heart, settling onto a smooth, grounding base of tonka bean, guaiac wood, and sandalwood."
     },
     {
       "name": "Grand Champion",
@@ -227,7 +250,8 @@
         "mid": "Bergamot, Black Tea, Vetiver",
         "base": "Cedarwood, Paulownia Wood, Sylvamber / Ambergris Ketone"
       },
-      "sequence": 16
+      "sequence": 16,
+      "vibes": "A crisp, composed tea-and-wood composition. Yerba mate, citrus, and bergamot open into a brisk black-tea and earthy vetiver heart, finishing on dry cedarwood, paulownia wood, and ambergris ketone for a clean, articulate woody trail."
     },
     {
       "name": "Dance of the Heart Notes",
@@ -241,7 +265,8 @@
         "mid": "Violet, Tuberose, Earth / Soil",
         "base": "Ionone (Violet Ketone), Violet, Oud"
       },
-      "sequence": 17
+      "sequence": 17,
+      "vibes": "Pairs dewy green freshness with violet and oud. Water mist, dew, and herbal notes open into a heart of violet, tuberose, and earthy soil, before settling onto ionone, violet, and oud for an agile floral-woody finish with a damp, grounded edge."
     },
     {
       "name": "Zhang Yanlin and the Twelve Scents",
@@ -255,7 +280,8 @@
         "mid": "Clivia / Bush Lily, Musk",
         "base": "Musk, Oakmoss"
       },
-      "sequence": 18
+      "sequence": 18,
+      "vibes": "Opens with Yunnan-Tibet magnolia and spices, moves into a clean, gentle heart of clivia and musk, and finishes on musk and oakmoss for a light, airy nod to classic chypre structure."
     },
     {
       "name": "Famous Fragrance — Continuing the Classic",
@@ -269,7 +295,8 @@
         "mid": "Iris, Wintersweet, Honey, Grandiflorum Jasmine",
         "base": "Iso E Super / Ambroxan (Ambergris Ketone), Cedarwood, Fir"
       },
-      "sequence": 19
+      "sequence": 19,
+      "vibes": "An eastern floral-woody sequel riffing on Famous Fragrance. Plum blossom, ambrette, and blood orange open into a rich heart of iris, wintersweet, honey, and grandiflorum jasmine, drying down onto Iso E Super, cedarwood, and fir for a sweet-floral-meets-cool-conifer contrast."
     },
     {
       "name": "Burst of Red Inspiration",
@@ -283,7 +310,8 @@
         "mid": "Lily of the Valley, Aquatic Notes, Patchouli",
         "base": "Ebony Wood, Orris Root"
       },
-      "sequence": 20
+      "sequence": 20,
+      "vibes": "Bright peony and lily of the valley open into a watery lily-of-the-valley and patchouli heart, before settling onto a deeper base of ebony wood and powdery orris root."
     },
     {
       "name": "The Scent Pet’s Appreciation",
@@ -297,7 +325,8 @@
         "mid": "Galbanum Ketone / Green Galbanum, Moss, Green Notes, Vapor / Mist",
         "base": "Rain-Soaked Earth / Petrichor, Moss, Oakmoss, Cedarwood"
       },
-      "sequence": 21
+      "sequence": 21,
+      "vibes": "A lush, realistic forest-green and petrichor composition. Green grass, tree leaves, and pine needles open into a damp, leafy heart of green notes, moss, and mist, drying down into rain-soaked earth, moss, oakmoss, and cedarwood."
     },
     {
       "name": "Fame from One Scent — Zhang Yanlin",
@@ -311,7 +340,8 @@
         "mid": "Datura / Thorn Apple, Patchouli",
         "base": "Datura / Thorn Apple, Oud"
       },
-      "sequence": 22
+      "sequence": 22,
+      "vibes": "Cool, medicinal, and dark-woody. A brisk mint and medicinal opening leads into a moody heart of datura and earthy patchouli, settling onto datura and oud for a sharp, herbal-woody finish."
     },
     {
       "name": "Zhang Yanlin Homme",
@@ -325,7 +355,8 @@
         "mid": "Angelica, Metallic Notes, White Rose",
         "base": "Rose, Patchouli, Musk"
       },
-      "sequence": 23
+      "sequence": 23,
+      "vibes": "A high-concept contrast of metallic/sanguine imagery and rose. Rust, blood notes, and rose open into angelica, metallic notes, and white rose in the heart, before settling onto a steadier base of rose, patchouli, and musk."
     },
     {
       "name": "Lingering Scent — Endless Fragrance",
@@ -339,7 +370,8 @@
         "mid": "Apple, Rosehip, Grapefruit",
         "base": "Sylvamber / Ambergris Ketone, Oud, Floral Notes"
       },
-      "sequence": 24
+      "sequence": 24,
+      "vibes": "Distinct from the red-splash Residual Fragrance, this pairs bright fruit with a woody-floral base. Guava, lychee, and sweet orange open into apple, rosehip, and grapefruit in the heart, drying down onto Sylvamber, oud, and floral notes."
     },
     {
       "name": "King Yet Not King",
@@ -353,7 +385,8 @@
         "mid": "Oolong Tea, Patchouli",
         "base": "Vetiver, Oakmoss"
       },
-      "sequence": 25
+      "sequence": 25,
+      "vibes": "A restrained, articulate tea-and-moss composition. Green leaves and oolong tea open into oolong and earthy patchouli in the heart, finishing on dry vetiver and oakmoss for a grounded, unsweetened herbal-woody trail."
     },
     {
       "name": "The Perfumer’s Mastery",
@@ -367,7 +400,8 @@
         "mid": "Water Lily, Water Mist, Floral Notes",
         "base": "Amber, Vetiver"
       },
-      "sequence": 26
+      "sequence": 26,
+      "vibes": "Opens with crisp green notes and dewy lotus, drifting into a misty, translucent heart of water lily and soft florals before settling onto a warm amber and earthy vetiver base."
     },
     {
       "name": "Absolute Oud",
@@ -381,7 +415,8 @@
         "mid": "Iris, Pear, Agarwood / Oud",
         "base": "Oud, Patchouli, Sandalwood"
       },
-      "sequence": 27
+      "sequence": 27,
+      "vibes": "Built around a triple-layered oud core from top to base—briefly lifted by green hyacinth, powdery iris, and crisp pear before sinking into a dense, earthy drydown of oud, patchouli, and sandalwood."
     },
     {
       "name": "Imprint of the Feng Qiu Huang Totem",
@@ -395,7 +430,8 @@
         "mid": "Honeysuckle, Cashmeran",
         "base": "Cedarwood, Sea Water"
       },
-      "sequence": 28
+      "sequence": 28,
+      "vibes": "A clean, airy aquatic-floral composition. Crisp bluebell and marine seaweed open into a dewy, soapy-soft heart of honeysuckle and cashmeran, finishing on dry cedarwood and cool sea water."
     },
     {
       "name": "Ultimate Fruit",
@@ -409,7 +445,8 @@
         "mid": "Peach, Jasmine",
         "base": "Red Wine, Cedarwood"
       },
-      "sequence": 29
+      "sequence": 29,
+      "vibes": "A bold, juicy fruit-and-wine blend. Tart-sweet grape and cranberry open into lush peach and jasmine, settling onto a tipsy red-wine and dry cedarwood base."
     },
     {
       "name": "Master Citrus",
@@ -423,7 +460,8 @@
         "mid": "Pomelo / Yuzu, Bergamot",
         "base": "Oud, Vetiver"
       },
-      "sequence": 30
+      "sequence": 30,
+      "vibes": "Launches with a bright, zesty four-citrus burst of lemon, mandarin, pomelo/yuzu, and bergamot before dropping sharply into a grounded, woody-earthy drydown of oud and vetiver."
     },
     {
       "name": "Super Magnolia",
@@ -437,7 +475,8 @@
         "mid": "Jasmine, Tianmu Magnolia",
         "base": "Lily of the Valley, Black Ebony / Dark Sandalwood"
       },
-      "sequence": 31
+      "sequence": 31,
+      "vibes": "A luminous, multi-layered magnolia study. Crisp white magnolia and fresh peony open into a pure floral heart of jasmine and Tianmu magnolia, drying down onto dewy lily of the valley and sleek ebony wood."
     },
     {
       "name": "Heavenly Deity — Eternal Blue Sky (Tengri)",
@@ -451,7 +490,8 @@
         "mid": "Fir, Dry Earth / Soil, Sea Water, Orris Root",
         "base": "Cedarwood, Brandy, Cashmeran / Cashmere Ketone"
       },
-      "sequence": 32
+      "sequence": 32,
+      "vibes": "An expansive steppe-and-water woody scent with a quirky peanut nuance up top. Bluebell, seaweed, hyacinth, and peanut open into fir, dry earth, sea water, and orris root at the heart, settling onto cedarwood, brandy, and cashmeran."
     },
     {
       "name": "Shaman Goddess — Duokuohuo",
@@ -465,7 +505,8 @@
         "mid": "Orris Root, Cashmeran / Cashmere Ketone, Magnolia Biondii (Xin Yi Flower), Pepper, Smoky Notes, Blood Cypress / Red Juniper",
         "base": "Oud, Cashmeran / Cashmere Ketone, Leather, Musk, Damp Earth"
       },
-      "sequence": 33
+      "sequence": 33,
+      "vibes": "A dramatic, ritualistic smoky-spicy leather and oud composition. Tobacco, dry earth, smoke, peanut, and coptis open into orris root, magnolia biondii, pepper, smoke, and blood cypress, finishing on a deep base of oud, cashmeran, leather, musk, and damp earth."
     },
     {
       "name": "Blood Stupa",
@@ -479,7 +520,8 @@
         "mid": "Wintersweet Blossom, Iris",
         "base": "Indole, Honey, Wintersweet"
       },
-      "sequence": 34
+      "sequence": 34,
+      "vibes": "A striking contrast between its fierce title and a honeyed, indolic wintersweet-and-iris core. Wintersweet, ambrette, and blood orange open into wintersweet blossom and iris, drying down on indole, honey, and wintersweet for a rich, warm floral finish."
     },
     {
       "name": "Wrath of the Grand Shaman — Calamity",
@@ -493,7 +535,8 @@
         "mid": "Metallic Notes, Blood Notes, Geranium, Angelica Root, Longan, Smoky Notes, Oud, Fenugreek",
         "base": "Rosewood, Centifolia Rose (May Rose), Angelica Root, Padauk / Palisander, Patchouli, Codonopsis / Dang Shen"
       },
-      "sequence": 35
+      "sequence": 35,
+      "vibes": "An intense, experimental blend colliding herbal roots, metallic/sanguine notes, rose, and dark woods. Bee balm, rust, wood shrub, blood notes, angelica, ginseng, and rose open into metallic notes, blood notes, geranium, angelica root, longan, smoke, oud, and fenugreek, settling onto rosewood, centifolia rose, angelica root, padauk, patchouli, and codonopsis."
     },
     {
       "name": "Shamanic Oracle",
@@ -507,7 +550,8 @@
         "mid": "Green Apple, Pear, Rosehip, Grapefruit",
         "base": "Blackcurrant, White Peach, Cherry, Pineapple"
       },
-      "sequence": 36
+      "sequence": 36,
+      "vibes": "A full-on fruit basket in stark contrast to the ritual artwork. Guava, lychee, and sweet orange open into green apple, pear, rosehip, and grapefruit in the heart, finishing on blackcurrant, white peach, cherry, and pineapple for a bright, juicy fruity profile."
     },
     {
       "name": "Red Shaman — Perching on Oud",
@@ -521,7 +565,8 @@
         "mid": "Gardenia, Ambergris",
         "base": "Gardenia, Iso E Super / Ambroxan (Ambergris Ketone), Ambroxan"
       },
-      "sequence": 37
+      "sequence": 37,
+      "vibes": "A focused composition built around gardenia and ambergris-woody materials. Gardenia and orange blossom open into gardenia and ambergris, settling onto gardenia, Iso E Super, and Ambroxan for a clean, luminous floral-amber drydown."
     },
     {
       "name": "Black Shaman — Bahai Enduli",
@@ -535,7 +580,8 @@
         "mid": "Black Tea, Oolong Tea, Patchouli",
         "base": "Patchouli, Oakmoss, Musk"
       },
-      "sequence": 38
+      "sequence": 38,
+      "vibes": "A dark, composed tea-and-moss blend. Green leaves, galbanum ketone, petitgrain, and oolong tea open into black tea, oolong tea, and patchouli, finishing on patchouli, oakmoss, and musk for an earthy, herbal-woody drydown."
     },
     {
       "name": "Manifestation of the Grand Shaman — Qu Xiong",
@@ -549,7 +595,8 @@
         "mid": "Galbanum Ketone / Green Galbanum, Cedarwood, Moss, Frankincense / Olibanum, Eucalyptus Oil",
         "base": "Ketone Musk, Damp Earth, Ebanol (Sandalwood Aroma Chemical), Tonkin Musk / Musk Accord, Moss, Dry Wood, Oakmoss"
       },
-      "sequence": 39
+      "sequence": 39,
+      "vibes": "The full forest-green and incense-laced Qu Xiong formula. Tree leaves, green grass, pine needles, and incense open into cedarwood, moss, frankincense, eucalyptus oil, and galbanum ketone, drying down on damp earth, moss, oakmoss, dry wood, Ebanol, and musks for a deep, misty woodland finish."
     },
     {
       "name": "Dark Rakshasa",
@@ -563,7 +610,8 @@
         "mid": "Cranberry, Blueberry, Yogurt, Vanilla",
         "base": "Blood Orange, Toffee, Cheese, Caramel"
       },
-      "sequence": 40
+      "sequence": 40,
+      "vibes": "A fierce title paired with a tart-sweet berry, yogurt, and caramel gourmand. Apple, yogurt drink, guava, and orange open into a tangy-sweet heart of cranberry, blueberry, yogurt, and vanilla, drying down on blood orange, toffee, cheese, and caramel."
     },
     {
       "name": "Shamanic Prophecy — Announcing the Mountain Grounds",
@@ -577,7 +625,8 @@
         "mid": "Fir, Green Apple, Petitgrain",
         "base": "Patchouli, Pine, Leather, Musk"
       },
-      "sequence": 41
+      "sequence": 41,
+      "vibes": "A green-rose-and-conifer composition grounding into pine, patchouli, and leather. Green leaves, bergamot, rose, and moss open into fir, green apple, and petitgrain at the heart, settling onto patchouli, pine, leather, and musk."
     },
     {
       "name": "Shamanic Relic — Drum of King Wen",
@@ -591,7 +640,8 @@
         "mid": "Caramel, Ink, Honey, Coffee Beans, Oud",
         "base": "Liqueur Chocolate, Vanilla, Cream, Tonka Bean"
       },
-      "sequence": 42
+      "sequence": 42,
+      "vibes": "A rich, dark-gourmand-meets-ink-and-oud composition. Bitter coffee, dry wood, honey, and dark chocolate open into caramel, ink, honey, coffee beans, and oud, drying down on liqueur chocolate, vanilla, cream, and tonka bean."
     },
     {
       "name": "Jurchen Piety — Ritual Offering",
@@ -605,7 +655,8 @@
         "mid": "Burnt Paper Notes, Baijiu / Chinese Spirit, Sichuan Pepper, Braised Meat / Savory Spiced Broth Notes, Rosemary",
         "base": "Patchouli, Vetiver, Musk"
       },
-      "sequence": 43
+      "sequence": 43,
+      "vibes": "A bold, experimental ritual scent blending spicy herbs, ceremonial smoke, and savory Chinese culinary/spirit notes. Pepper, ginger, bergamot, and thyme open into burnt paper, baijiu, Sichuan pepper, braised meat notes, and rosemary, finishing on patchouli, vetiver, and musk."
     },
     {
       "name": "Shamanic Arcana — Chanting of the Spirit Medium",
@@ -619,7 +670,8 @@
         "mid": "Honeysuckle, Jasmine, Sage, Ylang-Ylang",
         "base": "Galaxolide (White Musk), Musk, Tonkin Musk / Musk Accord"
       },
-      "sequence": 44
+      "sequence": 44,
+      "vibes": "Combines aquatic-incense accents and lush florals over a multi-musk base. Hyacinth, ambrette, seaweed, and incense open into honeysuckle, jasmine, sage, and ylang-ylang, drying down on Galaxolide and musks."
     },
     {
       "name": "Shadow of the Shamanic Invoker",
@@ -633,7 +685,8 @@
         "mid": "Seaweed / Algae, Grapefruit, Rosehip, Cedarwood",
         "base": "Fir, Tree Moss, Cashmeran"
       },
-      "sequence": 45
+      "sequence": 45,
+      "vibes": "Bridges bright citrus and tart fruit into a mossy conifer-and-cashmeran base. Sweet orange, hawthorn, and bergamot open into seaweed, grapefruit, rosehip, and cedarwood, settling onto fir, tree moss, and cashmeran."
     },
     {
       "name": "Shamanic Relic — Whip of King Wu",
@@ -647,7 +700,8 @@
         "mid": "Saffron, Blood Orange, Wine, Cassis / Blackcurrant Leaf, Guava, Glutinous Rice Wine, Moss",
         "base": "Sweet Wine / Liqueur, Sandalwood, Vanilla, Moss, Agarwood / Oud"
       },
-      "sequence": 46
+      "sequence": 46,
+      "vibes": "Layers bitter-green citrus and papyrus into a boozy, saffron-laced fruity heart over a sweet-wine, sandalwood, vanilla, moss, and agarwood base. Green leaves, yuzu peel, bitter orange, and papyrus open into saffron, blood orange, wine, cassis leaf, guava, glutinous rice wine, and moss, drying down on sweet wine, sandalwood, vanilla, moss, and agarwood."
     },
     {
       "name": "Boon of the Sun God",
@@ -661,7 +715,8 @@
         "mid": "Bread, Milky / Lactonic Notes, Mung Bean Cake, Chocolate Cookie",
         "base": "Leather, Vanilla"
       },
-      "sequence": 47
+      "sequence": 47,
+      "vibes": "A straightforward Chinese-pastry and chocolate-cookie gourmand settling onto leather and vanilla. Red bean puree and sweet red bean paste open into bread, milky notes, mung bean cake, and chocolate cookie, finishing on leather and vanilla."
     },
     {
       "name": "High Priest — Casting the Divination",
@@ -675,7 +730,8 @@
         "mid": "Violet, Tuberose, Earth / Soil",
         "base": "Ionone (Violet Ketone), Oud, Sunflower-Seed Musk, Galaxolide (White Musk)"
       },
-      "sequence": 48
+      "sequence": 48,
+      "vibes": "Bright citrus and crisp petitgrain open into a heart of violet, tuberose, and earthy soil, settling onto ionone, oud, and musks for a composed, ritual-tinged floral-woody drydown."
     },
     {
       "name": "Shamanic Invocation — Summoning Spirit Soldiers",
@@ -689,7 +745,8 @@
         "mid": "Green Grape, Bergamot, Mango, Grape",
         "base": "Cedarwood, Iso E Super / Ambroxan (Ambergris Ketone), Ambergris"
       },
-      "sequence": 49
+      "sequence": 49,
+      "vibes": "Crisp citrus and juicy fruit tapering into a clean woody-amber base. Petitgrain, pomelo/yuzu, citrus, and lime open into green grape, bergamot, mango, and grape, drying down on cedarwood, Iso E Super, and ambergris."
     },
     {
       "name": "Legend of the Totem",
@@ -703,7 +760,8 @@
         "mid": "Lily of the Valley, Peony, Walnut, Tuberose, Iris, Jasmine",
         "base": "Orris Root, Cream, Amber, Dark Chocolate, Ambrettolide (Plant Musk)"
       },
-      "sequence": 50
+      "sequence": 50,
+      "vibes": "Blends nutty-earthy accents and lush florals into a cocoa-amber-cream base. Peanut, narcissus, almond, dry earth, and ambrette open into lily of the valley, peony, walnut, tuberose, iris, and jasmine, finishing on orris root, cream, amber, dark chocolate, and ambrettolide."
     },
     {
       "name": "Shamanic Chant — Inspecting the Ritual Hall",
@@ -717,7 +775,8 @@
         "mid": "Hyacinth, Castoreum, Melon, Musk",
         "base": "Powdery Notes, Musk, Plush / Fuzzy Notes"
       },
-      "sequence": 51
+      "sequence": 51,
+      "vibes": "Soft white florals and iris with a deeper animalic turn in the heart before settling onto powdery musk. White florals, iris, and cashmeran open into hyacinth, castoreum, melon, and musk, drying down on powdery notes, musk, and plush textures."
     },
     {
       "name": "Devotee Seeking Sanctuary",
@@ -731,7 +790,8 @@
         "mid": "Angelica, Mint, Newly Melted Snow, Carrot Seed, Yuzu Peel",
         "base": "Ice Mist, Patchouli, Burnt Wood"
       },
-      "sequence": 52
+      "sequence": 52,
+      "vibes": "Pairs icy-minty coolness and rooty herbs with a patchouli-and-charred-wood base. Ice, mint, bergamot, and myrrh open into angelica, mint, melted snow, carrot seed, and yuzu peel, finishing on ice mist, patchouli, and burnt wood."
     },
     {
       "name": "Protection of the Spirit Medium — The Five Immortals",
@@ -745,7 +805,8 @@
         "mid": "Musk, Agarwood / Oud, Oud",
         "base": "Patchouli, Agarwood / Oud, Musk, Castoreum"
       },
-      "sequence": 53
+      "sequence": 53,
+      "vibes": "A dark, woody, and animalic composition. Cassis leaf, petitgrain, and sandalwood open into musk, agarwood, and oud in the heart, drying down on patchouli, agarwood, musk, and castoreum."
     },
     {
       "name": "Shamanic Hymn — Pacifying the Celestial Plate",
@@ -759,7 +820,8 @@
         "mid": "Medicinal Notes, Orange Blossom, Myrrh, Green Tea",
         "base": "Oriental Leather, Almond, Peru Balsam, Musk"
       },
-      "sequence": 54
+      "sequence": 54,
+      "vibes": "Bridges white florals and medicinal green tea into a balsamic almond-leather base. Cashmeran, orange blossom, and grandiflorum jasmine open into medicinal notes, orange blossom, myrrh, and green tea, settling onto oriental leather, almond, Peru balsam, and musk."
     },
     {
       "name": "Shamanic Arcana — Spirit-Possession Dance",
@@ -773,7 +835,8 @@
         "mid": "Pu-erh Tea, White Tea, Patchouli",
         "base": "Musk, Patchouli, Oud"
       },
-      "sequence": 55
+      "sequence": 55,
+      "vibes": "A focused tea-and-dark-wood composition. Oily tea leaves open into Pu-erh tea, white tea, and patchouli in the heart, drying down on musk, patchouli, and oud."
     },
     {
       "name": "Ritual Mask of the Grand Shaman",
@@ -787,7 +850,8 @@
         "mid": "Green Grape, Petitgrain, Mango, Milky / Lactonic Notes, Plush / Fuzzy Notes",
         "base": "Petitgrain, Musk, Powdery Notes, Milky / Lactonic Notes, Moss, Iso E Super / Ambroxan (Ambergris Ketone)"
       },
-      "sequence": 56
+      "sequence": 56,
+      "vibes": "Contrasts its ceremonial mask title with a fruity, milky, powdery drydown over moss and Iso E Super. Petitgrain and bergamot open into green grape, petitgrain, mango, milky notes, and plush textures, finishing on petitgrain, musk, powdery notes, milky notes, moss, and Iso E Super."
     },
     {
       "name": "Hua Mulan",
@@ -801,7 +865,8 @@
         "mid": "Tuberose, Chinese Gardenia, Patchouli, Chinese Ylang-Ylang",
         "base": "Galaxolide (White Musk), Guaiac Wood, Myrrh"
       },
-      "sequence": 57
+      "sequence": 57,
+      "vibes": "Opens with bright, slightly sweet orange blossom before moving into a lush, creamy white-floral core of tuberose, gardenia, and double-dose ylang-ylang, anchored by earthy patchouli, guaiac wood, and resinous myrrh in the drydown."
     },
     {
       "name": "Seeking Buddha at the Temple",
@@ -815,7 +880,8 @@
         "mid": "Vetiver Oil, Angelica, Cinnamon, Phoebe Zhennan (Golden Nanmu), Cardamom, White Magnolia, Qianlong Wood / Exotic Wood",
         "base": "803 Sandalwood (Sandalwood Accord/Material), Oud, Medicinal Notes, Patchouli Oil, Polysantol (Sandalwood Aroma Chemical), Rosewood, Iso E Super / Ambroxan (Ambergris Ketone)"
       },
-      "sequence": 58
+      "sequence": 58,
+      "vibes": "A dense, ceremonial eastern woody-medicinal composition. Resinous myrrh and labdanum meet crisp peppermint up top, unfolding into a rich heart of vetiver oil, angelica, cinnamon, cardamom, white magnolia, and golden nanmu before settling onto a long-lasting base of 803 sandalwood accord, Polysantol, oud, patchouli oil, rosewood, Iso E Super, and medicinal notes."
     },
     {
       "name": "Earthly Kun — The Nobleman’s Way",
@@ -829,7 +895,8 @@
         "mid": "Incense, Citrus, Patchouli, Black Ebony / Dark Sandalwood",
         "base": "Patchouli, Incense, Agarwood / Oud, Black Ebony / Dark Sandalwood, Vetiver"
       },
-      "sequence": 59
+      "sequence": 59,
+      "vibes": "A grounded, dignified woody composition built around tobacco, incense, and dark woods. Bergamot/citron, pepper, and tobacco open into a cool, meditative heart of incense, citrus, patchouli, and dark wood, finishing on a deep, enduring base of patchouli, incense, agarwood, dark wood, and vetiver."
     },
     {
       "name": "Viewing Snow in an Ancient Temple",
@@ -843,7 +910,12 @@
         "mid": "Cypress, Frost / Cold Air, Rainwater",
         "base": "Snowfield, Cedarwood, Moss"
       },
-      "sequence": 60
+      "sequence": 60,
+      "vibes": "An atmospheric, quiet woody scent evoking winter stillness. Papyrus, white sandalwood, and frost open into cypress, rainwater, and cold air at the heart, settling onto a snowy, mossy cedarwood base with softer projection suited for understated wear.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Ice-Soul Fairy Herb",
@@ -857,7 +929,12 @@
         "mid": "Cucumber, Dew, Ice / Mentholated Coolness, Green Leaves, Apple, Ambrette",
         "base": "Honey, Fir, Sage, Papyrus"
       },
-      "sequence": 61
+      "sequence": 61,
+      "vibes": "An icy, aquatic-green composition that warms subtly at the base. Icy mint, sea water, hyacinth, and green grass open into a dewy, crisp heart of cucumber, green leaves, apple, and ambrette, drying down onto honey, fir, sage, and papyrus.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Mist-Veiled Penglai Island",
@@ -871,7 +948,12 @@
         "mid": "Green Grass, White Rose, Sea Salt",
         "base": "Damp Earth, Musk"
       },
-      "sequence": 62
+      "sequence": 62,
+      "vibes": "A clean, understated \"second-skin\" blend of soapy freshness, sea salt, and soft florals. Soapy notes, green accents, and mist open into green grass, white rose, and sea salt, settling onto damp earth and musk with gentler projection for low-key wear.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "National Tea — Da Hong Pao 1949",
@@ -885,7 +967,8 @@
         "mid": "Da Hong Pao Tea, White Magnolia, Musk, Patchouli",
         "base": "Da Hong Pao Tea, Vetiver Oil, Orris Root, Patchouli Oil, Extreme Iso E Super / Ambroxan (Ambergris Ketone)"
       },
-      "sequence": 63
+      "sequence": 63,
+      "vibes": "A full-bodied, long-lasting rock-tea and woody composition. Oolong tea, lily of the valley, and peony open into Da Hong Pao tea, white magnolia, musk, and patchouli, drying down on Da Hong Pao, vetiver oil, orris root, patchouli oil, and intense Iso E Super for strong staying power."
     },
     {
       "name": "Subject Beneath the Skirt",
@@ -899,7 +982,12 @@
         "mid": "Geranium, Jasmine, Green Leaves, Ylang-Ylang, Pine Needles, Rosewood",
         "base": "Tonka Bean, Musk, Rosewood, Peony, Macrocyclic Musk, Oakmoss"
       },
-      "sequence": 64
+      "sequence": 64,
+      "vibes": "A multi-layered fruity, floral-woody, and oakmoss-chypre blend. Blackcurrant, cashmeran, and rose open into a rich heart of geranium, jasmine, green leaves, ylang-ylang, pine needles, and rosewood, finishing on tonka bean, musk, rosewood, peony, macrocyclic musk, and oakmoss.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Peach Banquet of the Jade Pool",
@@ -913,7 +1001,12 @@
         "mid": "Peach, Coconut Milk, Wine, Peony, Melon / Gourd Fruit",
         "base": "Peach, Coconut Milk, Apricot, Honey, Sandalwood"
       },
-      "sequence": 65
+      "sequence": 65,
+      "vibes": "A lush, fruit-and-cream floral-woody composition. Nectarine, Hami melon, and Chinese ylang-ylang open into a vibrant heart of peach, coconut milk, peony, melon/gourd fruit, and a hint of wine, drying down on peach, coconut milk, apricot, honey, and sandalwood.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Emperor Kangxi — Xuanye 1661",
@@ -927,7 +1020,8 @@
         "mid": "Green Leaves, Clove, Rose, Chinese Gardenia, Tonka Bean",
         "base": "Clove, Tonka Bean, Guaiac Wood, Oakmoss, White Sandalwood, Musk"
       },
-      "sequence": 66
+      "sequence": 66,
+      "vibes": "A structured, spice-laced floral-woody-mossy composition. Black pepper, cardamom, and clove open into green leaves, rose, Chinese gardenia, and tonka bean in the heart, settling onto clove, tonka bean, guaiac wood, oakmoss, white sandalwood, and musk."
     },
     {
       "name": "Tobacco Scholar",
@@ -941,7 +1035,8 @@
         "mid": "Tobacco, Cigar, Medicinal Notes, Patchouli",
         "base": "Oud, Angelica, Musk, Oakmoss"
       },
-      "sequence": 67
+      "sequence": 67,
+      "vibes": "A brooding, literary tobacco-and-wood scent with an unexpected sweet-melon flash up top. Smoke, incense, pine, and melon open into a rich heart of tobacco, cigar, medicinal notes, and patchouli, drying down on oud, angelica, musk, and oakmoss."
     },
     {
       "name": "Bodhi Incense and Sutras",
@@ -955,7 +1050,8 @@
         "mid": "Incense, Mugwort / Artemisia, Paulownia Wood",
         "base": "Incense, Sandalwood, Temple Incense"
       },
-      "sequence": 68
+      "sequence": 68,
+      "vibes": "A quiet, contemplative incense-and-sandalwood scent. Bergamot and verbena open into incense, mugwort, and paulownia wood at the heart, settling onto a calm base of incense, sandalwood, and temple incense."
     },
     {
       "name": "Luoyang Black Peony",
@@ -969,7 +1065,12 @@
         "mid": "Rosewood, Jasmine Grandiflorum Absolute, Peony, Coconut, Alpha-Damascone (Rose/Plum/Tobacco Aroma Chemical)",
         "base": "Ebanol (Sandalwood Aroma Chemical), Peony, Musk, Galaxolide (White Musk), Ambroxan, Oakmoss"
       },
-      "sequence": 69
+      "sequence": 69,
+      "vibes": "A detailed floral-woody-fruity composition anchored by peony, jasmine absolute, and modern woods/musks. Dew, white magnolia, peony, wild chrysanthemum, sage, and peach open into rosewood, jasmine grandiflorum absolute, peony, coconut, and alpha-damascone, drying down on Ebanol, peony, musks, Ambroxan, and oakmoss.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Dream of the Hero",
@@ -983,7 +1084,8 @@
         "mid": "Vetiver Oil, Citrus, Red Rose, Aldehydes, Aged Tangerine Peel, Patchouli, Vetiver",
         "base": "Atlas Cedarwood, Ebanol (Sandalwood Aroma Chemical), Patchouli Oil, Galaxolide / Cashmeran-style woody note, Orris Root, Vetiver, Musk"
       },
-      "sequence": 70
+      "sequence": 70,
+      "vibes": "A bold, structured citrus-aldehydic and vetiver-patchouli woody scent. Bergamot/citron, cardamom, petitgrain, and cashmeran open into citrus, aged tangerine peel, aldehydes, red rose, vetiver, and patchouli, finishing on Atlas cedarwood, Ebanol, patchouli oil, orris root, vetiver, and musk."
     },
     {
       "name": "Flower-Picking Attendant",
@@ -997,7 +1099,12 @@
         "mid": "Mint, Rose, Grandiflorum Jasmine, Musk",
         "base": "Musk, Macrocyclic Musk, Tree Bark, Earth / Soil"
       },
-      "sequence": 71
+      "sequence": 71,
+      "vibes": "Contrasts bitter-green neroli and resin with mint-lifted florals and an earthy-musky base. Papyrus, bitter orange, myrrh, orange blossom, and petitgrain open into mint, rose, grandiflorum jasmine, and musk, settling onto musks, tree bark, and earth.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     },
     {
       "name": "Heaven Moves Vigorously — The Nobleman Like Water",
@@ -1011,7 +1118,12 @@
         "mid": "Sea Water, Hyacinth, Cashmeran / Cashmere Ketone, Cucumber, Oud",
         "base": "Moss, Seaweed / Algae, Fir, Pine, Tonka Bean, Macrocyclic Musk"
       },
-      "sequence": 72
+      "sequence": 72,
+      "vibes": "Combines cool aquatic-green freshness with conifer woods and moss. Mint, green leaves, and cashmeran open into sea water, hyacinth, cucumber, and oud in the heart, drying down on moss, seaweed, fir, pine, tonka bean, and macrocyclic musk.",
+      "purchase": {
+        "type": "sample",
+        "ml": 1
+      }
     }
   ]
 }

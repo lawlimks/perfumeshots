@@ -114,7 +114,7 @@ const locationMapLink = (location, store) => {
   const query = [store.name, building, address].filter(Boolean).join(" ");
   return `${building ? `<strong>${esc(building)}</strong>` : ""}<a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">${esc(address)}</a>`;
 };
-const findBySlug = (items, key, value) => items.find(item => slug(item[key]) === value || (key === "name" && item.urlSlug === value));
+const findBySlug = (items, key, value) => items.find(item => slug(item[key]) === value || (key === "name" && (item.urlSlug === value || item.id === value || (item.urlAliases || []).includes(value))));
 const stockistNames = launch => [...new Set((launch.stockists || []).map(id => data.stores.find(store => store.id === id)).filter(Boolean).map(store => store.id.startsWith("amaris-") ? "Amaris" : store.name))];
 function safeExternalUrl(value) {
   try {
@@ -255,7 +255,8 @@ function renderBrands() {
   const brands = [...data.brands].sort((a, b) => a.name.localeCompare(b.name));
   const groups = new Map();
   data.stores.forEach(store => {
-    const labels = (Array.isArray(store.directoryGroups) && store.directoryGroups.length ? store.directoryGroups : [store.directoryGroup || store.name]).filter(Boolean);
+    const fallbackGroup = store.directoryGroup || (store.type === "brand-boutique" ? "" : store.name);
+    const labels = (Array.isArray(store.directoryGroups) && store.directoryGroups.length ? store.directoryGroups : [fallbackGroup]).filter(Boolean);
     const brandIds = store.brands || [];
     if (!brandIds.length) return;
     labels.forEach(label => {
@@ -345,7 +346,7 @@ function renderBrand(id) {
       </div>
     </section>
     ${hero ? `<img class="brand-hero" src="${hero}" alt="${esc(brand.name)} campaign image" loading="lazy">` : ""}
-    ${stores.length ? `<section class="brand-location-groups" aria-label="Where to find ${esc(brand.name)}">${renderStoreGroup("Multi-brand retailer", retailers)}${renderStoreGroup("Brand Boutiques", boutiques)}</section>` : `<h2>Find this brand</h2>${empty("No stores are listed for this brand yet.")}`}
+    ${stores.length ? `<section class="brand-location-groups" aria-label="Where to find ${esc(brand.name)}">${renderStoreGroup("Multi-brand retailer", retailers)}${renderStoreGroup("Brand Boutiques", boutiques)}</section>` : ""}
     ${featured.length ? `<h2>Featured fragrances</h2><ul class="featured-fragrance-list">${featured.map(item => featuredCard(item, brand)).join("")}</ul>` : ""}
     ${perfumeCollection.length ? `<section class="perfume-collection"><h2>PERFUME COLLECTION</h2>${brand.perfumeCollectionNote ? `<p class="perfume-collection-note">${esc(brand.perfumeCollectionNote)}</p>` : ""}<input class="collection-search" id="collection-search" type="search" autocomplete="off" aria-label="Search perfume, collection, genre or notes" placeholder="Search perfume, collection, genre or notes"><p class="collection-search-count" aria-live="polite">${perfumeCollection.length} perfumes</p><ol class="perfume-collection-list">${perfumeCollection.map(item => `<li class="perfume-collection-item"${isNotesPilot(brand.id) ? ` data-note-key="${esc(noteKey(brand.id, item))}"` : ""} data-search="${esc([item.name,item.year,item.collectionName,item.concentration,item.genre,item.notes,item.status].filter(Boolean).join(" "))}"><time>${esc(item.year)}</time>${noteCheckboxMarkup(item, brand)}<div><strong>${esc(item.name)}${item.concentration ? ` (${esc(item.concentration)})` : ""}</strong>${item.collectionName ? `<span class="perfume-collection-collection${item.collectionName === "Les Essences de Diptyque" ? " perfume-collection-essences" : ""}">${esc(item.collectionName)}</span>` : ""}<span>${esc(item.genre)}</span><span class="perfume-collection-notes">${esc(item.notes)}</span>${item.status ? `<span class="perfume-collection-status">${esc(item.status)}</span>` : ""}${noteFieldMarkup(item, brand)}</div></li>`).join("")}</ol></section>` : ""}
 `;

@@ -1,0 +1,1017 @@
+{
+  "id": "yealn-zhang",
+  "name": "yealn.zhang",
+  "urlSlug": "yealn.zhang",
+  "website": "",
+  "description": "English translations of the collection names and scent notes.",
+  "perfumeCollection": [
+    {
+      "name": "Power",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Oud Aromatic",
+      "notes": "Bergamot · Oud · Amber · Damask Red Rose",
+      "originalName": "权能",
+      "pyramid": {
+        "top": "Bergamot, Bergamot, Damask Red Rose",
+        "mid": "Oud, Sea Salt, Cedarwood, Sage",
+        "base": "Amber, Sandalwood, Oud, Patchouli, Cedarwood"
+      },
+      "sequence": 1
+    },
+    {
+      "name": "Famous Fragrance",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Woody Fougère",
+      "notes": "Orange Blossom · Tonka Bean · Rose · Jasmine",
+      "originalName": "名香",
+      "pyramid": {
+        "top": "Orange Blossom, Jasmine, Lavender",
+        "mid": "Tonka Bean, Cedarwood, Lavender Oil, Orange Blossom",
+        "base": "Rose, Sandalwood, Vanilla, Musk, Lavender"
+      },
+      "sequence": 2
+    },
+    {
+      "name": "Lingering Scent",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Fruity Gourmand",
+      "notes": "Bergamot · Cranberry · Feizixiao Lychee · Blackcurrant",
+      "originalName": "残香",
+      "pyramid": {
+        "top": "Bergamot, Blackcurrant, Blueberry, Jasmine Sambac, Grape",
+        "mid": "Cranberry, Red Wine, Iris, Green Apple",
+        "base": "Feizixiao Lychee, Grapefruit, Cream, Amber, Jasmine"
+      },
+      "sequence": 3
+    },
+    {
+      "name": "Taiji",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Chypre Floral",
+      "notes": "Rose · Damask Rose · Patchouli · Geranium",
+      "originalName": "太极",
+      "pyramid": {
+        "top": "Rose, Geranium, May Rose (Rosa Centifolia), Violet",
+        "mid": "Damask Rose, Vetiver, Rose, Raspberry",
+        "base": "Patchouli, Rose, Oakmoss"
+      },
+      "sequence": 4
+    },
+    {
+      "name": "Wuji",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Spicy",
+      "notes": "Pink Pepper · Guaiac Wood · Vanilla · Clove",
+      "originalName": "无极",
+      "pyramid": {
+        "top": "Pink Pepper, Clove, Cypress",
+        "mid": "Guaiac Wood, Juniper, Sandalwood",
+        "base": "Vanilla, Cashmeran, Musk, Red Sandalwood / Rosewood"
+      },
+      "sequence": 5
+    },
+    {
+      "name": "Scent of Zhang Yanlin",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Citrus Woody",
+      "notes": "Green Leaves · Blood Orange · Iso E Super / Ambroxan (Ambergris Ketone) · Yuzu Peel",
+      "originalName": "张彦霖之香",
+      "pyramid": {
+        "top": "Green Leaves, Yuzu Peel, Bitter Orange",
+        "mid": "Blood Orange, Cassis / Blackcurrant Leaf, Moss",
+        "base": "Iso E Super / Ambroxan (Ambergris Ketone), Ambergris, Cedarwood, Sweet Wine / Liqueur, Vanilla, Moss"
+      },
+      "sequence": 6
+    },
+    {
+      "name": "Swan Song of the Base Notes",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "White Floral Leather",
+      "notes": "Orange Blossom · Myrrh · Almond · Tiger-Head Jasmine (Arabian Jasmine)",
+      "originalName": "后调的绝唱",
+      "pyramid": {
+        "top": "Orange Blossom, Tiger-Head Jasmine (Arabian Jasmine)",
+        "mid": "Myrrh, Tea Leaf, Orange Blossom",
+        "base": "Almond, Peru Balsam, Leather"
+      },
+      "sequence": 7
+    },
+    {
+      "name": "Tianjiao Zhang Yanlin",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Fruity Woody Chypre",
+      "notes": "Yunnan-Tibet Magnolia · Orchid · Oakmoss · Spices",
+      "originalName": "天骄张彦霖",
+      "pyramid": {
+        "top": "Yunnan-Tibet Magnolia, Spices",
+        "mid": "Orchid, Fruity Notes",
+        "base": "Oakmoss, Cedarwood, Tonka Bean"
+      },
+      "sequence": 8
+    },
+    {
+      "name": "Legendary Water of Zhang Yanlin",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Incense",
+      "notes": "Ambrette · Honeysuckle · Galaxolide (White Musk) · Incense",
+      "originalName": "张彦霖传奇之水",
+      "pyramid": {
+        "top": "Ambrette, Incense",
+        "mid": "Honeysuckle, Sage, Lily of the Valley",
+        "base": "Galaxolide (White Musk), Orris Root, Floral Notes, Spruce"
+      },
+      "sequence": 9
+    },
+    {
+      "name": "Talent at the Tip of the Nose",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Leather Gourmand",
+      "notes": "Red Bean Paste · Incense · Leather · Bread",
+      "originalName": "于鼻尖上演绎天赋",
+      "pyramid": {
+        "top": "Red Bean Paste, Bread",
+        "mid": "Incense, Milky / Lactonic Notes, Leather",
+        "base": "Leather, Vanilla"
+      },
+      "sequence": 10
+    },
+    {
+      "name": "Zhang Yanlin’s Melody",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Fruity",
+      "notes": "Petitgrain · Green Grape · Musk · Bergamot",
+      "originalName": "张彦霖小调",
+      "pyramid": {
+        "top": "Petitgrain, Bergamot, Fruity Notes",
+        "mid": "Green Grape, Milky / Lactonic Notes, Cashmeran / Cashmere, Gardenia",
+        "base": "Musk, Frankincense / Olibanum, Ambergris"
+      },
+      "sequence": 11
+    },
+    {
+      "name": "Zhang Yanlin Femme",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Musk",
+      "notes": "White Floral Notes · Hyacinth · Powdery Notes · Iris",
+      "originalName": "张彦霖同名女士",
+      "pyramid": {
+        "top": "White Floral Notes, Iris",
+        "mid": "Hyacinth, Melon, Musk",
+        "base": "Powdery Notes, White Floral Notes, Plush / Fuzzy Notes, Musk"
+      },
+      "sequence": 12
+    },
+    {
+      "name": "Glimpse of the Top Notes",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Citrus Fruity Woody",
+      "notes": "Petitgrain · Bergamot · Iso E Super / Ambroxan (Ambergris Ketone) · Pomelo / Yuzu",
+      "originalName": "前调的惊鸿",
+      "pyramid": {
+        "top": "Petitgrain, Pomelo / Yuzu, Lime",
+        "mid": "Bergamot, Mango, Grape",
+        "base": "Iso E Super / Ambroxan (Ambergris Ketone), Ambergris, Cedarwood"
+      },
+      "sequence": 13
+    },
+    {
+      "name": "Zhang Yanlin Special Blend",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Aromatic",
+      "notes": "Ice / Mentholated Coolness · Myrrh · Patchouli · Mint",
+      "originalName": "张彦霖特调",
+      "pyramid": {
+        "top": "Ice / Mentholated Coolness, Mint, Lemon",
+        "mid": "Myrrh, Snow Water / Snowmelt, Carrot, Yuzu Peel",
+        "base": "Patchouli, Scorched / Charred Wood"
+      },
+      "sequence": 14
+    },
+    {
+      "name": "Talismanic Conquest",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Citrus Floral Woody",
+      "notes": "Citrus · Citron · Tonka Bean · Floral Notes",
+      "originalName": "压胜",
+      "pyramid": {
+        "top": "Citrus, Floral Notes",
+        "mid": "Citron, Lily",
+        "base": "Tonka Bean, Guaiac Wood, Sandalwood"
+      },
+      "sequence": 15
+    },
+    {
+      "name": "Grand Champion",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Aromatic",
+      "notes": "Yerba Mate · Bergamot · Cedarwood · Citrus",
+      "originalName": "大鳌头",
+      "pyramid": {
+        "top": "Yerba Mate, Citrus, Bergamot",
+        "mid": "Bergamot, Black Tea, Vetiver",
+        "base": "Cedarwood, Paulownia Wood, Sylvamber / Ambergris Ketone"
+      },
+      "sequence": 16
+    },
+    {
+      "name": "Dance of the Heart Notes",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Oud Floral Green",
+      "notes": "Water Mist · Violet · Ionone (Violet Ketone) · Dew",
+      "originalName": "中调的灵动",
+      "pyramid": {
+        "top": "Water Mist, Dew, Herbal Notes",
+        "mid": "Violet, Tuberose, Earth / Soil",
+        "base": "Ionone (Violet Ketone), Violet, Oud"
+      },
+      "sequence": 17
+    },
+    {
+      "name": "Zhang Yanlin and the Twelve Scents",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Musk Chypre",
+      "notes": "Yunnan-Tibet Magnolia · Clivia / Bush Lily · Musk · Spices",
+      "originalName": "张彦霖与十二香调",
+      "pyramid": {
+        "top": "Yunnan-Tibet Magnolia, Spices",
+        "mid": "Clivia / Bush Lily, Musk",
+        "base": "Musk, Oakmoss"
+      },
+      "sequence": 18
+    },
+    {
+      "name": "Famous Fragrance — Continuing the Classic",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Woody",
+      "notes": "Plum Blossom · Iris · Iso E Super / Ambroxan (Ambergris Ketone) · Ambrette",
+      "originalName": "名香-续写名香",
+      "pyramid": {
+        "top": "Plum Blossom, Ambrette, Blood Orange",
+        "mid": "Iris, Wintersweet, Honey, Grandiflorum Jasmine",
+        "base": "Iso E Super / Ambroxan (Ambergris Ketone), Cedarwood, Fir"
+      },
+      "sequence": 19
+    },
+    {
+      "name": "Burst of Red Inspiration",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Woody",
+      "notes": "Peony · Lily of the Valley · Ebony Wood · Aquatic Notes",
+      "originalName": "红色灵感的迸发",
+      "pyramid": {
+        "top": "Peony, Lily of the Valley",
+        "mid": "Lily of the Valley, Aquatic Notes, Patchouli",
+        "base": "Ebony Wood, Orris Root"
+      },
+      "sequence": 20
+    },
+    {
+      "name": "The Scent Pet’s Appreciation",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Green",
+      "notes": "Green Grass · Galbanum Ketone / Green Galbanum · Rain-Soaked Earth / Petrichor · Tree Leaves",
+      "originalName": "香宠的赏识",
+      "pyramid": {
+        "top": "Green Grass, Tree Leaves, Pine Needles",
+        "mid": "Galbanum Ketone / Green Galbanum, Moss, Green Notes, Vapor / Mist",
+        "base": "Rain-Soaked Earth / Petrichor, Moss, Oakmoss, Cedarwood"
+      },
+      "sequence": 21
+    },
+    {
+      "name": "Fame from One Scent — Zhang Yanlin",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Oud Patchouli",
+      "notes": "Medicinal Notes · Datura / Thorn Apple · Mint · Patchouli",
+      "originalName": "一香成名 - 张彦霖",
+      "pyramid": {
+        "top": "Medicinal Notes, Mint",
+        "mid": "Datura / Thorn Apple, Patchouli",
+        "base": "Datura / Thorn Apple, Oud"
+      },
+      "sequence": 22
+    },
+    {
+      "name": "Zhang Yanlin Homme",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Rose Musk",
+      "notes": "Rust · Angelica · Rose · Blood",
+      "originalName": "张彦霖同名男士",
+      "pyramid": {
+        "top": "Rust, Blood, Rose",
+        "mid": "Angelica, Metallic Notes, White Rose",
+        "base": "Rose, Patchouli, Musk"
+      },
+      "sequence": 23
+    },
+    {
+      "name": "Lingering Scent — Endless Fragrance",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Oud",
+      "notes": "Guava · Apple · Sylvamber / Ambergris Ketone · Lychee",
+      "originalName": "残香-无尽残香",
+      "pyramid": {
+        "top": "Guava, Lychee, Sweet Orange",
+        "mid": "Apple, Rosehip, Grapefruit",
+        "base": "Sylvamber / Ambergris Ketone, Oud, Floral Notes"
+      },
+      "sequence": 24
+    },
+    {
+      "name": "King Yet Not King",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Aromatic",
+      "notes": "Green Leaves · Oolong Tea · Vetiver · Patchouli",
+      "originalName": "王非王",
+      "pyramid": {
+        "top": "Green Leaves, Oolong Tea",
+        "mid": "Oolong Tea, Patchouli",
+        "base": "Vetiver, Oakmoss"
+      },
+      "sequence": 25
+    },
+    {
+      "name": "The Perfumer’s Mastery",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Aquatic",
+      "notes": "Green Notes · Water Lily · Amber · Lotus",
+      "originalName": "调香师的造诣",
+      "pyramid": {
+        "top": "Green Notes, Lotus",
+        "mid": "Water Lily, Water Mist, Floral Notes",
+        "base": "Amber, Vetiver"
+      },
+      "sequence": 26
+    },
+    {
+      "name": "Absolute Oud",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Woody Oud",
+      "notes": "Oud · Iris · Hyacinth · Pear",
+      "originalName": "绝对乌木",
+      "pyramid": {
+        "top": "Oud, Hyacinth",
+        "mid": "Iris, Pear, Agarwood / Oud",
+        "base": "Oud, Patchouli, Sandalwood"
+      },
+      "sequence": 27
+    },
+    {
+      "name": "Imprint of the Feng Qiu Huang Totem",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Floral Woody",
+      "notes": "Bluebell · Honeysuckle · Cedarwood · Seaweed / Algae",
+      "originalName": "凤求凰图腾的印记",
+      "pyramid": {
+        "top": "Bluebell, Seaweed / Algae",
+        "mid": "Honeysuckle, Cashmeran",
+        "base": "Cedarwood, Sea Water"
+      },
+      "sequence": 28
+    },
+    {
+      "name": "Ultimate Fruit",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Fruity Floral",
+      "notes": "Grape · Peach · Red Wine · Cranberry",
+      "originalName": "极致果香",
+      "pyramid": {
+        "top": "Grape, Cranberry",
+        "mid": "Peach, Jasmine",
+        "base": "Red Wine, Cedarwood"
+      },
+      "sequence": 29
+    },
+    {
+      "name": "Master Citrus",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "Citrus Oud",
+      "notes": "Lemon · Pomelo / Yuzu · Oud · Mandarin / Tangerine",
+      "originalName": "大师柑橘",
+      "pyramid": {
+        "top": "Lemon, Mandarin / Tangerine",
+        "mid": "Pomelo / Yuzu, Bergamot",
+        "base": "Oud, Vetiver"
+      },
+      "sequence": 30
+    },
+    {
+      "name": "Super Magnolia",
+      "year": "",
+      "collectionName": "CORE COLLECTION",
+      "genre": "White Floral",
+      "notes": "White Magnolia · Jasmine · Lily of the Valley · Peony",
+      "originalName": "超级玉兰",
+      "pyramid": {
+        "top": "White Magnolia, Peony",
+        "mid": "Jasmine, Tianmu Magnolia",
+        "base": "Lily of the Valley, Black Ebony / Dark Sandalwood"
+      },
+      "sequence": 31
+    },
+    {
+      "name": "Heavenly Deity — Eternal Blue Sky (Tengri)",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Aquatic",
+      "notes": "Bluebell · Fir · Cedarwood · Seaweed / Algae",
+      "originalName": "天神·长生天",
+      "pyramid": {
+        "top": "Bluebell, Seaweed / Algae, Hyacinth, Peanut",
+        "mid": "Fir, Dry Earth / Soil, Sea Water, Orris Root",
+        "base": "Cedarwood, Brandy, Cashmeran / Cashmere Ketone"
+      },
+      "sequence": 32
+    },
+    {
+      "name": "Shaman Goddess — Duokuohuo",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Leather Spicy",
+      "notes": "Tobacco · Orris Root · Oud · Dry Earth / Soil",
+      "originalName": "萨满女神·多阔霍",
+      "pyramid": {
+        "top": "Tobacco, Dry Earth / Soil, Smoky Notes, Peanut, Coptis / Goldthread",
+        "mid": "Orris Root, Cashmeran / Cashmere Ketone, Magnolia Biondii (Xin Yi Flower), Pepper, Smoky Notes, Blood Cypress / Red Juniper",
+        "base": "Oud, Cashmeran / Cashmere Ketone, Leather, Musk, Damp Earth"
+      },
+      "sequence": 33
+    },
+    {
+      "name": "Blood Stupa",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Floral Gourmand",
+      "notes": "Wintersweet · Wintersweet Blossom · Indole · Ambrette",
+      "originalName": "血浮屠",
+      "pyramid": {
+        "top": "Wintersweet, Ambrette, Blood Orange",
+        "mid": "Wintersweet Blossom, Iris",
+        "base": "Indole, Honey, Wintersweet"
+      },
+      "sequence": 34
+    },
+    {
+      "name": "Wrath of the Grand Shaman — Calamity",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Oud Aromatic",
+      "notes": "Bee Balm / Bergamot Mint · Metallic Notes · Rosewood · Rust",
+      "originalName": "大萨满的怒·灾厄",
+      "pyramid": {
+        "top": "Bee Balm / Bergamot Mint, Rust, Wood Shrub, Blood Notes, Angelica, Ginseng, Rose",
+        "mid": "Metallic Notes, Blood Notes, Geranium, Angelica Root, Longan, Smoky Notes, Oud, Fenugreek",
+        "base": "Rosewood, Centifolia Rose (May Rose), Angelica Root, Padauk / Palisander, Patchouli, Codonopsis / Dang Shen"
+      },
+      "sequence": 35
+    },
+    {
+      "name": "Shamanic Oracle",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Fruity",
+      "notes": "Guava · Green Apple · Blackcurrant · Lychee",
+      "originalName": "萨满神谕",
+      "pyramid": {
+        "top": "Guava, Lychee, Sweet Orange",
+        "mid": "Green Apple, Pear, Rosehip, Grapefruit",
+        "base": "Blackcurrant, White Peach, Cherry, Pineapple"
+      },
+      "sequence": 36
+    },
+    {
+      "name": "Red Shaman — Perching on Oud",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Floral",
+      "notes": "Gardenia · Orange Blossom · Ambergris · Iso E Super / Ambroxan (Ambergris Ketone)",
+      "originalName": "红萨满·乌木栖",
+      "pyramid": {
+        "top": "Gardenia, Orange Blossom",
+        "mid": "Gardenia, Ambergris",
+        "base": "Gardenia, Iso E Super / Ambroxan (Ambergris Ketone), Ambroxan"
+      },
+      "sequence": 37
+    },
+    {
+      "name": "Black Shaman — Bahai Enduli",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Aromatic",
+      "notes": "Green Leaves · Black Tea · Patchouli · Galbanum Ketone / Green Galbanum",
+      "originalName": "黑萨满·巴哈恩都力",
+      "pyramid": {
+        "top": "Green Leaves, Galbanum Ketone / Green Galbanum, Petitgrain, Oolong Tea",
+        "mid": "Black Tea, Oolong Tea, Patchouli",
+        "base": "Patchouli, Oakmoss, Musk"
+      },
+      "sequence": 38
+    },
+    {
+      "name": "Manifestation of the Grand Shaman — Qu Xiong",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Incense",
+      "notes": "Tree Leaves · Galbanum Ketone / Green Galbanum · Ketone Musk · Green Grass",
+      "originalName": "大萨满的显圣·趋凶",
+      "pyramid": {
+        "top": "Tree Leaves, Green Grass, Incense, Pine Needles",
+        "mid": "Galbanum Ketone / Green Galbanum, Cedarwood, Moss, Frankincense / Olibanum, Eucalyptus Oil",
+        "base": "Ketone Musk, Damp Earth, Ebanol (Sandalwood Aroma Chemical), Tonkin Musk / Musk Accord, Moss, Dry Wood, Oakmoss"
+      },
+      "sequence": 39
+    },
+    {
+      "name": "Dark Rakshasa",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Gourmand",
+      "notes": "Apple · Cranberry · Blood Orange · Yogurt Drink / Probiotic Milk",
+      "originalName": "暗罗刹",
+      "pyramid": {
+        "top": "Apple, Yogurt Drink / Probiotic Milk, Guava, Orange",
+        "mid": "Cranberry, Blueberry, Yogurt, Vanilla",
+        "base": "Blood Orange, Toffee, Cheese, Caramel"
+      },
+      "sequence": 40
+    },
+    {
+      "name": "Shamanic Prophecy — Announcing the Mountain Grounds",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Leather",
+      "notes": "Green Leaves · Fir · Patchouli · Bergamot",
+      "originalName": "萨满神说·报山场",
+      "pyramid": {
+        "top": "Green Leaves, Bergamot, Rose, Moss",
+        "mid": "Fir, Green Apple, Petitgrain",
+        "base": "Patchouli, Pine, Leather, Musk"
+      },
+      "sequence": 41
+    },
+    {
+      "name": "Shamanic Relic — Drum of King Wen",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Gourmand Woody",
+      "notes": "Bitter Coffee · Caramel · Liqueur Chocolate · Dry Wood",
+      "originalName": "萨满圣器·文王鼓",
+      "pyramid": {
+        "top": "Bitter Coffee, Dry Wood, Honey, Dark Chocolate",
+        "mid": "Caramel, Ink, Honey, Coffee Beans, Oud",
+        "base": "Liqueur Chocolate, Vanilla, Cream, Tonka Bean"
+      },
+      "sequence": 42
+    },
+    {
+      "name": "Jurchen Piety — Ritual Offering",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Patchouli Aromatic",
+      "notes": "Pepper · Burnt Paper Notes · Patchouli · Ginger",
+      "originalName": "女真族的虔诚·礼祀",
+      "pyramid": {
+        "top": "Pepper, Ginger, Bergamot, Thyme",
+        "mid": "Burnt Paper Notes, Baijiu / Chinese Spirit, Sichuan Pepper, Braised Meat / Savory Spiced Broth Notes, Rosemary",
+        "base": "Patchouli, Vetiver, Musk"
+      },
+      "sequence": 43
+    },
+    {
+      "name": "Shamanic Arcana — Chanting of the Spirit Medium",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Floral Aquatic",
+      "notes": "Hyacinth · Honeysuckle · Galaxolide (White Musk) · Ambrette",
+      "originalName": "萨满秘术·神婆的念叨",
+      "pyramid": {
+        "top": "Hyacinth, Ambrette, Seaweed / Algae, Incense",
+        "mid": "Honeysuckle, Jasmine, Sage, Ylang-Ylang",
+        "base": "Galaxolide (White Musk), Musk, Tonkin Musk / Musk Accord"
+      },
+      "sequence": 44
+    },
+    {
+      "name": "Shadow of the Shamanic Invoker",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Citrus",
+      "notes": "Sweet Orange · Seaweed / Algae · Fir · Hawthorn",
+      "originalName": "巫祝之影",
+      "pyramid": {
+        "top": "Sweet Orange, Hawthorn, Bergamot",
+        "mid": "Seaweed / Algae, Grapefruit, Rosehip, Cedarwood",
+        "base": "Fir, Tree Moss, Cashmeran"
+      },
+      "sequence": 45
+    },
+    {
+      "name": "Shamanic Relic — Whip of King Wu",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Oud",
+      "notes": "Green Leaves · Saffron · Sweet Wine / Liqueur · Yuzu Peel",
+      "originalName": "萨满圣器·武王鞭",
+      "pyramid": {
+        "top": "Green Leaves, Yuzu Peel, Bitter Orange, Papyrus",
+        "mid": "Saffron, Blood Orange, Wine, Cassis / Blackcurrant Leaf, Guava, Glutinous Rice Wine, Moss",
+        "base": "Sweet Wine / Liqueur, Sandalwood, Vanilla, Moss, Agarwood / Oud"
+      },
+      "sequence": 46
+    },
+    {
+      "name": "Boon of the Sun God",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Gourmand",
+      "notes": "Red Bean Paste / Puree · Bread · Leather · Sweet Red Bean Paste",
+      "originalName": "太阳神的恩赐",
+      "pyramid": {
+        "top": "Red Bean Paste / Puree, Sweet Red Bean Paste",
+        "mid": "Bread, Milky / Lactonic Notes, Mung Bean Cake, Chocolate Cookie",
+        "base": "Leather, Vanilla"
+      },
+      "sequence": 47
+    },
+    {
+      "name": "High Priest — Casting the Divination",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Oud Musk",
+      "notes": "Citrus · Violet · Ionone (Violet Ketone) · Petitgrain",
+      "originalName": "大祭司·起卦",
+      "pyramid": {
+        "top": "Citrus, Petitgrain",
+        "mid": "Violet, Tuberose, Earth / Soil",
+        "base": "Ionone (Violet Ketone), Oud, Sunflower-Seed Musk, Galaxolide (White Musk)"
+      },
+      "sequence": 48
+    },
+    {
+      "name": "Shamanic Invocation — Summoning Spirit Soldiers",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Fruity Woody",
+      "notes": "Petitgrain · Green Grape · Cedarwood · Pomelo / Yuzu",
+      "originalName": "萨满神念·帮兵决",
+      "pyramid": {
+        "top": "Petitgrain, Pomelo / Yuzu, Citrus, Lime",
+        "mid": "Green Grape, Bergamot, Mango, Grape",
+        "base": "Cedarwood, Iso E Super / Ambroxan (Ambergris Ketone), Ambergris"
+      },
+      "sequence": 49
+    },
+    {
+      "name": "Legend of the Totem",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Amber Gourmand",
+      "notes": "Peanut · Lily of the Valley · Orris Root · Narcissus",
+      "originalName": "图腾的传说",
+      "pyramid": {
+        "top": "Peanut, Narcissus, Almond, Dry Earth / Soil, Ambrette",
+        "mid": "Lily of the Valley, Peony, Walnut, Tuberose, Iris, Jasmine",
+        "base": "Orris Root, Cream, Amber, Dark Chocolate, Ambrettolide (Plant Musk)"
+      },
+      "sequence": 50
+    },
+    {
+      "name": "Shamanic Chant — Inspecting the Ritual Hall",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Floral Musk",
+      "notes": "White Floral Notes · Hyacinth · Powdery Notes · Iris",
+      "originalName": "萨满神唱·审堂子",
+      "pyramid": {
+        "top": "White Floral Notes, Iris, Cashmeran / Cashmere Ketone",
+        "mid": "Hyacinth, Castoreum, Melon, Musk",
+        "base": "Powdery Notes, Musk, Plush / Fuzzy Notes"
+      },
+      "sequence": 51
+    },
+    {
+      "name": "Devotee Seeking Sanctuary",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Aromatic",
+      "notes": "Ice / Mentholated Coolness · Angelica · Ice Mist · Mint",
+      "originalName": "寻求庇佑的信徒",
+      "pyramid": {
+        "top": "Ice / Mentholated Coolness, Mint, Bergamot, Myrrh",
+        "mid": "Angelica, Mint, Newly Melted Snow, Carrot Seed, Yuzu Peel",
+        "base": "Ice Mist, Patchouli, Burnt Wood"
+      },
+      "sequence": 52
+    },
+    {
+      "name": "Protection of the Spirit Medium — The Five Immortals",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Oud",
+      "notes": "Cassis / Blackcurrant Leaf · Musk · Patchouli · Petitgrain",
+      "originalName": "出马仙的庇佑·五仙家",
+      "pyramid": {
+        "top": "Cassis / Blackcurrant Leaf, Petitgrain, Sandalwood",
+        "mid": "Musk, Agarwood / Oud, Oud",
+        "base": "Patchouli, Agarwood / Oud, Musk, Castoreum"
+      },
+      "sequence": 53
+    },
+    {
+      "name": "Shamanic Hymn — Pacifying the Celestial Plate",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Floral Leather",
+      "notes": "Cashmeran / Cashmere Ketone · Medicinal Notes · Oriental Leather · Orange Blossom",
+      "originalName": "萨满神颂·安天盘",
+      "pyramid": {
+        "top": "Cashmeran / Cashmere Ketone, Orange Blossom, Grandiflorum Jasmine",
+        "mid": "Medicinal Notes, Orange Blossom, Myrrh, Green Tea",
+        "base": "Oriental Leather, Almond, Peru Balsam, Musk"
+      },
+      "sequence": 54
+    },
+    {
+      "name": "Shamanic Arcana — Spirit-Possession Dance",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Tea Oud",
+      "notes": "Glossy / Oily Tea Leaves · Pu-erh Tea · Musk · White Tea",
+      "originalName": "萨满秘术·跳神",
+      "pyramid": {
+        "top": "Glossy / Oily Tea Leaves",
+        "mid": "Pu-erh Tea, White Tea, Patchouli",
+        "base": "Musk, Patchouli, Oud"
+      },
+      "sequence": 55
+    },
+    {
+      "name": "Ritual Mask of the Grand Shaman",
+      "year": "",
+      "collectionName": "SHAMAN SERIES",
+      "genre": "Woody Chypre",
+      "notes": "Petitgrain · Green Grape · Bergamot · Mango",
+      "originalName": "大萨满的祭祀面具",
+      "pyramid": {
+        "top": "Petitgrain, Bergamot",
+        "mid": "Green Grape, Petitgrain, Mango, Milky / Lactonic Notes, Plush / Fuzzy Notes",
+        "base": "Petitgrain, Musk, Powdery Notes, Milky / Lactonic Notes, Moss, Iso E Super / Ambroxan (Ambergris Ketone)"
+      },
+      "sequence": 56
+    },
+    {
+      "name": "Hua Mulan",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "White Floral",
+      "notes": "Orange Blossom · Tuberose · Galaxolide (White Musk) · Chinese Ylang-Ylang",
+      "originalName": "花木兰",
+      "pyramid": {
+        "top": "Orange Blossom, Chinese Ylang-Ylang",
+        "mid": "Tuberose, Chinese Gardenia, Patchouli, Chinese Ylang-Ylang",
+        "base": "Galaxolide (White Musk), Guaiac Wood, Myrrh"
+      },
+      "sequence": 57
+    },
+    {
+      "name": "Seeking Buddha at the Temple",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Spicy",
+      "notes": "Myrrh · Vetiver Oil · 803 Sandalwood (Sandalwood Accord/Material) · Labdanum / Rock Rose",
+      "originalName": "求佛入庙",
+      "pyramid": {
+        "top": "Myrrh, Labdanum / Rock Rose, Peppermint",
+        "mid": "Vetiver Oil, Angelica, Cinnamon, Phoebe Zhennan (Golden Nanmu), Cardamom, White Magnolia, Qianlong Wood / Exotic Wood",
+        "base": "803 Sandalwood (Sandalwood Accord/Material), Oud, Medicinal Notes, Patchouli Oil, Polysantol (Sandalwood Aroma Chemical), Rosewood, Iso E Super / Ambroxan (Ambergris Ketone)"
+      },
+      "sequence": 58
+    },
+    {
+      "name": "Earthly Kun — The Nobleman’s Way",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Oud",
+      "notes": "Bergamot · Incense · Patchouli · Pepper",
+      "originalName": "地势坤·君子之道",
+      "pyramid": {
+        "top": "Bergamot, Pepper, Citron / Bergamot, Tobacco",
+        "mid": "Incense, Citrus, Patchouli, Black Ebony / Dark Sandalwood",
+        "base": "Patchouli, Incense, Agarwood / Oud, Black Ebony / Dark Sandalwood, Vetiver"
+      },
+      "sequence": 59
+    },
+    {
+      "name": "Viewing Snow in an Ancient Temple",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Mossy",
+      "notes": "Papyrus · Cypress · Snowfield · Frost / Cold Air",
+      "originalName": "古刹赏雪",
+      "pyramid": {
+        "top": "Papyrus, Frost / Cold Air, White Sandalwood",
+        "mid": "Cypress, Frost / Cold Air, Rainwater",
+        "base": "Snowfield, Cedarwood, Moss"
+      },
+      "sequence": 60
+    },
+    {
+      "name": "Ice-Soul Fairy Herb",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Aquatic",
+      "notes": "Icy Mint · Cucumber · Honey · Sea Water",
+      "originalName": "冰魄仙草",
+      "pyramid": {
+        "top": "Icy Mint, Sea Water, Hyacinth, Green Grass",
+        "mid": "Cucumber, Dew, Ice / Mentholated Coolness, Green Leaves, Apple, Ambrette",
+        "base": "Honey, Fir, Sage, Papyrus"
+      },
+      "sequence": 61
+    },
+    {
+      "name": "Mist-Veiled Penglai Island",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Floral Aquatic",
+      "notes": "Soapy Notes · Green Grass · Damp Earth · Green Notes",
+      "originalName": "雾隐蓬莱岛",
+      "pyramid": {
+        "top": "Soapy Notes, Green Notes, Water Mist",
+        "mid": "Green Grass, White Rose, Sea Salt",
+        "base": "Damp Earth, Musk"
+      },
+      "sequence": 62
+    },
+    {
+      "name": "National Tea — Da Hong Pao 1949",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Aromatic",
+      "notes": "Oolong Tea · Da Hong Pao Tea · Lily of the Valley · Peony",
+      "originalName": "国茶·大红袍1949",
+      "pyramid": {
+        "top": "Oolong Tea, Lily of the Valley, Peony",
+        "mid": "Da Hong Pao Tea, White Magnolia, Musk, Patchouli",
+        "base": "Da Hong Pao Tea, Vetiver Oil, Orris Root, Patchouli Oil, Extreme Iso E Super / Ambroxan (Ambergris Ketone)"
+      },
+      "sequence": 63
+    },
+    {
+      "name": "Subject Beneath the Skirt",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Fruity Chypre",
+      "notes": "Blackcurrant · Geranium · Tonka Bean · Cashmeran / Cashmere Ketone",
+      "originalName": "裙下之臣",
+      "pyramid": {
+        "top": "Blackcurrant, Cashmeran / Cashmere Ketone, Rose",
+        "mid": "Geranium, Jasmine, Green Leaves, Ylang-Ylang, Pine Needles, Rosewood",
+        "base": "Tonka Bean, Musk, Rosewood, Peony, Macrocyclic Musk, Oakmoss"
+      },
+      "sequence": 64
+    },
+    {
+      "name": "Peach Banquet of the Jade Pool",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Floral Fruity",
+      "notes": "Nectarine · Peach · Hami Melon · Chinese Ylang-Ylang",
+      "originalName": "瑶池蟠桃会",
+      "pyramid": {
+        "top": "Nectarine, Hami Melon, Chinese Ylang-Ylang",
+        "mid": "Peach, Coconut Milk, Wine, Peony, Melon / Gourd Fruit",
+        "base": "Peach, Coconut Milk, Apricot, Honey, Sandalwood"
+      },
+      "sequence": 65
+    },
+    {
+      "name": "Emperor Kangxi — Xuanye 1661",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Floral Spicy",
+      "notes": "Black Pepper · Green Leaves · Clove · Cardamom",
+      "originalName": "清圣祖·玄烨1661",
+      "pyramid": {
+        "top": "Black Pepper, Cardamom, Clove",
+        "mid": "Green Leaves, Clove, Rose, Chinese Gardenia, Tonka Bean",
+        "base": "Clove, Tonka Bean, Guaiac Wood, Oakmoss, White Sandalwood, Musk"
+      },
+      "sequence": 66
+    },
+    {
+      "name": "Tobacco Scholar",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Smoky",
+      "notes": "Smoky Notes · Tobacco · Oud · Melon",
+      "originalName": "烟草书生",
+      "pyramid": {
+        "top": "Smoky Notes, Melon, Incense, Pine",
+        "mid": "Tobacco, Cigar, Medicinal Notes, Patchouli",
+        "base": "Oud, Angelica, Musk, Oakmoss"
+      },
+      "sequence": 67
+    },
+    {
+      "name": "Bodhi Incense and Sutras",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Incense",
+      "notes": "Bergamot · Incense · Verbena · Mugwort / Artemisia",
+      "originalName": "菩提焚经",
+      "pyramid": {
+        "top": "Bergamot, Verbena",
+        "mid": "Incense, Mugwort / Artemisia, Paulownia Wood",
+        "base": "Incense, Sandalwood, Temple Incense"
+      },
+      "sequence": 68
+    },
+    {
+      "name": "Luoyang Black Peony",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Floral Woody",
+      "notes": "Dew · Rosewood · Ebanol (Sandalwood Aroma Chemical) · White Magnolia",
+      "originalName": "洛阳黑牡丹",
+      "pyramid": {
+        "top": "Dew, White Magnolia, Peony, Wild Chrysanthemum, Sage, Peach",
+        "mid": "Rosewood, Jasmine Grandiflorum Absolute, Peony, Coconut, Alpha-Damascone (Rose/Plum/Tobacco Aroma Chemical)",
+        "base": "Ebanol (Sandalwood Aroma Chemical), Peony, Musk, Galaxolide (White Musk), Ambroxan, Oakmoss"
+      },
+      "sequence": 69
+    },
+    {
+      "name": "Dream of the Hero",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Spicy",
+      "notes": "Bergamot · Vetiver Oil · Atlas Cedarwood · Cardamom",
+      "originalName": "英雄梦",
+      "pyramid": {
+        "top": "Bergamot, Cardamom, Petitgrain, Cashmeran / Cashmere Ketone, Citron / Bergamot",
+        "mid": "Vetiver Oil, Citrus, Red Rose, Aldehydes, Aged Tangerine Peel, Patchouli, Vetiver",
+        "base": "Atlas Cedarwood, Ebanol (Sandalwood Aroma Chemical), Patchouli Oil, Galaxolide / Cashmeran-style woody note, Orris Root, Vetiver, Musk"
+      },
+      "sequence": 70
+    },
+    {
+      "name": "Flower-Picking Attendant",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Floral Woody Musk",
+      "notes": "Papyrus · Mint · Musk · Bitter Orange",
+      "originalName": "采花奴",
+      "pyramid": {
+        "top": "Papyrus, Bitter Orange, Myrrh, Orange Blossom, Petitgrain",
+        "mid": "Mint, Rose, Grandiflorum Jasmine, Musk",
+        "base": "Musk, Macrocyclic Musk, Tree Bark, Earth / Soil"
+      },
+      "sequence": 71
+    },
+    {
+      "name": "Heaven Moves Vigorously — The Nobleman Like Water",
+      "year": "",
+      "collectionName": "RED STRAW / REDTUBE SERIES",
+      "genre": "Woody Aquatic",
+      "notes": "Mint · Sea Water · Moss · Green Leaves",
+      "originalName": "天行健·君子如水",
+      "pyramid": {
+        "top": "Mint, Green Leaves, Cashmeran / Cashmere Ketone",
+        "mid": "Sea Water, Hyacinth, Cashmeran / Cashmere Ketone, Cucumber, Oud",
+        "base": "Moss, Seaweed / Algae, Fir, Pine, Tonka Bean, Macrocyclic Musk"
+      },
+      "sequence": 72
+    }
+  ]
+}

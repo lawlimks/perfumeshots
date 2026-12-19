@@ -748,3 +748,6 @@ body.menu-is-open .notes-bar { display: none; }
   cursor: pointer;
 }
 .notes-entry-form input[type="text"], .notes-entry-form textarea { margin-top: 0; }
+
+.perfume-collection-item .perfume-original-name, .perfume-collection-item .perfume-english-name { overflow-wrap: anywhere; }
+.perfume-collection-item .perfume-english-name { color: inherit; font-weight: 600; }

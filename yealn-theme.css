@@ -1,0 +1,118 @@
+/* Colours are loaded only on the unlisted yealn.zhang page. */
+:root {
+  color-scheme: light;
+  --paper: #F7F4EF;
+  --surface: #EFECE6;
+  --ink: #231F1D;
+  --muted: #6E655F;
+  --rule: #D8D1C7;
+  --accent: #9E582C;
+  --accent-hover: #7F4420;
+  --secondary: #5A6B5C;
+  --tint: rgba(158, 88, 44, .12);
+  --banner: #17130F;
+  --banner-ink: #F7F4EF;
+  --banner-muted: #D8D1C7;
+  color: var(--ink);
+  background: var(--paper);
+}
+:root[data-yealn-theme="night"] {
+  color-scheme: dark;
+  --paper: #161412;
+  --surface: #211D1A;
+  --ink: #EAE3D9;
+  --muted: #B3A79A;
+  --rule: #403730;
+  --accent: #C89D54;
+  --accent-hover: #E0B76E;
+  --secondary: #BDA99A;
+  --tint: rgba(200, 157, 84, .14);
+  --banner: #0C0B09;
+  --banner-ink: #F4EBDD;
+  --banner-muted: #D3C4B1;
+}
+body, main { background: var(--paper); color: var(--ink); }
+h1, h2, h3, h4, .brand-description { color: var(--ink); }
+a { color: var(--accent); }
+a:hover, a:focus-visible { color: var(--accent-hover); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+body:not(.home) .site-header, .site-header.is-scrolled {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.site-header nav a { color: var(--ink); }
+.site-header nav a:hover, .site-header nav a:focus-visible { color: var(--accent); }
+.site-header.is-scrolled { box-shadow: 0 2px 12px rgba(0, 0, 0, .12); }
+.menu-toggle, .site-header nav {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.site-header nav a + a { border-color: var(--rule); }
+:root[data-yealn-theme="night"] .site-header .logo-scrolled {
+  background: #EFECE6;
+  border-radius: 2px;
+}
+.breadcrumbs, .breadcrumbs li + li::before, .collection-search-count,
+.perfume-collection-note, .perfume-collection-item time,
+.perfume-collection-item .perfume-collection-notes, .footer-note {
+  color: var(--muted);
+}
+.breadcrumbs a { color: var(--accent); }
+.brand-identity-banner { background: var(--banner); color: var(--banner-ink); }
+.brand-identity-banner .brand-heading, .brand-identity-banner .brand-heading h1 { color: var(--banner-ink); }
+.brand-identity-banner .brand-description, .brand-identity-banner .brand-official-link { color: var(--banner-muted); }
+.perfume-collection-list, .perfume-collection-item, .site-footer { border-color: var(--rule); }
+.perfume-collection-item > div > span, .perfume-collection-collection,
+.perfume-collection-versions { color: var(--muted); }
+.perfume-collection-item .perfume-english-name { color: var(--ink); }
+.perfume-collection-item .perfume-collection-status {
+  color: var(--secondary);
+  border-color: var(--rule);
+  background: var(--tint);
+}
+.collection-search, .collection-note-input, .my-notes-input {
+  background: var(--surface);
+  border-color: var(--rule);
+  color: var(--ink);
+}
+.collection-search::placeholder, .collection-note-input::placeholder { color: var(--muted); opacity: 1; }
+.collection-search:focus, .collection-note-input:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.scent-pyramid { margin-top: .45rem; color: var(--muted); }
+.scent-pyramid summary { width: fit-content; color: var(--accent); cursor: pointer; }
+.scent-pyramid p { margin: .25rem 0; }
+.scent-pyramid strong { display: inline; color: var(--ink); }
+.tested-checkbox, .notes-ratings input[type="radio"] { accent-color: var(--accent); }
+.collection-note-field .notes-ratings label { color: var(--ink); }
+.notes-bar { background: var(--surface); color: var(--ink); border-color: var(--rule); }
+.notes-bar a, .notes-bar button.notes-clear { color: var(--accent); }
+.site-footer { color: var(--muted); }
+:root[data-yealn-theme="night"] .footer-logo { background: #EFECE6; border-radius: 2px; }
+.yealn-theme-preview {
+  width: min(100% - 2rem, 64rem);
+  margin: .65rem auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .5rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+.yealn-theme-options { display: inline-flex; gap: .2rem; padding: .2rem; border: 1px solid var(--rule); border-radius: 2rem; background: var(--surface); }
+.yealn-theme-options button {
+  border: 0;
+  border-radius: 2rem;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  padding: .3rem .75rem;
+  cursor: pointer;
+}
+.yealn-theme-options button[aria-pressed="true"] { background: var(--accent); color: var(--paper); }
+.yealn-theme-options button:hover { color: var(--accent-hover); }
+.yealn-theme-options button[aria-pressed="true"]:hover { background: var(--accent-hover); color: var(--paper); }
+@media (max-width: 48rem) {
+  .yealn-theme-preview { margin-top: .4rem; }
+}

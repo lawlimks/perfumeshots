@@ -1,10 +1,12 @@
 const root = document.documentElement;
 const storageKey = "perfumeshots.yealn-theme";
+const mobileMenu = window.matchMedia("(max-width: 48rem)");
 let mode = "auto";
 try { const saved = localStorage.getItem(storageKey); if (saved === "day" || saved === "night") mode = saved; } catch {}
 function applyTheme() {
   const hour = new Date().getHours();
-  root.dataset.theme = mode === "auto" ? (hour >= 19 || hour < 6 ? "night" : "day") : mode;
+  const effectiveMode = mobileMenu.matches ? mode : "auto";
+  root.dataset.theme = effectiveMode === "auto" ? (hour >= 19 || hour < 6 ? "night" : "day") : effectiveMode;
 }
 applyTheme();
 const control = document.createElement("div");
@@ -21,5 +23,6 @@ buttons.forEach(button => button.addEventListener("click", () => {
   applyTheme(); updateButtons();
 }));
 updateButtons();
-setInterval(() => { if (mode === "auto") applyTheme(); }, 60000);
-document.addEventListener("visibilitychange", () => { if (mode === "auto") applyTheme(); });
+mobileMenu.addEventListener("change", applyTheme);
+setInterval(applyTheme, 60000);
+document.addEventListener("visibilitychange", applyTheme);

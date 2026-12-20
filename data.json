@@ -598,7 +598,9 @@
     },
     {
       "id": "anti-parfum",
-      "name": "Ānti Parfum",
+      "name": "Anti Parfum",
+      "urlSlug": "anti-parfum",
+      "urlAliases": ["nti-parfum"],
       "url": "https://amarisbeauty.com/collections/anti-parfum",
       "website": "https://anti-parfum.com",
       "description": "",

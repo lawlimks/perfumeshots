@@ -160,7 +160,7 @@ export default {
         .on("html", { element(element) { element.setAttribute("data-unlisted-brand", yealnBrand.urlSlug); } })
         .on("title", { element(element) { element.setInnerContent("yealn.zhang — PerfumeShots"); } })
         .on('meta[name="description"]', { element(element) { element.setAttribute("content", "The yealn.zhang fragrance collection, with English scent notes."); } })
-        .on("head", { element(element) { element.append('<meta name="robots" content="noindex,nofollow"><script>(function(){var m="auto";try{m=localStorage.getItem("perfumeshots.yealn-theme")||"auto"}catch(e){}var h=new Date().getHours();document.documentElement.dataset.yealnTheme=m==="day"||m==="night"?m:(h>=19||h<6?"night":"day")})()</script><link rel="stylesheet" href="/yealn-theme.css?v=3"><script type="module" src="/yealn-theme.js?v=1"></script>', { html: true }); } })
+        .on("head", { element(element) { element.append('<meta name="robots" content="noindex,nofollow">', { html: true }); } })
         .transform(response);
     }
     if (url.pathname === "/stockists/diptyque" || url.pathname === "/stockists/diptyque/" || url.pathname === "/stockists/diptyque/index.html") {

@@ -143,6 +143,9 @@ async function handleContact(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (["/brands/nti-parfum", "/brands/nti-parfum/", "/brands/nti-parfum/index.html"].includes(url.pathname)) {
+      return new Response(null, { status: 301, headers: { Location: "/brands/anti-parfum/" + url.search, "Cache-Control": "public, max-age=3600" } });
+    }
     if (url.pathname === "/yealn-zhang.json") return new Response("Not found", { status: 404, headers: headers() });
     if (url.pathname === "/api/unlisted-brand") {
       if (request.method !== "GET" || url.searchParams.get("slug") !== yealnBrand.urlSlug) return new Response("Not found", { status: 404, headers: headers() });
@@ -157,7 +160,7 @@ export default {
         .on("html", { element(element) { element.setAttribute("data-unlisted-brand", yealnBrand.urlSlug); } })
         .on("title", { element(element) { element.setInnerContent("yealn.zhang — PerfumeShots"); } })
         .on('meta[name="description"]', { element(element) { element.setAttribute("content", "The yealn.zhang fragrance collection, with English scent notes."); } })
-        .on("head", { element(element) { element.append('<meta name="robots" content="noindex,nofollow"><script>(function(){var m="auto";try{m=localStorage.getItem("perfumeshots.yealn-theme")||"auto"}catch(e){}var h=new Date().getHours();document.documentElement.dataset.yealnTheme=m==="day"||m==="night"?m:(h>=19||h<6?"night":"day")})()</script><link rel="stylesheet" href="/yealn-theme.css?v=2"><script type="module" src="/yealn-theme.js?v=1"></script>', { html: true }); } })
+        .on("head", { element(element) { element.append('<meta name="robots" content="noindex,nofollow"><script>(function(){var m="auto";try{m=localStorage.getItem("perfumeshots.yealn-theme")||"auto"}catch(e){}var h=new Date().getHours();document.documentElement.dataset.yealnTheme=m==="day"||m==="night"?m:(h>=19||h<6?"night":"day")})()</script><link rel="stylesheet" href="/yealn-theme.css?v=3"><script type="module" src="/yealn-theme.js?v=1"></script>', { html: true }); } })
         .transform(response);
     }
     if (url.pathname === "/stockists/diptyque" || url.pathname === "/stockists/diptyque/" || url.pathname === "/stockists/diptyque/index.html") {

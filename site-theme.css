@@ -1,0 +1,147 @@
+/* Site colour palette */
+:root {
+  color-scheme: light;
+  --paper: #F7F4EF;
+  --surface: #EFECE6;
+  --ink: #231F1D;
+  --muted: #6E655F;
+  --rule: #D8D1C7;
+  --accent: #9E582C;
+  --accent-hover: #7F4420;
+  --secondary: #5A6B5C;
+  --tint: rgba(158, 88, 44, .12);
+  --banner: #E5D8C8;
+  --banner-ink: #34271F;
+  --banner-muted: #644B3A;
+  color: var(--ink);
+  background: var(--paper);
+}
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --paper: #161412;
+  --surface: #211D1A;
+  --ink: #EAE3D9;
+  --muted: #B3A79A;
+  --rule: #403730;
+  --accent: #C89D54;
+  --accent-hover: #E0B76E;
+  --secondary: #BDA99A;
+  --tint: rgba(200, 157, 84, .14);
+  --banner: #0C0B09;
+  --banner-ink: #F4EBDD;
+  --banner-muted: #D3C4B1;
+}
+body, main { background: var(--paper); color: var(--ink); }
+h1, h2, h3, h4, .brand-description { color: var(--ink); }
+a { color: var(--accent); }
+a:hover, a:focus-visible { color: var(--accent-hover); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+body:not(.home) .site-header, .site-header.is-scrolled {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.site-header nav a { color: var(--ink); }
+.site-header nav a:hover, .site-header nav a:focus-visible { color: var(--accent); }
+.site-header.is-scrolled { box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+.menu-toggle, .site-header nav {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.site-header nav a + a { border-color: var(--rule); }
+:root[data-theme="night"] .site-header .logo-scrolled {
+  background: transparent;
+  filter: grayscale(1) invert(1) brightness(.72);
+  mix-blend-mode: screen;
+}
+body:not(.home) .site-header nav { transform: none; }
+.site-header { align-items: center; }
+.breadcrumbs, .breadcrumbs li + li::before, .collection-search-count,
+.perfume-collection-note, .perfume-collection-item time,
+.perfume-collection-item .perfume-collection-notes, .footer-note {
+  color: var(--muted);
+}
+.breadcrumbs a { color: var(--accent); }
+.brand-identity-banner { background: var(--banner); color: var(--banner-ink); }
+.brand-identity-banner .brand-heading, .brand-identity-banner .brand-heading h1 { color: var(--banner-ink); }
+.brand-identity-banner .brand-description, .brand-identity-banner .brand-official-link { color: var(--banner-muted); }
+.perfume-collection-list, .perfume-collection-item, .site-footer { border-color: var(--rule); }
+.perfume-collection-item > div > span, .perfume-collection-collection,
+.perfume-collection-versions { color: var(--muted); }
+.perfume-collection-item .perfume-english-name { color: var(--ink); }
+.perfume-collection-item .perfume-collection-status {
+  color: var(--secondary);
+  border-color: var(--rule);
+  background: var(--tint);
+}
+.collection-search, .collection-note-input, .my-notes-input {
+  background: var(--surface);
+  border-color: var(--rule);
+  color: var(--ink);
+}
+.collection-search::placeholder, .collection-note-input::placeholder { color: var(--muted); opacity: 1; }
+.collection-search:focus, .collection-note-input:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.scent-pyramid { margin-top: .45rem; color: var(--muted); }
+.scent-pyramid summary { width: fit-content; color: var(--accent); cursor: pointer; }
+.scent-pyramid p { margin: .25rem 0; }
+.scent-pyramid strong { display: inline; color: var(--ink); }
+.tested-checkbox, .notes-ratings input[type="radio"] { accent-color: var(--accent); }
+.collection-note-field .notes-ratings label { color: var(--ink); }
+.notes-bar { background: var(--surface); color: var(--ink); border-color: var(--rule); }
+.notes-bar a, .notes-bar button.notes-clear { color: var(--accent); }
+.site-footer { color: var(--muted); }
+:root[data-theme="night"] .footer-logo { filter: grayscale(1) invert(1) brightness(.72); mix-blend-mode: screen; }
+
+/* Shared surfaces and controls */
+:root { --on-accent: #fff; }
+:root[data-theme="night"] { --on-accent: #21170d; }
+body.home .site-header { background: var(--paper); color: var(--ink); }
+body.home .site-header nav a { color: var(--ink); }
+.site-header .logo-scrolled { background: transparent; }
+.footer-logo { mix-blend-mode: multiply; }
+.brand-identity-banner, .stockist-identity-banner, .stockists-page-banner {
+  background: var(--banner); color: var(--banner-ink);
+}
+.stockist-identity-inner h1, .stockists-page-banner h1 { color: var(--banner-ink); }
+.stockist-official-link, .stockists-page-banner p { color: var(--banner-muted); }
+.brand-location-stores, .stockist-accordion-content, .notice { background: var(--surface); }
+.brand-location-address strong, .stockist-detail-addresses strong, .stockist-accordion-addresses strong { color: var(--ink); }
+.brand-location-address a, .stockist-detail-addresses a, .stockist-accordion-addresses a { color: var(--accent); }
+.brand-location-address a:hover, .stockist-detail-addresses a:hover, .stockist-accordion-addresses a:hover { color: var(--accent-hover); }
+.brand-list li, .brand-search input, .contact-form input, .contact-form textarea,
+.notes-entry-dialog, .notes-entry-form input, .my-notes-input,
+.notes-export, .notes-new-entry, .notes-bar, .load-more-launches {
+  background: var(--surface); color: var(--ink); border-color: var(--rule);
+}
+.brand-filter { background: var(--surface); color: var(--ink); border-color: var(--rule); }
+.brand-filter:hover, .brand-filter.is-active, .contact-form button, .notes-dialog-actions .notes-dialog-save {
+  background: var(--accent); color: var(--on-accent); border-color: var(--accent);
+}
+.card, .featured-fragrance, .brand-location-group, .stockist-accordion,
+.perfume-collection-list, .perfume-collection-item, .launch-list, .launch-row,
+.my-notes-entry, .notes-new-entry-row, .site-footer, .brand-location-stores,
+.stockist-accordion-content { border-color: var(--rule); }
+.card img, .featured-fragrance img { background: var(--surface); }
+.launch-card h2, .brand-description { color: var(--ink); }
+.muted, .article-date, .article-brand, .article-category, .launch-date, .launch-scent-notes,
+.launch-retailer, .launch-heading, .brand-location-note, .my-notes-disclaimer,
+.my-notes-reference, .notes-new-hint, .contact-form-note, .perfume-collection-collection,
+.notes-dialog-actions button, .notes-save-state { color: var(--muted); }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
+.notes-entry-dialog, .notes-entry-form input, .notes-entry-form textarea { color: var(--ink); }
+.notes-bar a, .notes-bar button.notes-clear, .notes-bar button.notes-clear:hover { color: var(--accent); }
+.site-theme-control { display: flex; align-items: center; gap: .2rem; color: var(--ink); }
+.site-theme-control button { border: 1px solid transparent; border-radius: 2rem; padding: .2rem .55rem; background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.site-theme-control button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+@media (min-width: 48.001rem) {
+  .site-header nav { align-items: center; gap: .75rem; }
+}
+@media (max-width: 48rem) {
+  .site-header.menu-open, body.home .site-header.menu-open { background: var(--paper); color: var(--ink); }
+  .site-header.menu-open .menu-toggle { color: var(--ink); }
+  .site-header.menu-open nav { background: transparent; border: 0; box-shadow: none; gap: clamp(.9rem, 4vh, 2rem); max-height: calc(100dvh - 6rem); overflow-y: auto; }
+  .site-header.menu-open nav a, body.home .site-header.menu-open nav a { color: var(--ink); }
+  .site-header.menu-open .site-theme-control { flex-wrap: wrap; }
+  .site-header:not(.menu-open) .menu-toggle { color: var(--muted); }
+}

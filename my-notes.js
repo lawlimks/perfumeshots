@@ -1,5 +1,4 @@
 const STORAGE_KEY = "perfumeshots.my-notes.v1";
-const NOTES_BRANDS = new Set(["diptyque", "yealn-zhang"]);
 const RATINGS = ["Love", "Maybe", "Pass"];
 let entries = new Map();
 let storageReadable = true;
@@ -11,7 +10,7 @@ const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, character =>
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[character]));
 
-export const supportsCollectionNotes = brandId => NOTES_BRANDS.has(brandId);
+export const supportsCollectionNotes = brandId => typeof brandId === "string" && brandId.length > 0;
 export const noteKey = (brandId, item) => JSON.stringify([brandId, item.name, item.concentration || ""]);
 const onNotesPage = () => /^\/my-notes(?:\/|$)/.test(location.pathname);
 

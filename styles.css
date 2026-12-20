@@ -751,3 +751,11 @@ body.menu-is-open .notes-bar { display: none; }
 
 .perfume-collection-item .perfume-original-name, .perfume-collection-item .perfume-english-name { overflow-wrap: anywhere; }
 .perfume-collection-item .perfume-english-name { color: inherit; font-weight: 600; }
+
+/* Keep the sticky header free of divider lines. */
+.site-header, body.home .site-header, body:not(.home) .site-header, .site-header.is-scrolled {
+  border-top: 0;
+  border-bottom: 0;
+}
+.site-header.is-scrolled { box-shadow: 0 4px 14px rgba(35, 31, 29, .14); }
+.footer-logo { mix-blend-mode: multiply; }

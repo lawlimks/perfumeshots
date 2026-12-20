@@ -51,9 +51,11 @@ body:not(.home) .site-header, .site-header.is-scrolled {
 }
 .site-header nav a + a { border-color: var(--rule); }
 :root[data-yealn-theme="night"] .site-header .logo-scrolled {
-  background: #EFECE6;
-  border-radius: 2px;
+  background: transparent;
+  filter: brightness(0) invert(.89) sepia(.12);
 }
+body:not(.home) .site-header nav { transform: none; }
+.site-header { align-items: center; }
 .breadcrumbs, .breadcrumbs li + li::before, .collection-search-count,
 .perfume-collection-note, .perfume-collection-item time,
 .perfume-collection-item .perfume-collection-notes, .footer-note {
@@ -88,7 +90,7 @@ body:not(.home) .site-header, .site-header.is-scrolled {
 .notes-bar { background: var(--surface); color: var(--ink); border-color: var(--rule); }
 .notes-bar a, .notes-bar button.notes-clear { color: var(--accent); }
 .site-footer { color: var(--muted); }
-:root[data-yealn-theme="night"] .footer-logo { background: #EFECE6; border-radius: 2px; }
+:root[data-yealn-theme="night"] .footer-logo { filter: brightness(0) invert(.89) sepia(.12); }
 .yealn-theme-preview {
   width: min(100% - 2rem, 64rem);
   margin: .65rem auto 0;
